@@ -1,62 +1,55 @@
 ---
-title: Sanitation Calendar
-description: Learn how to schedule, track, and manage your sanitation inspections using the interactive calendar.
+title: Route calendar
+description: Schedule sanitation routes, track overdue ones, and edit, cancel or delete routes.
 ---
 
-The **Sanitation Calendar** is your central hub for planning and monitoring field work. It provides a visual timeline of all past, present, and future sanitation routes, helping you stay organized and ensure your finca is being monitored consistently.
+The calendar shows the farm's sanitation routes by month. From here you schedule routes and start them in the field.
 
-## Overview
-The calendar allows you to see all your sanitation activities at a glance. Each entry is color-coded according to its **Sanitation Form**, making it easy to identify different types of monitoring (e.g., Mites, Ants, Diseases) without reading every label.
+## Schedule a route
 
----
+1. Go to **Planning → Calendar**.
+2. Click **+** on today or a future day.
+3. Pick the **Monitor**, the **Sanitation form** and the **Lot**. Only forms with at least one question appear.
+4. Check the **Due date**.
+5. Save.
 
-## Scheduling and Programming Work
-Planning ahead is easy with the calendar's scheduling features:
+The route appears as **Scheduled**. Each route covers one lot, one form and one monitor; for several lots, schedule one route per lot. You need write permission in Sanitation.
 
-1.  **Add a Route**: Click the plus (+) button on any day (today or in the future).
-2.  **Fill the Details**: A window will open where you can select:
-    - The **Lot** to be inspected.
-    - The **Sanitation Form** to be used.
-    - The **Monitor** (inspector) assigned to the task.
-3.  **Confirm**: Once saved, the route will appear on that day as "Scheduled."
+You can also schedule from a lot: **Lots** → the lot → **Sanitation Routes** → **Create sanitation route**.
 
-By programming routes in advance, your field team knows exactly what needs to be done each day when they open the Arlo mobile app.
+## Read the calendar
 
----
+- A completed route sits on the day it was completed; the rest sit on their due date.
+- Cards take the form's color and show status, lot and monitor.
+- **Completed on a different date than scheduled** and **Sampling target not met** flag routes that went off plan.
+- Filter by form, lot, monitor and status, and by **From** and **To** dates.
+- Click a card to open the route.
 
-## Tracking Progress
-The calendar uses visual cues to show the status of your work:
+When the due date passes, the route turns **Overdue** on its own. The monitor can still do it.
 
-### Route Statuses
-Each route card displays a badge indicating its current state:
-- **Scheduled**: Programmed but not yet started.
-- **In Progress**: The monitor is currently performing the inspection in the field.
-- **Completed**: The data has been collected and uploaded.
-- **Overdue**: The scheduled date has passed, and the route was not completed.
-- **Canceled**: The route was removed from the schedule.
+## Start a route from the calendar
 
-### Date Deviations
-If a route was scheduled for one day but actually completed on another, a **Warning Badge** (⚠️) will appear. This helps you identify if work is being delayed or if the team is falling behind the original plan.
+On scheduled or overdue routes due today or earlier, click **Start route**. The field start screen opens with the monitor and lot already picked. Offline, it only works if the forms are downloaded on the phone. See [Do a field route](/en/sanitation/launcher/).
 
----
+## Edit, cancel or delete a route
 
-## Filtering and Ordering
-To find specific information in a busy calendar, you can use the built-in filters and sorting options:
+Open the route and use the icons in the header:
 
-### Sorting: Due Date vs. Completion Date
-At the top of the calendar, you can toggle between two views:
-- **Due Date (Fecha Programada)**: Shows work based on when it was *supposed* to happen. Great for planning.
-- **Completion Date (Fecha de Realización)**: Shows work based on when it *actually* happened. Great for auditing and payroll.
+- Pencil, to edit: while the route is **Scheduled**.
+- X, to cancel: **Overdue** routes only.
+- Trash, to delete: **Scheduled** or **Completed** routes. You need delete permission.
 
-### Powerful Filters
-Use the filter sidebar to narrow down your view:
-- **Quick Dates**: Buttons to quickly jump to "Today", "This Week", or "This Month".
-- **By Form**: See only "Mite Monitoring" routes, for example.
-- **By Lot**: Focus on a specific area of your finca.
-- **By Monitor**: Track the workload of a specific field worker.
-- **By Status**: See only "Overdue" or "Completed" routes.
+:::caution
+Deleting a completed route deletes all its data.
+:::
 
----
+## FAQ
 
-## Navigating to Details
-The calendar is interactive. If you want to see the specific data collected during a route (GPS points, photos, pest counts), simply **click on the route card**. It will take you directly to the Route Details page where you can review the full report and map.
+**What if the monitor does the route on another day?**
+On upload, Arlo completes the oldest scheduled route with the same lot, monitor and form, if it is due today or earlier. If there is none, it creates a new route dated today. A route scheduled for a future day is not completed.
+
+## Related
+
+- [Do a field route](/en/sanitation/launcher/)
+- [Review a route](/en/sanitation/route-analysis/)
+- [Monitors](/en/sanitation/monitors/)

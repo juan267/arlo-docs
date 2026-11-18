@@ -27,12 +27,9 @@ Documentation lives in `src/content/docs/` organized by locale:
 - `src/content/docs/` - Spanish content (root locale, default)
 - `src/content/docs/en/` - English content
 
-Each locale mirrors the same structure with matching slugs. The sidebar is configured in `astro.config.mjs` with these main sections:
-- Sanidad/Sanitation - pest monitoring and inspections
-- Labores/Field Tasks - contractor and field work management
-- Insumos/Supplies - inventory management
-- Cosecha/Harvest - harvest tracking
-- Remisiones/Statements - shipping statements
+Each locale mirrors the same structure with matching slugs. The sidebar is configured in `astro.config.mjs`: Getting Started, Guides (cross-module walkthroughs), one section per module (Sanitation, Field Tasks, Supplies, Harvest, Bagging, Statements, Costs, Custom Forms, Alerts, AI Assistant) and Tools (bulk uploads, exports).
+
+The Arlo app (`artemis` repo) links to doc slugs from `app/helpers/docs_url_helper.rb` and vendors these pages for the Assistant's docs search (`bin/rails product_docs:sync`). When you remove or rename a page, add a redirect in `astro.config.mjs` `redirects` and update that mapping.
 
 ## Key Files
 
@@ -45,5 +42,16 @@ Each locale mirrors the same structure with matching slugs. The sidebar is confi
 - Use `.md` for simple pages, `.mdx` when importing Starlight components
 - Frontmatter requires `title` and `description`
 - Starlight components available: `Card`, `CardGrid`, `LinkCard` (import from `@astrojs/starlight/components`)
-- Images go in `src/assets/`, reference with relative paths
+- Images go in `src/assets/`, reference with relative paths. Only add a screenshot of the current UI.
 - Static assets (favicon) go in `public/`
+
+## Writing style
+
+Pages follow Linear/PostHog/Notion help-center style:
+
+- Open with 1–2 sentences on what the feature is and when to use it. No selling, no history.
+- Task headings are goals in the imperative («Registrar una salida» / "Record an exit"); steps are numbered, one action each, starting from the sidebar path (`**Captura de datos → Salida de insumos**`).
+- Quote UI labels exactly, in bold, in the page's language (Spanish labels on Spanish pages). Copy them from the app's `config/locales/views/**/{es,en}.yml`.
+- Task pages 150–450 words, overviews ≤ 300, guides ≤ 700. No ASCII diagrams, decision frameworks, invented KPIs or features the app doesn't have.
+- End every page with `## Relacionado` / `## Related` (2–4 links). Spanish and English pages carry the same headings, steps and links.
+- Spanish terms: remisiones (not estados de cuenta), ruta (not ronda), cosechar (not cortar), «el cohorte» and «dar de baja», «Plan de insumos», «Apps de IA conectadas».

@@ -1,87 +1,57 @@
 ---
-title: Catálogo de Insumos
-description: Gestiona tus artículos de insumos, unidades y tasas de conversión para un seguimiento de costos preciso.
+title: Proveedores y catálogo
+description: Crea proveedores e insumos, configura muchos insumos desde Excel y define el inventario inicial.
 ---
 
-El **Catálogo de Insumos** es la lista maestra de todos los materiales agrícolas utilizados en tu finca. Al igual que las Labores de Campo, los insumos están diseñados para ser creados **una sola vez** y luego ser reutilizados en todos los movimientos de inventario (Entradas, Salidas y Devoluciones).
+Antes de registrar compras necesitas al menos un proveedor y un insumo. Necesitas permiso de escritura en Insumos.
 
----
+## Agregar un proveedor
 
-## 1. Unidades: Compra vs. Consumo
+1. Ve a **Módulos → Insumos → Proveedores**.
+2. Haz clic en **Añadir proveedor de insumos**.
+3. Escribe el **Nombre** (único en la finca). Email, Teléfono, Dirección, Ciudad y Documento son opcionales.
+4. Haz clic en **Crear proveedor de insumos**.
 
-Una de las características más potentes del sistema es la capacidad de manejar diferentes unidades para la compra y para la aplicación en campo.
+Puedes editar un proveedor con el lápiz, pero no eliminarlo. Los proveedores **Inventario Inicial** y **Rebalanceo de Inventario** llevan la etiqueta **Sistema** y no se editan.
 
-### Unidad de Compra
+## Agregar un insumo
 
-Es la forma en que **compras y almacenas** el insumo. Ejemplos:
+1. Ve a **Finca → Insumos** y haz clic en **Añadir insumo**.
+2. Escribe el **Nombre** y el **Código** (ambos únicos). **Generar código** crea uno.
+3. Elige la **Unidad de compra** y la **Unidad de consumo**.
+4. Escribe la **Conversión de unidades**: cuántas unidades de consumo trae una de compra (1 bulto = 50 Kg → 50). Se desactiva si eliges **Igual a unidad de compra**.
+5. Haz clic en **Crear insumo**.
 
-- **Sacos/Bultos** (ej. Fertilizante)
-- **Litros** o **Galones** (ej. Pesticida líquido)
-- **Botellas** o **Envases**
+Opcionales: una foto, la **Ficha técnica** (PDF de hasta 10 MB), **Etiquetas** para agrupar en reportes y la sección **Inventario inicial**. Arlo guarda nombres y códigos en minúsculas.
 
-### Unidad de Consumo
+| Unidad de compra | Unidad de consumo |
+|---|---|
+| Bolsa, Bolsita, Kilogramo, Bulto, Rollo, Caneca, Litro, Galón, Botella, Contenedor, Tarro, Frasco, Unidad | cc, Kg, Gr, metro, Lts, Unidad, Igual a unidad de compra |
 
-Es la forma en que **aplicas** el insumo en el campo. Ejemplos:
-
-- **Kilogramos (kg)** o **Gramos (gr)**
-- **Centímetros Cúbicos (cc)** o **Mililitros (ml)**
-
-### Conversión de Unidades
-
-El factor de **Conversión de Unidades** le dice al sistema cuántas unidades de consumo hay en una unidad de compra.
-
-| Insumo    | Unidad de Compra | Unidad de Consumo | Conversión | Explicación                                |
-| :-------- | :--------------- | :---------------- | :--------- | :----------------------------------------- |
-| Urea      | Bulto            | kg                | **50**     | 1 bulto contiene 50 kilogramos.            |
-| Herbicida | Litro            | cc                | **1000**   | 1 litro contiene 1000 centímetros cúbicos. |
-| Abono     | Envase           | gr                | **5000**   | 1 envase contiene 5000 gramos.             |
-
-:::tip[Misma Unidad]
-Si compras y usas un insumo en la misma unidad (ej. comprar una "Unidad" de un repuesto y usar una "Unidad"), configura la unidad de consumo como "Igual a la de compra". La conversión será automáticamente 1.
+:::caution
+Cuando un insumo tiene su primer movimiento, sus unidades y su conversión quedan bloqueadas. Para corregirlas, crea un insumo nuevo.
 :::
 
----
+Para eliminar un insumo, usa la papelera en su página. Se archiva: sale de las listas y conserva su historial.
 
-## 2. Entendiendo el WAVCO
+## Configurar muchos insumos desde Excel
 
-**WAVCO** significa **Costo Promedio Ponderado** (Weighted Average Cost). Es el corazón financiero del módulo de insumos.
+1. En **Insumos**, haz clic en **Configurar insumos desde Excel**.
+2. Haz clic en **Descargar plantilla de configuración**.
+3. Llena código, nombre, unidades, conversión y hasta 3 etiquetas. Un código que ya existe actualiza ese insumo.
+4. Opcional: llena cantidad, precio unitario y fecha de compra para el inventario inicial de insumos sin movimientos.
+5. Carga el archivo en **Cargar plantilla completada** y haz clic en **Cargar y procesar configuración**.
 
-A diferencia del precio promedio simple, el WAVCO tiene en cuenta la **cantidad** de artículos que ya hay en stock y su costo, y los promedia con la cantidad y el precio de las nuevas compras.
+Recibirás un correo con los insumos creados y el inventario registrado.
 
-### ¿Por qué es útil?
+## Definir el inventario inicial
 
-A medida que los precios de los proveedores fluctúan debido a la inflación o cambios en el mercado, el WAVCO asegura que el costo asignado a tus labores de campo represente un precio "mezclado" justo de todas las unidades que están actualmente en tu bodega.
+El inventario inicial es la existencia y el costo promedio de un insumo que aún no tiene movimientos. Puedes definirlo al crear el insumo, en el Excel de configuración, en el paso **Inventario Inicial** del asistente o en la tarjeta **Define tu inventario inicial** de la página del insumo.
 
-**Ejemplo:**
+Pide cantidad, costo promedio por unidad de compra y fecha de compra (no futura). Aparece en el historial como **Inventario inicial**. Puedes editarlo o quitarlo hasta que el insumo tenga otro movimiento; después, corrígelo con un [rebalanceo](/supplies/stock/).
 
-1. Tienes **10 unidades** compradas a **$10** cada una (Valor Total: $100).
-2. Compras **10 unidades nuevas** a **$20** cada una (Valor Total: $200).
-3. Tu nuevo WAVCO es **$15** ($300 valor total / 20 unidades).
-4. Cuando registres una salida, el sistema usará **$15** como costo, sin importar si estás usando físicamente una botella "vieja" o "nueva".
+## Relacionado
 
----
-
-## 3. Historial de Transacciones y Devoluciones
-
-Cada insumo tiene una **Vista de Detalle** (Navega a **Insumos → Haz clic en un Insumo**) que sirve como un historial de auditoría completo.
-
-### Instantánea de Inventario (Viaje en el Tiempo)
-
-El sistema te permite ver exactamente cuánto stock y cuál era el precio promedio en cualquier fecha específica del pasado. Esto es útil para auditorías de fin de mes o para conciliar conteos físicos.
-
-### Tabla de Transacciones
-
-Puedes ver cada Entrada, Salida y Devolución en orden cronológico, incluyendo:
-
-- Quién suministró o aplicó el insumo.
-- El precio y la cantidad exacta utilizados.
-- El impacto financiero total del movimiento.
-
-### Devoluciones
-
-Si un contratista devuelve insumo no utilizado a la bodega después de que se registró una salida, puedes crear una **Devolución**.
-
-1. Busca la **Salida** específica en la tabla de transacciones.
-2. Haz clic en el botón **Devolver**.
-3. Especifica la cantidad que se devuelve.
-4. El sistema aumentará automáticamente el nivel de stock y ajustará el valor del inventario.
+- [Insumos](/supplies/introduction/)
+- [Entradas de insumos](/supplies/entries/)
+- [Cargas masivas](/advanced/bulk-uploads/)

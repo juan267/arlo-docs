@@ -1,233 +1,62 @@
 ---
-title: Configure Alerts
-description: Learn to create custom alerts with conditions, aggregations, thresholds, and recipients.
+title: Sanitation alerts
+description: Create, edit, disable and delete alerts on a sanitation form's questions, by hand or with AI.
 ---
 
-This guide takes you step by step through creating an alert, from defining the condition to selecting recipients.
+A sanitation alert watches one question on a form and sends an email when the value crosses your threshold.
 
----
+You need write permission on Sanitation. Text, photo and descriptive questions can't be watched.
 
-## Create a New Alert
+## Create an alert
 
-### Access configuration
+1. Go to **Modules → Sanitation → Forms** and open the form.
+2. On the **Alerts** card, click **Create Alert**.
+3. Enter the **Alert Name**.
+4. Choose the **Evaluation Mode**:
+   - **Real-time**: checks each route as soon as it is uploaded.
+   - **Daily**: checks the day's routes at 00:00 UTC (7:00 p.m. in Colombia).
+   - **Weekly**: checks the Monday–Sunday week.
 
-1. Go to **Alerts** in the sidebar
-2. Click **New Alert** or the (+) button
-3. The configuration form opens
+   Daily and weekly combine every lot. To judge each route, use **Real-time**.
+5. Under **Alert Conditions**, choose the **Custom Field**, **Aggregation Method**, **Operator** and **Threshold Value**.
+6. Under **Notification Recipients**, keep **Notify global recipients** on, or tick users under **Additional Recipients**.
+7. Click **Create Alert**.
 
-### Basic information
+After you save, a real-time alert is checked on the next route. Daily and weekly alerts are checked at their next run.
 
-| Field | Description | Example |
-|-------|-------------|---------|
-| **Name** | Alert identifier | "Mites - Critical level" |
-| **Description** | What it detects and why it matters | "Alert when mite count exceeds action threshold" |
-| **Module** | Where data comes from | Sanitation, Field Tasks, etc. |
-| **Priority** | Urgency level | Critical, High, Medium, Low |
-| **Active** | Whether alert is enabled | Yes/No |
+**Methods by question type:**
 
----
+| Question | Methods |
+|---|---|
+| Number | **Sum**, **Average**, **Median**, **Minimum**, **Maximum** or **Count** (how many answers) |
+| Yes/No | **Percentage of samples** (incidence) or **Number of cases** |
+| Select or Radio | With a **Target Choice**: **Average** is the % of answers that pick it; **Sum**, how many |
 
-## Define the Condition
+- **Tree presence %** appears on questions with tree presence turned on.
+- **Route value** compares the route's value. Real-time only, for route-level number or calculated questions.
+- For percentages, type 10 for 10%, from 0 to 100. **Between** asks for a **Minimum Value** and **Maximum Value**, both included.
 
-### Select the field
+## Create alerts with AI
 
-Choose what data will be evaluated:
+1. On the form's **Alerts** card, click **Configure with AI**.
+2. Optional: describe the **Monitoring Focus** and pick the **Alert Sensitivity**: **Conservative**, **Balanced** or **Aggressive**.
+3. Click **Next**, then **Create Alerts with AI**.
 
-```
-Module: Sanitation
-Form: Pest Monitoring
-Field: Mite count
-```
+The AI creates and saves 2 to 6 alerts right away; review them afterwards. You also need the **AI Chat** permission.
 
-### Select the operator
+## Edit, disable or delete
 
-| Operator | Meaning | Typical use |
-|----------|---------|-------------|
-| `>` | Greater than | Exceeds max threshold |
-| `>=` | Greater than or equal | Reaches threshold |
-| `<` | Less than | Falls below minimum |
-| `<=` | Less than or equal | Reaches minimum |
-| `=` | Equal to | Specific value |
-| `!=` | Different from | Exclude value |
-| `between` | In range | Within limits |
-| `contains` | Includes text | For text fields |
+- **Edit**: in **Farm → Alerts**, click **Edit**. Save with **Update Alert**.
+- **Disable**: use the enable button on the form's **Alerts** card. A disabled alert is still checked, but sends no email.
+- **Delete**: only from the **Alerts** card, with the trash button. You need delete permission on Sanitation.
 
-### Set the value
-
-The value to compare against:
-
-```
-Field: Mite count
-Operator: >
-Value: 5
-
-Interpretation: Alert when mites > 5
-```
-
-### Multiple conditions (AND/OR)
-
-For complex alerts, you can combine conditions:
-
-**AND (all must be met):**
-```
-Condition 1: Mites > 5
-AND
-Condition 2: Lot = "North"
-
-Result: Alert only if more than 5 mites IN North Lot
-```
-
-**OR (at least one must be met):**
-```
-Condition 1: Mites > 5
-OR
-Condition 2: Thrips > 3
-
-Result: Alert if many mites OR many thrips
-```
-
----
-
-## Configure Aggregation
-
-For evaluating data from multiple records together.
-
-### When to use aggregation?
-
-- When a single record isn't significant
-- For averages or totals over a period
-- To compare between lots or groups
-
-### Aggregation functions
-
-| Function | Description | Example |
-|----------|-------------|---------|
-| **Sum** | Total of values | Sum of harvested units |
-| **Average** | Mean of values | Average mites per tree |
-| **Maximum** | Highest value | Max pest level |
-| **Minimum** | Lowest value | Minimum yield |
-| **Count** | Number of records | Number of previous alerts |
-
-### Group by
-
-Defines aggregation granularity:
-
-```
-Function: Average
-Field: Mite count
-Group by: Lot
-
-Result: Average mites calculated for each lot
-        Alert if any lot's average > threshold
-```
-
----
-
-## Select Recipients
-
-### Specific users
-
-1. Search users by name or email
-2. Select those who should receive the alert
-3. Can be from any role
-
-### By role
-
-Select all users with a certain role:
-
-- All Owners
-- All Administrators
-- Specific supervisors
-
-### External emails
-
-To notify people without an Arlo account:
-
-```
-agronomy@consultant.com
-management@externalfarm.com
-```
-
-:::caution[External emails]
-External emails only receive email notifications, cannot see details in the application.
+:::caution
+Deleting a form question also deletes the alerts that use it.
 :::
 
----
+## Related
 
-## Configure Notifications
-
-### Notification channels
-
-| Channel | Description |
-|---------|-------------|
-| **In-app** | Appears in notification center |
-| **Email** | Sent to recipients |
-| **Push** | Mobile notification (if app installed) |
-
-### Message content
-
-You can customize the message using variables:
-
-```
-Template:
-"⚠️ {field} ({value}) exceeded threshold ({threshold}) in {lot}"
-
-Result:
-"⚠️ Mites (8) exceeded threshold (5) in North Lot"
-```
-
----
-
-## Frequency Control
-
-### Cooldown period
-
-Minimum time between alerts of the same type:
-
-```
-Cooldown: 6 hours
-
-If alert fires at 10:00 AM:
-- 11:00 AM: Suppressed
-- 2:00 PM: Suppressed
-- 4:00 PM: Allowed (6 hours passed)
-```
-
-### Maximum notifications
-
-Notification limit per period:
-
-```
-Maximum: 10 per day
-
-Notifications 1-10: Sent
-Notification 11+: Logged but not sent
-```
-
----
-
-## Test an Alert
-
-### Preview
-
-Before activating, use the preview function:
-
-1. Configure the alert
-2. Click **Preview**
-3. System shows which existing records would trigger the alert
-4. Adjust if needed
-
-### Test alert
-
-1. Save the alert
-2. Click **Send Test**
-3. You receive a test notification
-4. Verify it arrives correctly
-
----
-
-## Next Steps
-
-1. **[AI alerts](/en/alerts/ai-alerts/)** - Let AI suggest configurations
-2. **[Farm settings](/en/alerts/farm-settings/)** - Adjust global parameters
-3. **[Manage notifications](/en/alerts/manage/)** - Administer received alerts
+- [Alerts](/en/alerts/overview/)
+- [Form questions](/en/sanitation/forms/custom-fields/)
+- [Alert settings and email reports](/en/alerts/settings/)
+- [AI assistant](/en/assistant/overview/)

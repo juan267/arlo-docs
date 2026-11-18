@@ -1,185 +1,44 @@
 ---
-title: Arlo Agro Documentation
-description: Your complete guide for managing perennial crop farms with sanitation monitoring, labor control, inventory, harvest, and more.
+title: Arlo Documentation
+description: Learn how to use Arlo to manage your farm's sanitation, field tasks, supplies, harvest, sales and costs.
 template: splash
 hero:
-  tagline: Transform field data into informed decisions. Manage sanitation, labor, inventory, and harvest from a single platform.
+  tagline: Everything you need to run your farm on Arlo, in short steps.
   image:
     file: ../../../assets/logo.svg
   actions:
-    - text: Get Started
-      link: /en/getting-started/welcome/
+    - text: Get your farm running
+      link: /en/guides/start-your-farm/
       icon: right-arrow
+    - text: What is Arlo
+      link: /en/getting-started/welcome/
+      variant: minimal
 ---
 
-import { Card, CardGrid, LinkCard } from "@astrojs/starlight/components";
+import { CardGrid, LinkCard } from "@astrojs/starlight/components";
 
-## Getting Started
-
-New to Arlo? Start here to set up your farm and understand the fundamental concepts.
+## Guides
 
 <CardGrid>
-  <LinkCard
-    title="Welcome to Arlo"
-    href="/en/getting-started/welcome/"
-    description="Learn about the platform, available modules, and the cycles concept."
-  />
-  <LinkCard
-    title="Farm Setup"
-    href="/en/getting-started/farm-setup/"
-    description="Create your farm, upload GeoJSON lots, and configure operational parameters."
-  />
-  <LinkCard
-    title="Users & Roles"
-    href="/en/getting-started/users-roles/"
-    description="Invite your team and assign the right permissions."
-  />
-  <LinkCard
-    title="Your First Week"
-    href="/en/getting-started/first-week/"
-    description="Day-by-day guide to get all basic modules running."
-  />
+  <LinkCard title="Get your farm running" href="/en/guides/start-your-farm/" description="From a new account to the first record in every module." />
+  <LinkCard title="Track your costs" href="/en/guides/track-costs/" description="What to record so every lot's P&L is complete." />
+  <LinkCard title="Weekly sanitation" href="/en/guides/weekly-sanitation/" description="Schedule routes, do them in the field and review results." />
+  <LinkCard title="Weekly field work" href="/en/guides/weekly-field-work/" description="Plan, log and close the week's field work." />
+  <LinkCard title="From harvest to sale" href="/en/guides/harvest-to-sale/" description="Harvest entries, shipments, statements and settlements." />
+  <LinkCard title="Supply inventory" href="/en/guides/supply-inventory/" description="Purchases, exits and stock counts that add up." />
 </CardGrid>
 
----
-
-## Main Modules
-
-### Sanitation
-
-Systematic monitoring of pests, diseases, and crop health with offline data collection and advanced analytics.
+## Modules
 
 <CardGrid>
-  <Card title="Forms" icon="document">
-    Create inspection forms with flexible sampling modes, custom fields, and
-    automatic alerts. [Forms Guide →](/en/sanitation/forms/guide/)
-  </Card>
-  <Card title="Routes & Calendar" icon="seti:clock">
-    Schedule weekly routes, track inspection status, and identify overdue work.
-    [View Calendar →](/en/sanitation/calendar/)
-  </Card>
-  <Card title="Analysis" icon="puzzle">
-    Review results with heat maps, trend charts, and AI-generated insights.
-    [Reports →](/en/sanitation/reports/analytical-reports/)
-  </Card>
-</CardGrid>
-
-### Field Tasks
-
-Complete labor, contractor, and operational cost management organized in work cycles.
-
-<CardGrid>
-  <Card title="Contractors & Tasks" icon="star">
-    Register contractors, define your task catalog and default prices. [View
-    Contractors →](/en/field-tasks/contractors/)
-  </Card>
-  <Card title="Field Cycles" icon="seti:clock">
-    Plan work in 1 to 4 ISO-week cycles, assign budgets, and track execution. [View
-    Cycles →](/en/field-tasks/cycles/)
-  </Card>
-  <Card title="Cost Reports" icon="list-format">
-    Compare budgeted vs. actual costs, generate service orders by contractor.
-    [Management Guide →](/en/field-tasks/guides/)
-  </Card>
-</CardGrid>
-
-### Supplies
-
-Inventory control for fertilizers, agrochemicals, and materials using the WAVCO method.
-
-<CardGrid>
-  <Card title="Catalog" icon="open-book">
-    Define products with purchase and consumption units, automatic conversions.
-    [View Catalog →](/en/supplies/catalog/)
-  </Card>
-  <Card title="Movements" icon="right-arrow">
-    Record purchase entries and exits linked to field tasks. [Entries
-    →](/en/supplies/entries/) | [Exits →](/en/supplies/exits/)
-  </Card>
-</CardGrid>
-
-### Harvest
-
-Harvest planning and tracking with comparison of planned vs. actual yields.
-
-<CardGrid>
-  <Card title="Cycles & Schedules" icon="seti:clock">
-    Define harvest cycles and schedule expected yields by lot and group. [View
-    Cycles →](/en/harvest/cycles/)
-  </Card>
-  <Card title="Scale Entries" icon="pencil">
-    Record net weights (scale minus tare, or unit capacity × count).
-    [View Entries →](/en/harvest/entries/)
-  </Card>
-</CardGrid>
-
-### Statements
-
-Professional shipment documentation for clients linked to your harvest.
-
-<CardGrid>
-  <LinkCard
-    title="Create Statements"
-    href="/en/statements/guide/"
-    description="Generate shipping documents with product, weight, and client details."
-  />
-  <LinkCard
-    title="Manage Clients"
-    href="/en/statements/clients/"
-    description="Register clients with contact and billing information."
-  />
-</CardGrid>
-
----
-
-## Advanced Tools
-
-<CardGrid>
-  <LinkCard
-    title="Custom Forms"
-    href="/en/custom-forms/introduction/"
-    description="Capture additional data with flexible forms for audits and checklists."
-  />
-  <LinkCard
-    title="Alert System"
-    href="/en/alerts/overview/"
-    description="Configure smart notifications when indicators exceed thresholds."
-  />
-  <LinkCard
-    title="AI Analysis"
-    href="/en/analysis/ai-analysis/"
-    description="Interpret complex data with AI-generated summaries and recommendations."
-  />
-  <LinkCard
-    title="Role Guides"
-    href="/en/role-guides/owner/"
-    description="Specific documentation for owners, administrators, and supervisors."
-  />
-</CardGrid>
-
----
-
-## Quick Links
-
-<CardGrid>
-  <LinkCard
-    title="Custom Fields"
-    href="/en/sanitation/forms/custom-fields/"
-    description="Learn to add numbers, checkboxes, photos, and more to your forms."
-  />
-  <LinkCard
-    title="Sanitation Alerts"
-    href="/en/sanitation/forms/alerts/"
-    description="Configure automatic alerts when pest levels exceed thresholds."
-  />
-  <LinkCard
-    title="Sanitation Map"
-    href="/en/sanitation/reports/map-reports/"
-    description="Visualize inspection data with interactive maps."
-  />
-  <LinkCard
-    title="Exports"
-    href="/en/advanced/exports/"
-    description="Generate XLSX, PDF reports and automatic email sends."
-  />
+  <LinkCard title="Sanitation" href="/en/sanitation/introduction/" description="Forms, monitoring routes and pest reports." />
+  <LinkCard title="Field tasks" href="/en/field-tasks/introduction/" description="Contractors, field cycles and work logs." />
+  <LinkCard title="Supplies" href="/en/supplies/introduction/" description="Entries, exits and stock at average cost." />
+  <LinkCard title="Harvest" href="/en/harvest/introduction/" description="Cycles, harvest plan and harvest entries." />
+  <LinkCard title="Bagging" href="/en/bagging/introduction/" description="Cohorts, ribbons, bunches in field and projections." />
+  <LinkCard title="Statements" href="/en/statements/introduction/" description="Statements to clients and their settlements." />
+  <LinkCard title="Costs" href="/en/costs/lot-pnl/" description="Indirect costs and P&L by lot." />
+  <LinkCard title="Custom forms" href="/en/custom-forms/introduction/" description="Capture any data with your own forms." />
+  <LinkCard title="Alerts" href="/en/alerts/overview/" description="Email alerts for sanitation and weather." />
+  <LinkCard title="AI assistant" href="/en/assistant/overview/" description="Ask and record data from chat, WhatsApp or other AI apps." />
 </CardGrid>

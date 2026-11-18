@@ -1,64 +1,55 @@
 ---
-title: Calendario de Sanidad
-description: Aprende a programar, rastrear y gestionar tus inspecciones de sanidad usando el calendario interactivo.
+title: Calendario de rutas
+description: Programa rutas de sanidad, revisa las atrasadas y edita, cancela o elimina rutas.
 ---
 
-El **Calendario de Sanidad** es tu centro de control para planear y monitorear el trabajo de campo. Proporciona una línea de tiempo visual de todas las rutas de sanidad pasadas, presentes y futuras, ayudándote a mantener la organización y asegurar que tu finca sea monitoreada constantemente.
+El calendario muestra por mes las rutas de sanidad de la finca. Desde aquí programas rutas y las inicias en campo.
 
-## Descripción General
-El calendario te permite ver todas tus actividades de sanidad de un vistazo. Cada entrada está identificada con el color de su **Formulario de Sanidad**, lo que facilita identificar diferentes tipos de monitoreo (ej. Ácaros, Hormigas, Enfermedades) sin tener que leer cada etiqueta.
+## Programar una ruta
 
-![Calendario de planificación de rutas](../../../assets/images/sanitation/calendar-route-calendar-es-desktop.webp)
+1. Ve a **Planificación → Calendario de rutas**.
+2. Haz clic en **+** en hoy o en un día futuro.
+3. Elige el **Monitor**, el **Formulario de sanidad** y el **Lote**. Solo aparecen formularios con al menos una pregunta.
+4. Revisa la **Fecha programada**.
+5. Guarda.
 
----
+La ruta aparece como **Programado**. Cada ruta cubre un lote, un formulario y un monitor; para varios lotes, programa una ruta por lote. Necesitas permiso de escritura en Sanidad.
 
-## Programación de Trabajo
-Planear con anticipación es sencillo gracias a las funciones de programación del calendario:
+También puedes programar desde un lote: **Lotes** → el lote → **Rutas de sanidad** → **Crear ruta de sanidad**.
 
-1.  **Añadir una Ruta**: Haz clic en el botón más (+) en cualquier día (hoy o en el futuro).
-2.  **Completar Detalles**: Se abrirá una ventana donde podrás seleccionar:
-    - El **Lote** a inspeccionar.
-    - El **Formulario de Sanidad** a utilizar.
-    - El **Monitor** (inspector) asignado a la tarea.
-3.  **Confirmar**: Una vez guardada, la ruta aparecerá en ese día con el estado "Programada".
+## Leer el calendario
 
-Al programar rutas con antelación, tu equipo de campo sabrá exactamente qué debe hacer cada día al abrir la aplicación móvil de Arlo.
+- Una ruta completada aparece el día en que se completó; las demás, el día programado.
+- Las tarjetas tienen el color del formulario y muestran estado, lote y monitor.
+- **Completada en fecha diferente a la programada** y **Objetivo de muestreo no alcanzado** marcan rutas que se salieron del plan.
+- Filtra por formulario, lote, monitor y estado, y por fechas **Desde** y **Hasta**.
+- Haz clic en una tarjeta para abrir la ruta.
 
----
+Cuando pasa el día programado, la ruta cambia sola a **Atrasado**. El monitor todavía puede hacerla.
 
-## Seguimiento del Progreso
-El calendario utiliza indicadores visuales para mostrar el estado de tu trabajo:
+## Iniciar una ruta desde el calendario
 
-### Estados de las Rutas
-Cada tarjeta de ruta muestra una etiqueta que indica su estado actual:
-- **Programada**: Planeada pero aún no iniciada.
-- **En Progreso**: El monitor está realizando la inspección actualmente en el campo.
-- **Completada**: Los datos ya fueron recolectados y subidos al sistema.
-- **Atrasada (Overdue)**: La fecha programada ya pasó y la ruta no se completó.
-- **Cancelada**: La ruta fue eliminada de la programación.
+En las rutas programadas o atrasadas de hoy o de días anteriores, haz clic en **Iniciar ruta**. Se abre la pantalla de inicio en campo con el monitor y el lote ya elegidos. Sin internet, solo funciona si los formularios están descargados en el celular. Ver [Hacer una ruta en campo](/sanitation/launcher/).
 
-### Desviaciones de Fecha
-Si una ruta estaba programada para un día pero se completó en otro, aparecerá una **Etiqueta de Advertencia** (⚠️). Esto te ayuda a identificar si el trabajo se está retrasando o si el equipo no está siguiendo el plan original.
+## Editar, cancelar o eliminar una ruta
 
----
+Abre la ruta y usa los íconos del encabezado:
 
-## Filtros y Ordenamiento
-Para encontrar información específica en un calendario ocupado, puedes usar los filtros y opciones de ordenamiento integrados:
+- Lápiz, para editar: mientras la ruta está **Programado**.
+- X, para cancelar: solo rutas **Atrasado**.
+- Papelera, para eliminar: rutas **Programado** o **Completado**. Necesitas permiso de eliminación.
 
-### Ordenar por: Fecha Programada vs. Fecha de Realización
-En la parte superior del calendario, puedes alternar entre dos vistas:
-- **Fecha Programada**: Muestra el trabajo basado en cuándo *debía* ocurrir. Ideal para la planeación.
-- **Fecha de Realización**: Muestra el trabajo basado en cuándo ocurrió *realmente*. Ideal para auditorías y control de nómina.
+:::caution
+Eliminar una ruta completada borra todos sus datos.
+:::
 
-### Filtros Poderosos
-Usa la barra lateral de filtros para refinar tu vista:
-- **Fechas Rápidas**: Botones para saltar rápidamente a "Hoy", "Esta Semana" o "Este Mes".
-- **Por Formulario**: Ver solo rutas de "Monitoreo de Ácaros", por ejemplo.
-- **Por Lote**: Enfocarse en un área específica de tu finca.
-- **Por Monitor**: Rastrear la carga de trabajo de un trabajador de campo específico.
-- **Por Estado**: Ver solo rutas "Atrasadas" o "Completadas".
+## Preguntas frecuentes
 
----
+**¿Qué pasa si el monitor hace la ruta otro día?**
+Al subirla, Arlo completa la ruta programada más antigua con el mismo lote, monitor y formulario, si su día programado es hoy o antes. Si no hay ninguna, crea una ruta nueva con fecha de hoy. Una ruta programada para un día futuro no se completa.
 
-## Navegación a Detalles
-El calendario es interactivo. Si deseas ver los datos específicos recolectados durante una ruta (puntos GPS, fotos, conteos de plagas), simplemente **haz clic en la tarjeta de la ruta**. Esto te llevará directamente a la página de Detalles de la Ruta, donde podrás revisar el informe completo y el mapa.
+## Relacionado
+
+- [Hacer una ruta en campo](/sanitation/launcher/)
+- [Revisar una ruta](/sanitation/route-analysis/)
+- [Monitores](/sanitation/monitors/)

@@ -1,114 +1,48 @@
 ---
-title: Agregar Fincas a tu Organización
-description: Aprende a crear fincas adicionales dentro de tu organización en Arlo Agro.
+title: Agregar y cambiar de finca
+description: Crea más fincas u organizaciones y cambia entre ellas.
 ---
 
-Una **organización** en Arlo puede tener múltiples fincas. Esto es útil cuando administras varias propiedades agrícolas bajo una misma empresa o grupo familiar.
+Una organización puede tener varias fincas. Los datos de cada finca son independientes: lotes, registros y reportes nunca se mezclan.
 
----
+## Agregar una finca
 
-## Acceder a tu Organización
+Solo dueños y administradores.
 
-Para ver todas las fincas de tu organización:
+1. Abre el menú de usuario (tu nombre, abajo en el menú lateral) y haz clic en el nombre de la organización. Si tienes varias, entra por **Todas las organizaciones**.
+2. Haz clic en **Crear Finca**.
+3. Llena nombre, país, ciudad y dirección. La región es opcional.
+4. Haz clic en **Crear finca**.
 
-1. Desde cualquier finca, haz clic en **"Ir a [nombre de tu organización]"** en el menú lateral inferior
-2. Verás la página de tu organización con todas las fincas disponibles
+Llegas a **Lotes** de la nueva finca. Todos los dueños y administradores tienen acceso a ella; a los demás usuarios debes darles acceso en **Acceso a fincas** (mira [Usuarios y permisos](/getting-started/users-roles/)).
 
-### Vista de Fincas
+## Cambiar de finca
 
-En la página de organización encontrarás:
+Usa cualquiera de estas opciones:
 
-- **Nombre de la organización** en la parte superior
-- **Tarjetas de fincas** mostrando cada finca con:
-  - Nombre de la finca
-  - Dirección completa
-  - Número de lotes configurados
-  - País
+- Menú de usuario → elige la finca.
+- **Buscar…** (⌘K / Ctrl K) → escribe el nombre y elige **Cambiar a {finca}**.
+- **Organizaciones** → **Abrir finca**.
 
-Haz clic en cualquier tarjeta para acceder directamente a esa finca.
+Al volver a entrar, Arlo abre la última finca que usaste.
 
----
+## Crear otra organización
 
-## Crear una Nueva Finca
+1. Abre la página de tu organización desde el menú de usuario y haz clic en **Volver a organizaciones**.
+2. En **Organizaciones**, haz clic en **Crear organización**.
 
-:::note[Permisos requeridos]
-Solo los usuarios con rol de **Propietario** o **Administrador** pueden crear nuevas fincas.
-:::
+El botón aparece solo si eres dueño en alguna organización o si aún no perteneces a ninguna.
 
-### Pasos para crear una finca
+Cada organización tiene sus propios usuarios, roles y plan. Tu rol puede ser distinto en cada una.
 
-1. Accede a la página de tu organización
-2. Haz clic en el botón **"Crear Finca"** en la esquina superior derecha
-3. Completa el formulario con la información de la nueva finca:
+## Preguntas frecuentes
 
-| Campo             | Descripción                                   |
-| ----------------- | --------------------------------------------- |
-| **Nombre**        | Nombre identificativo de la finca             |
-| **País**          | Determina la zona horaria y formato de moneda |
-| **Región/Estado** | División administrativa del país              |
-| **Ciudad**        | Ciudad o municipio donde se ubica             |
-| **Dirección**     | Dirección física de la finca                  |
+**¿Qué moneda e idioma usa la nueva finca?** Los del país que elijas. Cámbialos en **Ajustes → Finca** (mira [Crear y configurar tu finca](/getting-started/farm-setup/)).
 
-4. Haz clic en **"Crear finca"** para finalizar
+**¿Por qué un usuario no ve la nueva finca?** Si no es dueño ni administrador, edítalo en **Ajustes → Usuarios** y marca la finca en **Acceso a fincas**.
 
-### Después de crear la finca
+## Relacionado
 
-Una vez creada, serás redirigido a la página de **Lotes** de la nueva finca, donde podrás:
-
-- Cargar los polígonos de tus lotes desde un archivo GeoJSON
-- Crear lotes manualmente
-- Configurar la información de cada lote
-
-:::tip[Configuración inicial]
-Después de crear los lotes, recuerda visitar **Configuración** para ajustar:
-
-- Semanas de ciclos de campo
-- Moneda para reportes financieros
-- Otras opciones específicas de la finca
-  :::
-
----
-
-## Cambiar entre Fincas
-
-Hay dos formas de cambiar entre fincas:
-
-### Desde el menú de usuario
-
-1. Haz clic en tu nombre en el menú lateral inferior
-2. Selecciona la finca a la que deseas cambiar
-
-### Desde la página de organización
-
-1. Haz clic en **"Ir a [organización]"** en el menú lateral
-2. Selecciona la finca haciendo clic en su tarjeta
-
----
-
-## Permisos y Acceso
-
-Los usuarios de tu organización pueden tener diferentes niveles de acceso a cada finca:
-
-| Rol                | Crear Fincas | Ver Fincas | Cambiar entre Fincas |
-| ------------------ | ------------ | ---------- | -------------------- |
-| Propietario        | ✓            | ✓          | ✓                    |
-| Administrador      | ✓            | ✓          | ✓                    |
-| Empleado           | ✗            | ✓          | ✓                    |
-| Monitor            | ✗            | ✓          | ✓                    |
-| Operador de Ventas | ✗            | ✓          | ✓                    |
-
-:::caution[Importante]
-Los permisos de módulos (Sanidad, Labores, etc.) se configuran por organización, no por finca individual. Un usuario con permisos de Sanidad tendrá acceso a ese módulo en todas las fincas de la organización.
-:::
-
----
-
-## Próximos Pasos
-
-Después de crear tu finca, continúa con la configuración completa:
-
-**[Configuración de Finca →](/getting-started/farm-setup/)**
-
-O agrega usuarios a tu organización:
-
-**[Usuarios y Roles →](/getting-started/users-roles/)**
+- [Crear y configurar tu finca](/getting-started/farm-setup/)
+- [Usuarios y permisos](/getting-started/users-roles/)
+- [Lotes](/getting-started/lots/)

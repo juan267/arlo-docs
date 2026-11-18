@@ -1,105 +1,49 @@
 ---
-title: Introduction to Custom Forms
-description: Capture any additional data your farm needs with flexible forms for audits, quality checklists, and special inspections.
+title: Custom forms
+description: Build your own forms for audits, inspections and records the other modules don't cover.
 ---
 
-**Custom Forms** allow you to create forms to capture data that doesn't fit into Arlo's standard modules. They're ideal for audits, quality checklists, special inspections, and any process requiring structured documentation.
+Custom forms record what the other modules don't cover: audits, safety checks, maintenance or quality inspections. Your team fills them in from the browser, and you review or export the responses.
 
----
+## How it works
 
-## When to Use Custom Forms?
+- You build the form and its fields in **Modules → Forms → Custom Forms**.
+- Your team fills it in under **Data entry → Fill Forms**, and can save drafts.
+- Each submitted response shows on the form and in **Response Activity**.
+- You export responses to Excel.
 
-### Typical use cases
+## Before you start
 
-| Case | Example |
-|------|---------|
-| **Internal audits** | Good agricultural practices checklist |
-| **Certifications** | Organic or GlobalGAP certification inspection |
-| **Safety** | PPE and working conditions review |
-| **Quality** | Fruit evaluation at packing house |
-| **Maintenance** | Equipment and machinery review checklist |
-| **Special inventory** | Asset count not included in Supplies |
+- The farm's plan must include Custom Forms. If it doesn't, the menu doesn't appear.
+- Each person needs Custom Forms permission. Employees and monitors don't have it by default. See [Users and permissions](/en/getting-started/users-roles/).
 
-### Custom Forms vs. Sanitation?
+## Common tasks
 
-| Feature | Sanitation | Custom Forms |
-|---------|------------|--------------|
-| Linked to routes and lots | ✓ | ✗ |
-| GPS and tracking | ✓ | ✗ |
-| Automatic alerts | ✓ | ✗ |
-| Spatial analysis | ✓ | ✗ |
-| General use (any topic) | ✗ | ✓ |
-| No monitor required | ✗ | ✓ |
-| Independent responses | ✗ | ✓ |
+- [Create a form](/en/custom-forms/create/): fields, conditions, calculations and bulk upload.
+- [Fill forms](/en/custom-forms/fill/): fill in, save drafts and edit responses.
+- [Export responses](/en/custom-forms/export/): download to Excel and review activity.
 
-**Simple rule**: If it's pest/disease monitoring in the field, use Sanitation. For everything else, use Custom Forms.
+## Key concepts
 
----
+- **Custom form**: the template. Its name can't repeat within the farm.
+- **Field**: one question on the form.
+- **Response**: a filled-in, submitted form.
+- **Draft**: a response saved without submitting. Only its author sees it.
 
-## Form Structure
+Custom forms have no alerts and no offline mode. To monitor pests and diseases, use [Sanitation](/en/sanitation/introduction/).
 
-A custom form has:
+## Permissions
 
-### Metadata
+| Permission | What it allows |
+|---|---|
+| **Read** | View and fill in forms, manage your drafts, edit submitted responses, export and bulk upload. |
+| **Write** | Create and edit forms and their fields. |
+| **Delete** | Delete forms and submitted responses. |
 
-- **Name**: Form identifier
-- **Description**: Explanation of its purpose
-- **Status**: Active or inactive
+The owner and admins have every permission. Sales operators have read only.
 
-### Fields
+## Related
 
-Fields are the questions or data to capture. Each field has:
-
-| Attribute | Description |
-|-----------|-------------|
-| **Label** | Question or field name |
-| **Type** | Text, number, selection, date, photo, etc. |
-| **Required** | Must be completed or is optional |
-| **Options** | For selection fields, available choices |
-
-### Dependencies (conditionals)
-
-You can configure fields that only appear if another field has a certain value.
-
----
-
-## Available Field Types
-
-| Type | Use | Example |
-|------|-----|---------|
-| **Short text** | Brief answers | Inspector name |
-| **Long text** | Descriptions | Detailed observations |
-| **Number** | Quantities | Temperature, counts |
-| **Single selection** | One option | Status: Good/Fair/Poor |
-| **Multiple selection** | Several options | Problems detected |
-| **Date** | Dates | Last review date |
-| **Time** | Times | Start time |
-| **Photo** | Images | Photographic evidence |
-| **Signature** | Digital signatures | Responsible approval |
-| **Location** | GPS coordinates | Inspection point |
-
----
-
-## Drafts vs. Completed Responses
-
-### Draft
-
-- Response saved but not finalized
-- Can be edited and completed later
-- Doesn't appear in exports by default
-- Useful for inspections taking multiple sessions
-
-### Completed response
-
-- Finalized and validated response
-- Cannot be modified (data integrity)
-- Included in exports and reports
-- Completion timestamp recorded
-
----
-
-## Next Steps
-
-1. **[Create a form](/en/custom-forms/create/)** - Design your first form
-2. **[Fill forms](/en/custom-forms/fill/)** - Capture responses
-3. **[Export data](/en/custom-forms/export/)** - Get data in Excel
+- [Create a form](/en/custom-forms/create/)
+- [Fill forms](/en/custom-forms/fill/)
+- [Users and permissions](/en/getting-started/users-roles/)

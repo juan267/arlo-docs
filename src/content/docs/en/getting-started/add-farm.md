@@ -1,114 +1,48 @@
 ---
-title: Add Farms to Your Organization
-description: Learn how to create additional farms within your organization in Arlo Agro.
+title: Add and switch farms
+description: Create more farms or organizations and switch between them.
 ---
 
-An **organization** in Arlo can have multiple farms. This is useful when you manage several agricultural properties under the same company or family group.
+An organization can have several farms. Each farm's data is separate: lots, records and reports never mix.
 
----
+## Add a farm
 
-## Access Your Organization
+Owners and admins only.
 
-To view all farms in your organization:
+1. Open the user menu (your name, at the bottom of the sidebar) and click the organization name. If you have several, go through **All organizations**.
+2. Click **Create Farm**.
+3. Fill name, country, city and address. Region is optional.
+4. Click **Create farm**.
 
-1. From any farm, click **"Go to [your organization name]"** in the bottom sidebar menu
-2. You'll see your organization page with all available farms
+You land on the new farm's **Lots**. Every owner and admin can access it; other users need it ticked under **Farm access** (see [Users and permissions](/en/getting-started/users-roles/)).
 
-### Farm View
+## Switch farms
 
-On the organization page you'll find:
+Use any of these:
 
-- **Organization name** at the top
-- **Farm cards** showing each farm with:
-  - Farm name
-  - Full address
-  - Number of configured lots
-  - Country
+- User menu → pick the farm.
+- **Search…** (⌘K / Ctrl K) → type the name and pick **Switch to {farm}**.
+- **Organizations** → **Open farm**.
 
-Click any card to access that farm directly.
+When you sign in again, Arlo opens the last farm you used.
 
----
+## Create another organization
 
-## Create a New Farm
+1. Open your organization's page from the user menu and click **Back to organizations**.
+2. On **Organizations**, click **Create organization**.
 
-:::note[Required permissions]
-Only users with **Owner** or **Admin** role can create new farms.
-:::
+The button shows only if you are an owner in some organization or don't belong to any yet.
 
-### Steps to create a farm
+Each organization has its own users, roles and plan. Your role can differ in each one.
 
-1. Access your organization page
-2. Click the **"Create Farm"** button in the top right corner
-3. Complete the form with the new farm's information:
+## FAQ
 
-| Field            | Description                             |
-| ---------------- | --------------------------------------- |
-| **Name**         | Identifying name for the farm           |
-| **Country**      | Determines timezone and currency format |
-| **Region/State** | Administrative division of the country  |
-| **City**         | City or municipality where it's located |
-| **Address**      | Physical address of the farm            |
+**Which currency and language does the new farm use?** Those of the country you pick. Change them in **Settings → Farm** (see [Create and set up your farm](/en/getting-started/farm-setup/)).
 
-4. Click **"Create farm"** to finish
+**Why can't a user see the new farm?** If they aren't an owner or admin, edit them in **Settings → Users** and tick the farm under **Farm access**.
 
-### After creating the farm
+## Related
 
-Once created, you'll be redirected to the new farm's **Lots** page, where you can:
-
-- Upload your lot polygons from a GeoJSON file
-- Create lots manually
-- Configure information for each lot
-
-:::tip[Initial setup]
-After creating lots, remember to visit **Settings** to adjust:
-
-- Field cycle length (ISO weeks)
-- Currency for financial reports
-- Other farm-specific options
-  :::
-
----
-
-## Switch Between Farms
-
-There are two ways to switch between farms:
-
-### From the user menu
-
-1. Click your name in the bottom sidebar menu
-2. Select the farm you want to switch to
-
-### From the organization page
-
-1. Click **"Go to [organization]"** in the sidebar menu
-2. Select the farm by clicking its card
-
----
-
-## Permissions and Access
-
-Users in your organization can have different access levels to each farm:
-
-| Role           | Create Farms | View Farms | Switch Farms |
-| -------------- | ------------ | ---------- | ------------ |
-| Owner          | ✓            | ✓          | ✓            |
-| Admin          | ✓            | ✓          | ✓            |
-| Employee       | ✗            | ✓          | ✓            |
-| Monitor        | ✗            | ✓          | ✓            |
-| Sales Operator | ✗            | ✓          | ✓            |
-
-:::caution[Important]
-Module permissions (Sanitation, Field Tasks, etc.) are configured per organization, not per individual farm. A user with Sanitation permissions will have access to that module across all farms in the organization.
-:::
-
----
-
-## Next Steps
-
-After creating your farm, continue with the complete setup:
-
-**[Farm Setup →](/en/getting-started/farm-setup/)**
-
-Or add users to your organization:
-
-**[Users & Roles →](/en/getting-started/users-roles/)**
+- [Create and set up your farm](/en/getting-started/farm-setup/)
+- [Users and permissions](/en/getting-started/users-roles/)
+- [Lots](/en/getting-started/lots/)

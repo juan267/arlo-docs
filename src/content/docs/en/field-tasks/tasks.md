@@ -1,82 +1,58 @@
 ---
-title: Field Tasks
-description: Define and standardize the work performed on your farm for accurate cost tracking and planning.
+title: Field task catalog
+description: Create your farm's field tasks with their unit, cost method and price, their default supplies, and your own units.
 ---
 
-**Field Tasks** (Labores) are the building blocks of your farm's operations. They represent standardized types of work, such as "Manual Weeding," "Pruning," or "Fertilizing." By defining these tasks clearly, you can track costs precisely and plan your labor cycles effectively.
+The catalog holds each kind of work your contractors do, with its unit and how it's paid. You use it when planning and logging work.
 
----
+You need at least one [contractor](/en/field-tasks/contractors/) before you create the first field task on this page, and Field Tasks write permission.
 
-## 1. Creating a Field Task
+## Create a field task
 
-Navigate to **Farm → Field Tasks** and click **Add Field Task**.
+1. Go to **Farm → Field Tasks**.
+2. Click **New Field Task**.
+3. Enter the **Name**. It can't repeat among active field tasks.
+4. Choose the **Default cost method**: **Task/output unit** (quantity × price) or **Work day** (work days × work-day rate).
+5. Choose the **Unit**. If you pick jornal, the method is set to **Work day**.
+6. Fill the **Price per {unit}**: leave it blank if the price changes each time, or enter 0 for unpaid work.
+7. Click **Create Field task**.
 
-:::important[Create Once, Use Forever]
-Field tasks are designed to be created **only once**. Once you have defined a task (e.g., "Pruning"), you can reuse it in as many **Field Cycles** as needed over the years. You don't need to create a new task for every cycle or every month; simply select it from the list when planning your cycle.
+Optional fields:
+
+- **Code**: if you leave it blank, Arlo generates one. You can also use **Generate code**.
+- **Recommended frequency (days)**: flags overdue lots in [Coverage](/en/field-tasks/reports/#review-a-field-tasks-coverage).
+- **Tags**: group field tasks in cost reports. With Bagging on, the **Bagging** tag offers **Record Bagging** when you log on a bagging lot.
+
+:::caution
+The price is copied onto each cycle field task and log when it's created. If you change it later, it only applies to new work.
 :::
 
-### Field Meanings
+## Add default supplies
 
-- **Name:** A descriptive name for the task (e.g., "Guadaña de Calles").
-- **Code:** A unique shorthand identifier (e.g., "GUA-01"). This is used for quick searching and bulk uploads.
-- **Default Price:** The standard amount paid to a contractor per unit of this task. The currency follows your farm's configuration.
+On the field task's page, in the **Default Supplies** card, click **Add Supply** and enter the **Default Quantity**. These supplies fill the "Supply plan" when you schedule the task in a cycle. Requires the [Supplies](/en/supplies/introduction/) module.
 
-:::caution[Price Updates]
-If you update the **Default Price** of a task, the system will automatically recalculate the budgeted and actual costs for all **active or future Field Cycles**. Cycles that have already ended will retain their original costs to protect your historical records.
-:::
+## Manage units
 
-- **Task Unit:** The metric used to measure progress. Common examples include _Tree_, _Palm_, _Lot_, or _Meter_.
-- **Description:** Additional context about the task's requirements or standards.
+Go to **Modules → Field Tasks → Units**. **Arlo's units** (tree, hectare, jornal, hour…) can't be edited.
 
----
+- **Add unit**: lowercase, with the same word for one or many. It can't be called jornal or day.
+- **Edit**: renames it. If you type another unit's name, you can **Merge**: its field tasks move to that unit, with no change to prices or quantities.
+- **Delete**: only when no field task uses the unit.
 
-## 2. Best Practice: Segregating Tasks
+## Import field tasks from Excel
 
-A common mistake is to create broad, catch-all tasks like "Integrated Pest Management" or "General Maintenance." For professional cost tracking, **it is best to separate tasks by specific action.**
+1. On **Field Tasks**, click **Configure field tasks from Excel**.
+2. Click **Download setup template** and fill it in.
+3. Click **Upload and process setup** (.csv, .xlsx or .xls).
 
-### Why Segregate?
+An existing code updates that field task. The result arrives by email. **Export current field tasks** downloads the catalog.
 
-Consider "Manejo de Malezas" (Weeding). Instead of one task, create:
+## Archive or reactivate a field task
 
-1.  **Guadaña para Calles:** Measured in meters or lots.
-2.  **Plateo Manual:** Measured in trees.
-3.  **Plateo Químico:** Measured in trees and linked to supply usage.
+Use **Archive** in the row. The task no longer appears in new plans, but its logs and supply exits are kept. To bring it back, go to the **Inactive** tab.
 
-**Benefits:**
+## Related
 
-- **Accurate Costing:** You might pay differently for manual work vs. machinery work.
-- **Efficiency Insights:** You can see if "Plateo Manual" is becoming too expensive compared to "Plateo Químico."
-- **Granular Planning:** You can schedule guadaña for one lot and plateo for another within the same cycle.
-
----
-
-## 3. Bulk Uploads and Updates
-
-For farms with a large volume of data, the **Bulk Upload** tool is the most efficient way to manage your task catalog. You can find this option via the **Bulk Upload** button on the Field Tasks index.
-
-### How the Process Works
-
-1.  **Download the Template:** Click **Download Template (.xlsx)**. The system generates a smart file that includes:
-    - **Existing Tasks:** Your current catalog as sample data so you can simply edit them.
-    - **Data Validations:** Dropdowns for columns like "Task Unit" to prevent typing errors.
-    - **Instructions Sheet:** Details on the expected format for each column.
-2.  **Prepare the Data:** Fill in or edit the information in the Excel file.
-3.  **Upload the File:** Drag and drop your file into the upload area.
-
-### Bulk Updates (e.g., Yearly Price Adjustments)
-
-The system uses the **Code** of the task to identify whether to create a new record or update an existing one.
-
-- **If the code already exists:** The system will update the name, description, and price of that task. This is ideal for **yearly price adjustments**: download the template with current prices, update them in Excel, and re-upload.
-- **If the code is new:** A new field task will be created.
-
-### Notifications and Error Reports
-
-Once the file is processed, you will receive an **email** with a summary of the results:
-
-- **Success:** How many tasks were created and how many were updated.
-- **Errors:** If there were any issues (e.g., an invalid unit or a database error), the email will include an **Excel Error Report**. This report tells you exactly which row failed and why, so you can fix and re-upload only the corrected rows.
-
-:::tip[Efficiency]
-Use bulk upload not just for initial setup, but as your primary maintenance tool to keep your labor costs updated year after year.
-:::
+- [Contractors and crews](/en/field-tasks/contractors/)
+- [Plan a field cycle](/en/field-tasks/cycles/)
+- [Bulk uploads](/en/advanced/bulk-uploads/)

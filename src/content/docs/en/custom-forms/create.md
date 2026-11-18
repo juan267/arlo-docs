@@ -1,178 +1,72 @@
 ---
-title: Create Forms
-description: Learn to design custom forms with different field types, validations, and conditional dependencies.
+title: Create a form
+description: Create a custom form, add fields with conditions and calculations, and load responses from Excel.
 ---
 
-This guide takes you step by step through creating a custom form, from basic setup to advanced features like conditional dependencies.
+Create a form with one question per field. You need write permission on Custom Forms.
 
----
+## Create the form
 
-## Create a New Form
+1. Go to **Modules → Forms → Custom Forms**.
+2. Click **New Custom Form**.
+3. Enter the **Name** and save.
 
-### Access the module
+The **Code** is optional and unique; it can't start with 0 or be only digits. After saving, you land on the form's page.
 
-1. Go to **Custom Forms** in the sidebar
-2. Click **Create Form** or the (+) button
+## Add fields
 
-### Basic information
+1. On the **Fields** card, click **Add Field**.
+2. Enter the **Name**. It's saved in lowercase and can't repeat within the form.
+3. Choose the **Field type** and fill in its options.
+4. Tick **Required** if the question is mandatory.
+5. Save the field.
 
-| Field | Description | Example |
-|-------|-------------|---------|
-| **Name** | Form title | "Safety Checklist" |
-| **Description** | Purpose and use | "Daily work conditions inspection" |
+| Type | Use |
+|---|---|
+| **Text**, **Textarea** | Short or long text, with optional length or **Pattern**. |
+| **Number** | Measurements, with optional **Minimum Value**, **Maximum Value** and **Step**. |
+| **Descriptive Number** | A number read as text, such as a tree ID. |
+| **Yes/No** | Yes or no. Can't be required. |
+| **Select Field**, **Radio** | One option from a list. Add each with **Add Option**. |
+| **Date**, **Date and Time** | A date, with or without time. |
+| **Photo/File** | One file per field. |
+| **Association** | A farm record (lot, supply, contractor…), set by the **Associated Model**. |
+| **Calculated** | A formula over other fields. |
 
----
+The type can't change once the field has answers.
 
-## Add Fields
+## Show a field based on another answer
 
-### Basic process
+In **Dependency Field**, pick a Yes/No field on the same form and, in **Value**, **Yes** or **No**. The field only appears when that's true; while hidden, it isn't required.
 
-1. In the form editor, click **Add Field**
-2. Select the field type
-3. Configure field properties
-4. Repeat for each needed field
+## Calculate a value
 
-### Common properties
+In a **Calculated** field, click Number or Calculated fields to insert them, and add operators or functions (sqrt, round, min, max…). It's computed on submit: not shown while filling in, but shown on the response and in the export.
 
-| Property | Description |
-|----------|-------------|
-| **Label** | The question or name the user will see |
-| **Required** | Must be completed to finalize |
-| **Placeholder** | Help text inside the field |
-| **Description** | Additional instructions |
+If your plan doesn't include calculations, the type shows as **Calculated (Upgrade Required)**.
 
----
+## Reorder, duplicate and delete fields
 
-## Field Types in Detail
+Drag a field to reorder it; the icons on its row edit, duplicate or delete it. Deleting a field removes it, with its dependent fields, from future responses. Past responses keep it, and you can **Recover** the field from **Deleted fields**.
 
-### Short text
+## Edit or delete the form
 
-For brief single-line answers.
+On **Form Details**, use the edit or delete icon. To delete, tick the confirmation box and click **Delete Form**.
 
-**Available validations:**
-- Minimum/maximum length
-- Pattern (regular expression)
-
-### Long text
-
-For extended descriptions or comments.
-
-### Number
-
-For quantities, measurements, or counts.
-
-**Available validations:**
-- Minimum value
-- Maximum value
-- Number of decimals
-
-### Single selection
-
-For choosing one option from a list.
-
-**Presentation variants:**
-- Dropdown (dropdown list)
-- Radio buttons
-
-### Multiple selection
-
-For choosing several options.
-
-### Date
-
-For capturing dates.
-
-### Time
-
-For capturing times.
-
-### Photo
-
-For capturing images.
-
-:::tip[Multiple photos]
-You can allow multiple photos in a single field. Useful for documenting different angles or problems.
+:::caution
+Deleting a form deletes all its responses and can't be undone.
 :::
 
-### Signature
+## Load responses from Excel
 
-For digital signatures.
+1. On the form's page, click **Download Template**.
+2. Fill in one row per response.
+3. Click **Bulk Upload**, choose the CSV or XLSX file and click **Upload**.
 
-### Location
+Each row becomes a submitted response under your name. Photo/File and dependent fields aren't included. You get an email when it's done.
 
-For capturing GPS coordinates.
+## Related
 
----
-
-## Conditional Dependencies
-
-Dependencies allow showing or hiding fields based on previous answers.
-
-### When to use dependencies?
-
-- When a field only applies if another has a certain value
-- To simplify long forms
-- To guide the user according to their responses
-
-### Basic example
-
-```
-Field 1: "Were problems detected?"
-  Type: Single selection
-  Options: Yes, No
-
-Field 2: "Describe the problems"
-  Type: Long text
-  Depends on: Field 1 = "Yes"
-```
-
-In this case, field 2 only appears if the user selects "Yes" in field 1.
-
----
-
-## Organize Fields
-
-### Field order
-
-You can reorder fields by dragging them to the desired position. The order in the editor is the order the user will see.
-
----
-
-## Preview and Test
-
-### Preview
-
-Before publishing, use the **Preview** function to:
-
-- See how the form will look on devices
-- Test conditional dependencies
-- Verify required fields are correct
-
-### Test with real data
-
-1. Save the form
-2. Create a test response
-3. Verify everything works as expected
-4. Delete the test response if needed
-
----
-
-## Activate and Deactivate
-
-### Active status
-
-- Form is available for creating responses
-- Appears in available forms list
-
-### Inactive status
-
-- Form cannot receive new responses
-- Existing responses are maintained
-- Useful for temporary or under-review forms
-
----
-
-## Next Steps
-
-1. **[Fill forms](/en/custom-forms/fill/)** - Capture responses
-2. **[Export data](/en/custom-forms/export/)** - Get data for analysis
+- [Fill forms](/en/custom-forms/fill/)
+- [Custom forms](/en/custom-forms/introduction/)
+- [Bulk uploads](/en/advanced/bulk-uploads/)

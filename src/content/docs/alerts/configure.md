@@ -1,335 +1,62 @@
 ---
-title: Configurar Alertas
-description: Aprende a crear alertas personalizadas con condiciones, agregaciones, umbrales y destinatarios.
+title: Alertas de sanidad
+description: Crea, edita, desactiva y elimina alertas sobre las preguntas de un formulario de sanidad, a mano o con IA.
 ---
 
-Esta guía te lleva paso a paso a través del proceso de crear una alerta, desde definir la condición hasta seleccionar los destinatarios.
+Una alerta de sanidad vigila una pregunta de un formulario y envía un correo cuando el valor cruza tu umbral.
 
----
+Necesitas permiso de escritura en Sanidad. Las preguntas de texto, foto y descriptivas no se pueden vigilar.
 
-## Crear una Nueva Alerta
+## Crear una alerta
 
-### Acceder a la configuración
+1. Ve a **Módulos → Sanidad → Formularios** y abre el formulario.
+2. En la tarjeta **Alertas**, haz clic en **Crear Alerta**.
+3. Escribe el **Nombre de la Alerta**.
+4. Elige el **Modo de Evaluación**:
+   - **Tiempo real**: revisa cada ruta apenas se sube.
+   - **Diaria**: revisa las rutas del día a las 00:00 UTC (7:00 p. m. en Colombia).
+   - **Semanal**: revisa la semana de lunes a domingo.
 
-1. Ve a **Alertas** en el menú lateral
-2. Haz clic en **Nueva Alerta** o el botón (+)
-3. Se abre el formulario de configuración
+   Diaria y semanal suman todos los lotes. Para juzgar cada ruta, usa **Tiempo real**.
+5. En **Condiciones de Alerta**, elige el **Campo Personalizado**, el **Método de Agregación**, el **Operador** y el **Valor de Umbral**.
+6. En **Destinatarios de Notificación**, deja activo **Notificar destinatarios globales** o marca usuarios en **Destinatarios Adicionales**.
+7. Haz clic en **Crear Alerta**.
 
-### Información básica
+Al guardar, una alerta en tiempo real se revisa con la próxima ruta. Las diarias y semanales, en su próxima revisión.
 
-| Campo | Descripción | Ejemplo |
-|-------|-------------|---------|
-| **Nombre** | Identificador de la alerta | "Ácaros - Nivel crítico" |
-| **Descripción** | Qué detecta y por qué importa | "Alerta cuando el conteo de ácaros supera el umbral de acción" |
-| **Módulo** | De dónde vienen los datos | Sanidad, Labores, etc. |
-| **Prioridad** | Nivel de urgencia | Crítica, Alta, Media, Baja |
-| **Activa** | Si la alerta está habilitada | Sí/No |
+**Métodos según el tipo de pregunta:**
 
----
+| Pregunta | Métodos |
+|---|---|
+| Número | **Suma**, **Promedio**, **Mediana**, **Mínimo**, **Máximo** o **Conteo** (cuántas respuestas) |
+| Si/No | **Porcentaje de muestras** (incidencia) o **Cantidad de casos** |
+| Selección o Radio | Con una **Opción Objetivo**: **Promedio** es el % de respuestas que la marcan; **Suma**, cuántas |
 
-## Definir la Condición
+- **% presencia por árbol** aparece en preguntas con presencia por árbol activada.
+- **Valor de ruta** compara el valor de la ruta. Solo en tiempo real, para preguntas de número o cálculo a nivel de ruta.
+- En porcentajes escribe 10 para 10 %, entre 0 y 100. **Entre** pide **Valor Mínimo** y **Valor Máximo**, ambos incluidos.
 
-### Seleccionar el campo
+## Crear alertas con IA
 
-Elige qué dato se evaluará:
+1. En la tarjeta **Alertas** del formulario, haz clic en **Configurar con IA**.
+2. Opcional: describe el **Enfoque de Monitoreo** y elige la **Sensibilidad de Alertas**: **Conservadora**, **Balanceada** o **Agresiva**.
+3. Haz clic en **Siguiente** y luego en **Crear Alertas con IA**.
 
-```
-Módulo: Sanidad
-Formulario: Monitoreo de Plagas
-Campo: Conteo de ácaros
-```
+La IA crea y guarda de 2 a 6 alertas de inmediato; revísalas después. Necesitas además el permiso **Chat IA**.
 
-### Seleccionar el operador
+## Editar, desactivar o eliminar
 
-| Operador | Significado | Uso típico |
-|----------|-------------|------------|
-| `>` | Mayor que | Supera umbral máximo |
-| `>=` | Mayor o igual | Alcanza umbral |
-| `<` | Menor que | Cae bajo mínimo |
-| `<=` | Menor o igual | Alcanza mínimo |
-| `=` | Igual a | Valor específico |
-| `!=` | Diferente de | Excluir valor |
-| `entre` | En rango | Dentro de límites |
-| `contiene` | Incluye texto | Para campos de texto |
+- **Editar**: en **Finca → Alertas**, haz clic en **Editar**. Guarda con **Actualizar Alerta**.
+- **Desactivar**: usa el botón de activar en la tarjeta **Alertas** del formulario. Una alerta desactivada se sigue revisando, pero no envía correos.
+- **Eliminar**: solo desde la tarjeta **Alertas**, con el botón de papelera. Necesitas permiso de eliminación en Sanidad.
 
-### Establecer el valor
-
-El valor contra el que se compara:
-
-```
-Campo: Conteo de ácaros
-Operador: >
-Valor: 5
-
-Interpretación: Alerta cuando ácaros > 5
-```
-
-### Condiciones múltiples (AND/OR)
-
-Para alertas complejas, puedes combinar condiciones:
-
-**AND (todas deben cumplirse):**
-```
-Condición 1: Ácaros > 5
-Y
-Condición 2: Lote = "Norte"
-
-Resultado: Alerta solo si hay más de 5 ácaros EN el Lote Norte
-```
-
-**OR (al menos una debe cumplirse):**
-```
-Condición 1: Ácaros > 5
-O
-Condición 2: Trips > 3
-
-Resultado: Alerta si hay muchos ácaros O muchos trips
-```
-
----
-
-## Configurar Agregación
-
-Para evaluar datos de múltiples registros en conjunto.
-
-### ¿Cuándo usar agregación?
-
-- Cuando un solo registro no es significativo
-- Para promedios o totales de un período
-- Para comparar entre lotes o grupos
-
-### Funciones de agregación
-
-| Función | Descripción | Ejemplo |
-|---------|-------------|---------|
-| **Suma** | Total de valores | Suma de unidades cosechadas |
-| **Promedio** | Media de valores | Promedio de ácaros por árbol |
-| **Máximo** | Valor más alto | Máximo nivel de plaga |
-| **Mínimo** | Valor más bajo | Mínimo rendimiento |
-| **Conteo** | Cantidad de registros | Número de alertas previas |
-
-### Agrupar por
-
-Define la granularidad de la agregación:
-
-```
-Función: Promedio
-Campo: Conteo de ácaros
-Agrupar por: Lote
-
-Resultado: Se calcula el promedio de ácaros para cada lote
-           Alerta si el promedio de cualquier lote > umbral
-```
-
-### Período de agregación
-
-El rango de tiempo a considerar:
-
-| Período | Uso |
-|---------|-----|
-| **Último registro** | Evaluación en tiempo real |
-| **Últimas 24 horas** | Tendencia diaria |
-| **Última semana** | Tendencia semanal |
-| **Mes actual** | Evaluación mensual |
-
----
-
-## Seleccionar Destinatarios
-
-### Usuarios específicos
-
-1. Busca usuarios por nombre o correo
-2. Selecciona los que deben recibir la alerta
-3. Pueden ser de cualquier rol
-
-### Por rol
-
-Selecciona todos los usuarios con cierto rol:
-
-- Todos los Propietarios
-- Todos los Administradores
-- Supervisores específicos
-
-### Correos externos
-
-Para notificar a personas que no tienen cuenta en Arlo:
-
-```
-agronomía@consultora.com
-gerencia@fincaexterna.com
-```
-
-:::caution[Correos externos]
-Los correos externos solo reciben notificaciones por email, no pueden ver detalles en la aplicación.
+:::caution
+Al eliminar una pregunta del formulario se eliminan también las alertas que la usan.
 :::
 
----
+## Relacionado
 
-## Configurar Notificaciones
-
-### Canales de notificación
-
-| Canal | Descripción |
-|-------|-------------|
-| **En app** | Aparece en el centro de notificaciones |
-| **Correo** | Se envía email a destinatarios |
-| **Push** | Notificación móvil (si app instalada) |
-
-### Contenido del mensaje
-
-Puedes personalizar el mensaje usando variables:
-
-```
-Plantilla:
-"⚠️ {campo} ({valor}) superó umbral ({umbral}) en {lote}"
-
-Resultado:
-"⚠️ Ácaros (8) superó umbral (5) en Lote Norte"
-```
-
-Variables disponibles:
-- `{campo}` - Nombre del campo evaluado
-- `{valor}` - Valor que disparó la alerta
-- `{umbral}` - Umbral configurado
-- `{lote}` - Lote afectado (si aplica)
-- `{fecha}` - Fecha del evento
-- `{usuario}` - Usuario que registró el dato
-
----
-
-## Control de Frecuencia
-
-### Período de enfriamiento (Cooldown)
-
-Tiempo mínimo entre alertas del mismo tipo:
-
-```
-Cooldown: 6 horas
-
-Si la alerta se dispara a las 10:00 AM:
-- 11:00 AM: Se suprime
-- 2:00 PM: Se suprime
-- 4:00 PM: Se permite (pasaron 6 horas)
-```
-
-### Máximo de notificaciones
-
-Límite de notificaciones por período:
-
-```
-Máximo: 10 por día
-
-Notificaciones 1-10: Se envían
-Notificación 11+: Se registran pero no se envían
-```
-
----
-
-## Ejemplos Completos
-
-### Alerta de plaga crítica
-
-```yaml
-Nombre: "Ácaros - Nivel crítico"
-Módulo: Sanidad
-Prioridad: Alta
-
-Condición:
-  Campo: Conteo de ácaros
-  Operador: >
-  Valor: 5
-
-Agregación: Ninguna (tiempo real)
-
-Destinatarios:
-  - Administrador de finca
-  - Ingeniero agrónomo externo
-
-Notificaciones:
-  - En app: Sí
-  - Correo: Sí
-
-Cooldown: 24 horas
-```
-
-### Alerta de inventario bajo
-
-```yaml
-Nombre: "Fertilizante bajo mínimo"
-Módulo: Insumos
-Prioridad: Media
-
-Condición:
-  Campo: Cantidad en existencia
-  Operador: <
-  Valor: (referencia a campo "Cantidad mínima" del producto)
-
-Agregación:
-  Función: Suma
-  Agrupar por: Producto
-
-Destinatarios:
-  - Encargado de compras
-
-Notificaciones:
-  - En app: Sí
-  - Correo: Sí (resumen diario)
-
-Cooldown: 7 días
-```
-
-### Alerta de sobrecosto
-
-```yaml
-Nombre: "Ciclo sobre presupuesto"
-Módulo: Labores
-Prioridad: Alta
-
-Condición:
-  Campo: Porcentaje de variación (real vs presupuesto)
-  Operador: >
-  Valor: 10  (10% sobre presupuesto)
-
-Agregación:
-  Función: Suma
-  Agrupar por: Ciclo de campo
-  Período: Actual
-
-Destinatarios:
-  - Gerente de operaciones
-  - Propietario
-
-Notificaciones:
-  - En app: Sí
-  - Correo: Sí (inmediato)
-
-Cooldown: 48 horas
-```
-
----
-
-## Probar una Alerta
-
-### Vista previa
-
-Antes de activar, usa la función de vista previa:
-
-1. Configura la alerta
-2. Haz clic en **Vista Previa**
-3. El sistema muestra qué registros existentes dispararían la alerta
-4. Ajusta si es necesario
-
-### Alerta de prueba
-
-1. Guarda la alerta
-2. Haz clic en **Enviar Prueba**
-3. Recibes una notificación de prueba
-4. Verifica que llegue correctamente
-
----
-
-## Próximos Pasos
-
-1. **[Alertas con IA](/alerts/ai-alerts/)** - Deja que la IA sugiera configuraciones
-2. **[Configuración de finca](/alerts/farm-settings/)** - Ajusta parámetros globales
-3. **[Gestionar notificaciones](/alerts/manage/)** - Administra las alertas recibidas
+- [Alertas](/alerts/overview/)
+- [Preguntas del formulario](/sanitation/forms/custom-fields/)
+- [Ajustes de alertas y reportes por email](/alerts/settings/)
+- [Asistente de IA](/assistant/overview/)

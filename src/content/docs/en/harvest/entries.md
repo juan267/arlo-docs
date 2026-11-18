@@ -1,77 +1,57 @@
 ---
-title: Harvest Entries
-description: Record the actual harvest data as it arrives from the field.
+title: Harvest entries
+description: Record what comes in from the field by scale or by counting units, from the web, a phone offline, WhatsApp or an import.
 ---
 
-**Harvest Entries** are the core records of daily harvest: time, lot, group, unit count, and net weight.
+A harvest entry is what actually came in from the field: lot, group, unit, count and net weight. Arlo adds up each day's entries by lot and group and compares them with the [schedule](/en/harvest/scheduling/).
 
-The farm enables one or both flows in **Harvest → Harvest entry configuration**:
+## Record an entry
 
-- **With vehicle:** net weight = scale weight minus empty vehicle weight.
-- **Without vehicle:** net weight = harvest unit capacity × quantity (overridable if a unit was not full).
+1. Go to **Data entry → Harvest Entries**.
+2. Click **Add harvest entry**.
+3. If the farm uses both flows, choose **With vehicle** or **Without vehicle**.
+4. Choose the **Entry date**, the lot, the harvest group and the harvest unit.
+5. Enter the **Harvest units**, a whole number.
+6. With vehicle: choose the vehicle and enter the **Scale weight** and **Empty vehicle weight**. Without vehicle: check the **Net weight**.
+7. Click **Save harvest entry**.
 
-If both are on, pick the flow when creating an entry.
+The day's actual harvest updates. If no cycle covers that day, Arlo [creates one](/en/harvest/cycles/).
 
----
+**Scale ticket code** and **Field statement code** are optional.
 
-## 1. Requirements Before Starting
+## Understand net weight
 
-Both flows need **harvest groups**, **lots**, and **harvest units**.
+- **With vehicle**: scale weight − empty weight. A vehicle's first entry of the day asks for the empty weight; later entries that day copy it.
+- **Without vehicle**: unit capacity × count. Correct it if a unit wasn't full.
 
-The **with-vehicle** flow also needs **vehicles** with empty weight. The **without-vehicle** flow does not.
+## Record offline or on WhatsApp
 
----
+In the [installed app](/en/getting-started/mobile-and-search/), the form works without internet. Entries show as **pending sync** and send on their own when the connection returns.
 
-## 2. Field Meanings
+On [WhatsApp](/en/assistant/whatsapp/), write "harvest" and answer lot, group, unit and count; confirm with "yes". It creates an entry without a vehicle, so the **Without vehicle** flow must be on.
 
-Path: **Harvest → Harvest Entries → Add Harvest Entry**. Use the form your farm shows.
+## Import past entries
 
-### Shared
+1. Click **Import harvest entries**, then **Download template**.
+2. Fill one row per entry: date and time, lot, group, unit and number of units.
+3. Upload the file (CSV, XLSX or XLS).
 
-- **Entry Time:** When the harvest was recorded.
-- **Lot:** Where the crop was harvested.
-- **Harvest Group:** Which team did the work.
-- **Harvest Units:** Number of containers (crates, bins, etc.).
-- **Scale Ticket Code** and **Field Statement Code:** Optional tracking.
+Each row is an entry without a vehicle. The upload runs in the background and the result arrives by email. **Download current entries** exports the list in the same template.
 
-### With vehicle
+## Edit or delete an entry
 
-- **Vehicle:** The vehicle that delivered the crop.
-- **Scale Weight:** Total weight (vehicle + crop).
-- **Empty Vehicle Weight:** Tare. The system remembers a vehicle's empty weight for the current day and suggests it on later trips.
-- **Net Weight:** Scale weight minus empty vehicle weight.
+Use the pencil to edit (write permission) and the trash to delete (delete permission). Filter the list by date, vehicle, lot, group or week.
 
-### Without vehicle
+## Entries from statements
 
-- **Harvest Unit:** Container with a known capacity. Net weight is capacity × quantity.
-- **Net Weight:** Calculated; override it if a unit was not full.
+With **Create harvest entries from statements** on in [Statement settings](/en/statements/configuration/), each statement creates its entries when it leaves Draft, dated on the shipping date and tagged **Remisión**. While it's on, entries can't be created by hand, by import, by the Assistant or on WhatsApp.
 
-**Average unit weight** (when it applies): net weight divided by unit count.
+:::note
+[Bagging](/en/bagging/introduction/) counts bunches and doesn't create harvest entries. Harvest kg only come from this page or from statements.
+:::
 
----
+## Related
 
-## 3. How Weights are Used
-
-The system uses the **Measured** weight system to ensure accuracy:
-
-- **Automatic Conversions:** You can enter weights in different units (kg, lb, tons), and the system will normalize them for reporting.
-- **Precision:** It handles decimal values to ensure your total farm yields are accurate to the gram if needed.
-- **Validation:** The system prevents saving entries with a net weight of zero or negative values.
-
----
-
-## 4. Automatic Aggregation
-
-Once you save a Harvest Entry, the system doesn't just store it; it automatically:
-
-1.  **Updates Daily Actuals:** It groups all entries for the same day, lot, and group into a **Harvest Actual** record.
-2.  **Recalculates Performance:** It immediately compares the new total against any planned schedules to update your performance indicators (Green/Amber/Blue).
-3.  **Updates Reports:** All charts and KPI cards in the Reports dashboard are updated in real-time.
-
----
-
-## 5. Best Practices
-
-- **Real-time Entry:** Record entries as they happen to ensure your performance dashboards always reflect the current state of the farm.
-- **Verify Scale Tickets:** Always double-check the Scale Ticket Code to maintain a clear audit trail.
-- **Monitor Averages:** Keep an eye on the "Average Unit Weight." If it deviates significantly from your Harvest Unit capacity, it might indicate uneven filling of containers or an error in the unit count.
+- [Harvest plan and inventory](/en/harvest/scheduling/)
+- [Vehicles, units and groups](/en/harvest/setup/)
+- [WhatsApp](/en/assistant/whatsapp/)

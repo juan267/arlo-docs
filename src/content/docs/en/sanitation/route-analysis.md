@@ -1,59 +1,50 @@
 ---
-title: Analyzing Route Results
-description: Learn how to review and analyze the data collected during a sanitation route.
+title: Review a route
+description: Review the map, results, photos, alerts and AI debrief of a sanitation route.
 ---
 
-Once a sanitation route is completed and uploaded, you can perform a deep analysis of the findings. The **Route Details** page provides a comprehensive overview of the field data, combining AI insights, statistical summaries, and interactive maps.
+A route's page shows everything the monitor recorded: map, results, photos, alerts and the AI debrief. Open it from a calendar card, from **Sanitation Routes** on a lot, from **Recent routes** in the reports or from the map report.
 
-## General Information
-At the top of the page, you will find the basic context of the inspection:
-- **Lot & Form**: Which area was inspected and what protocol was used.
-- **Monitor**: Who performed the work.
-- **Dates**: When the route was scheduled and when it was actually completed.
-- **Status**: Indicates if the route was successful or if there were delays.
+## Read the route details
 
----
+The header shows lot, form, monitor, status, **Due at**, **Completed at** and **Trees inspected**. It compares the tree target with the **percentage sampled** and flags when the target wasn't met.
 
-## Arlo AI: Automated Debrief
-Arlo uses artificial intelligence to help you make sense of large amounts of data instantly. The **AI Debrief** section includes:
+The download icon in the header downloads an Excel file with the completed route's raw data.
 
--   **Summary**: A plain-language overview of the most important findings.
--   **Key Findings**: Highlights specific issues (e.g., "High mite infestation in the North sector") with severity levels (High, Medium, Low) and trends (Increasing, Stable, Decreasing).
--   **Recommended Actions**: Specific, prioritized suggestions on what to do next (e.g., "Prioritize chemical application in Lot A").
--   **Data Quality**: An assessment of how reliable the data is based on the coverage of the lot.
+## Check the map
 
----
+The map draws trees in the order they were visited, with **Heatmap** and **Presence** layers. Points outside the lot are hidden. **GPS quality** shows the % of points with a reliable location, points with no location, sudden jumps and trees recorded at the same spot.
 
-## Triggered Alerts
-If you have configured **Alerts** for your forms, any critical conditions met during the route will be displayed here. For example, if the "Average pH" exceeds your threshold, a warning card will appear showing exactly what triggered it.
+Click a tree to see its answers and photos, and a Google Maps link for walking directions. From there you can also delete the tree: Arlo renumbers the trees and rebuilds the reports.
 
----
+## Check the results
 
-## Statistical Summaries
-The system automatically aggregates data from every point collected:
+The **Results**, **Trees** and **Samples** tables summarize each question:
 
--   **Totals**: Total trees in the lot vs. trees actually inspected.
--   **Section Summaries**: Detailed tables for **Route**, **Tree**, and **Sample** levels.
--   **Aggregations**: For numeric fields, you will see the **Sum**, **Average**, and **Median**. For checkboxes, you will see the **Incidence Percentage** (how many trees were affected).
+- Yes/No: positive % and negative %.
+- Numbers: sum, average, median and maximum.
+- Choices: the spread of answers.
 
----
+Deleted questions appear under **Deleted fields**. **View Images and Files** opens the photos grouped by route, tree and sample, and warns when required photos are missing. **Triggered Alerts** lists the alerts the route triggered, with their value and threshold.
 
-## Interactive Map Capabilities
-The map is a powerful tool for geographic analysis. You can use the following features:
+## Compare with another route
 
-### 1. Layers and Toggles
-Use the map controls to toggle different views:
--   **Heatmaps**: Visualize the intensity of a problem (e.g., where the pest pressure is highest).
--   **Markers**: See the exact location of every tree or finding.
--   **Route Path**: See the actual walking path taken by the monitor (useful for verifying coverage).
+1. Click **Compare routes**.
+2. Pick another completed route of the same form on the same lot.
 
-### 2. Investigating Specific Trees
-Every point on the map is interactive. 
--   **Navigate**: Click on a marker to open the **Tree Details** page.
--   **Details**: Here you can see the specific GPS coordinates, all answers provided for that tree, and any photos taken at that exact spot.
--   **Google Maps**: Use the "Directions" link to get GPS navigation back to that exact tree in the field.
+You see the metrics side by side with their change. The map switches between the earlier route, the current one, **Both** and **Diff**, with a **Worse** and **Better** legend.
 
----
+## Read the AI debrief
 
-## Visual Evidence
-If photos were taken during the route, you can access them via the **View Images and Files** button. This opens a side drawer where you can browse all photographic evidence organized by tree and section.
+The **AI Debrief Summary** appears on routes completed since January 16, 2026, if your plan includes it. It is generated after the route uploads and has:
+
+- A summary.
+- **Key Findings**, with severity and trend.
+- **Recommended Actions**, with Urgent, Soon or Routine priority.
+- **Data Quality**, with High, Moderate or Low confidence.
+
+## Related
+
+- [Sanitation reports](/en/sanitation/reports/)
+- [Sanitation alerts](/en/alerts/configure/)
+- [Route calendar](/en/sanitation/calendar/)

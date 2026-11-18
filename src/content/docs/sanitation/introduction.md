@@ -1,170 +1,50 @@
 ---
-title: Introducción al Monitoreo de Sanidad
-description: Principios de manejo integrado de plagas y cómo Arlo te ayuda a implementar un monitoreo sistemático en tu finca.
+title: Sanidad
+description: Inspecciona tus lotes en busca de plagas y enfermedades con formularios, rutas programadas y reportes.
 ---
 
-El módulo de Sanidad es el corazón del monitoreo preventivo en Arlo. Te permite detectar problemas de plagas y enfermedades antes de que causen daño económico significativo, usando un enfoque sistemático basado en datos.
+Sanidad te ayuda a inspeccionar los lotes en busca de plagas, enfermedades y otras condiciones, siempre de la misma forma. Los monitores hacen las rutas con el celular.
 
----
+## Cómo funciona
 
-## ¿Por qué el Monitoreo Sistemático?
+- Creas un formulario de sanidad: cómo se recorre el lote y qué se pregunta.
+- Programas rutas en el calendario: cada ruta es un formulario, un lote y un monitor.
+- El monitor hace la ruta en el celular, sin internet, y la sube cuando tiene señal.
+- Revisas cada ruta, los reportes y las alertas que se activen.
 
-En cultivos perennes como cítricos, aguacate o café, las plagas y enfermedades pueden pasar desapercibidas hasta que el daño es considerable. Un monitoreo ad-hoc o reactivo tiene varios problemas:
+## Antes de empezar
 
-- **Detección tardía**: Los problemas se identifican cuando ya son visibles a simple vista
-- **Cobertura inconsistente**: Algunos lotes se revisan más que otros
-- **Datos no comparables**: Sin estructura estándar, es difícil ver tendencias
-- **Decisiones por intuición**: Sin datos históricos, las decisiones de tratamiento son subjetivas
+- El módulo Sanidad activo en tu finca: [Crear y configurar tu finca](/getting-started/farm-setup/).
+- Al menos un lote con su **Número de árboles**: [Lotes](/getting-started/lots/).
+- Al menos un formulario con una pregunta: [Formularios de sanidad](/sanitation/forms/guide/).
+- Al menos un monitor: [Monitores](/sanitation/monitors/).
 
-### El enfoque de Arlo
+No hay página de ajustes del módulo: todo se configura en cada formulario. Las preguntas de cálculo, crear con IA, el resumen de IA y las alertas dependen del plan de tu organización.
 
-Arlo implementa un sistema de **Manejo Integrado de Plagas (MIP)** digital:
+## Tareas comunes
 
-1. **Monitoreo planificado**: Rutas semanales con fechas límite y responsables claros
-2. **Formularios estandarizados**: Mismas preguntas en cada inspección para datos comparables
-3. **Umbrales de acción**: Alertas automáticas cuando los niveles requieren intervención
-4. **Análisis histórico**: Tendencias y patrones para decisiones informadas
+- [Crear un formulario](/sanitation/forms/guide/) desde una plantilla, a mano o con IA.
+- [Agregar preguntas](/sanitation/forms/custom-fields/) al formulario.
+- [Programar rutas](/sanitation/calendar/) en el calendario.
+- [Hacer una ruta en campo](/sanitation/launcher/) desde el celular.
+- [Revisar una ruta](/sanitation/route-analysis/) y [ver los reportes](/sanitation/reports/).
 
----
+## Conceptos clave
 
-## Cómo Funcionan las Rutas
+| Término | Qué es |
+|---|---|
+| Formulario de sanidad | El protocolo de inspección: modo de muestreo y preguntas en tres niveles (ruta, árbol y muestra). |
+| Ruta de sanidad | Una ejecución de un formulario en un lote por un monitor. Serial `SR-123`. |
+| Estado | **Programado**, **Atrasado**, **Cargando**, **Completado** o **Cancelado**. |
+| Incidencia | % de árboles o muestras registrados con presencia de una plaga o enfermedad. |
+| Puntaje de salud | De 0 a 100; más alto es mejor. |
 
-Una **ruta de sanidad** es una inspección programada que incluye:
+## Permisos
 
-- **Formulario**: Qué datos recolectar (plagas, enfermedades, observaciones)
-- **Lotes**: Dónde realizar la inspección
-- **Monitor**: Quién la ejecutará
-- **Fecha límite**: Cuándo debe completarse
+Sanidad tiene permisos de lectura, escritura, eliminación y reportes. Lectura abre las páginas y el reporte de mapa; escritura permite crear y editar; reportes abre el reporte analítico. Ver [Usuarios y permisos](/getting-started/users-roles/).
 
-### El ciclo semanal típico
+## Relacionado
 
-```
-Lunes       → Programar rutas de la semana
-Mar-Jue     → Ejecutar inspecciones en campo
-Viernes     → Revisar resultados, tomar decisiones
-```
-
-Este ritmo semanal mantiene al equipo en ciclo constante de monitoreo-análisis-acción.
-
-### Estados de las rutas
-
-| Estado          | Significado                                |
-| --------------- | ------------------------------------------ |
-| **Programada**  | Creada pero aún no iniciada                |
-| **En progreso** | El monitor ha iniciado la inspección       |
-| **Completada**  | Todos los datos capturados y sincronizados |
-| **Atrasada**    | La fecha límite pasó sin completarse       |
-
-:::caution[Detección automática de retrasos]
-Cuando una ruta supera su fecha límite (`due_at`), el sistema automáticamente la marca como "Atrasada". Esto permite identificar rápidamente trabajo pendiente en el calendario.
-:::
-
----
-
-## Estrategia de Cobertura
-
-Un buen programa de monitoreo equilibra dos factores:
-
-### Frecuencia vs. Profundidad
-
-- **Alta frecuencia, baja profundidad**: Revisar todos los lotes superficialmente cada semana
-- **Baja frecuencia, alta profundidad**: Revisar pocos lotes exhaustivamente cada mes
-
-La mayoría de fincas usan un enfoque híbrido:
-
-- Inspecciones de **vigilancia rápida** semanales en todos los lotes
-- Inspecciones **detalladas** mensuales o cuando se detectan problemas
-
-### Muestreo representativo
-
-Para cultivos de alta densidad, no es práctico revisar cada árbol. Los formularios de Arlo soportan dos modos:
-
-- **Muestreo cerrado**: Número fijo de árboles por lote (ej. 10 árboles/lote)
-- **Muestreo abierto**: El monitor decide cuántos puntos evaluar según el tamaño del lote
-
----
-
-## Componentes del Módulo
-
-### Configuración
-
-| Componente      | Propósito                             |
-| --------------- | ------------------------------------- |
-| **Monitores**   | Registro de inspectores de campo      |
-| **Formularios** | Diseño de qué datos recolectar        |
-| **Alertas**     | Umbrales y notificaciones automáticas |
-
-### Operación
-
-| Componente        | Propósito                                  |
-| ----------------- | ------------------------------------------ |
-| **Calendario**    | Programación y seguimiento de rutas        |
-| **Lanzador**      | Inicio de inspecciones con soporte offline |
-| **Toma de datos** | Captura móvil con GPS y fotos              |
-
-### Análisis
-
-| Componente              | Propósito                                 |
-| ----------------------- | ----------------------------------------- |
-| **Análisis de rutas**   | Resultados individuales con resumen de IA |
-| **Mapa de sanidad**     | Visualización espacial de hallazgos       |
-| **Informes analíticos** | Tendencias, coberturas y métricas         |
-
----
-
-## Detrás de Escenas
-
-Arlo automatiza varios procesos que facilitan el trabajo:
-
-### Transiciones automáticas de estado
-
-- Cuando un monitor inicia una ruta → Estado cambia a "En progreso"
-- Cuando se sincronizan todos los datos → Estado cambia a "Completada"
-- Cuando pasa la fecha límite sin completar → Estado cambia a "Atrasada"
-
-### Generación de reportes
-
-Al completar una ruta, el sistema automáticamente:
-
-- Agrega conteos por tipo de campo
-- Calcula promedios y porcentajes
-- Genera un resumen con IA incluyendo contexto climático
-- Dispara alertas si se superan umbrales
-
-### Campos calculados
-
-Los formularios pueden incluir campos que se calculan automáticamente:
-
-- Referencias cruzadas entre niveles (árbol puede usar datos de ruta)
-- Promedios, sumas y conteos por sección
-- Índices compuestos personalizados
-
----
-
-## Mejores Prácticas por Cultivo
-
-### Cítricos
-
-- Monitorear HLB (Huanglongbing) con inspección visual de síntomas
-- Revisar minador de hoja en brotes nuevos
-- Evaluar ácaros en envés de hojas
-
-### Aguacate
-
-- Vigilar trips en flores y frutos jóvenes
-- Monitorear Phytophthora en raíces (especial atención en temporada lluviosa)
-- Evaluar barrenadores en ramas y tronco
-
-### Café
-
-- Revisar broca del café en frutos
-- Monitorear roya en envés de hojas
-- Evaluar nemátodos mediante muestreo de suelo periódico
-
----
-
-## Próximos Pasos
-
-1. **[Registra tus monitores](/sanitation/monitors/)** - Las personas que harán las inspecciones
-2. **[Crea tu primer formulario](/sanitation/forms/guide/)** - Define qué datos recolectar
-3. **[Programa una ruta](/sanitation/calendar/)** - Asigna fecha, lotes y responsable
+- [Monitorea la sanidad cada semana](/guides/weekly-sanitation/)
+- [Formularios de sanidad](/sanitation/forms/guide/)
+- [Alertas de sanidad](/alerts/configure/)

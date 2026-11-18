@@ -1,203 +1,45 @@
 ---
-title: Introducción a Labores de Campo
-description: Principios de gestión de mano de obra agrícola y cómo los ciclos de campo te ayudan a controlar costos y productividad.
+title: Labores
+description: Registra el trabajo de campo de tus contratistas, su costo y el lote donde se hizo, o planéalo por semanas.
 ---
 
-El módulo de Labores es el centro de control para toda la mano de obra de tu finca. Te permite planificar trabajo, asignar contratistas, registrar ejecución y comparar costos presupuestados contra reales en ciclos cortos y manejables.
+Labores registra el trabajo de tus contratistas (poda, deshierbe, fumigación), su costo y el lote. Puedes registrarlo al hacerlo o planearlo antes en ciclos de campo.
 
----
+## Cómo funciona
 
-## El Problema del Control de Costos
+- **Registrar sin planear.** Usa [Registrar labor](/field-tasks/log-work/) cuando el trabajo ya se hizo. Arlo crea el ciclo de esa semana si no existe.
+- **Planear y registrar.** [Planea un ciclo](/field-tasks/cycles/) con labores por lote y contratista, y registra su avance.
+- **Revisar costos.** Los [reportes](/field-tasks/reports/) comparan lo presupuestado con lo ejecutado.
 
-En fincas agrícolas, la mano de obra suele representar 40-60% de los costos operativos. Sin embargo, muchas fincas tienen dificultad para:
+## Antes de empezar
 
-- **Saber cuánto gastaron**: Los pagos a contratistas se acumulan sin registro detallado
-- **Comparar eficiencia**: ¿El contratista A es más caro o más eficiente que el B?
-- **Presupuestar con precisión**: Las estimaciones se basan en intuición, no en datos históricos
-- **Detectar desviaciones**: Los sobrecostos se descubren al final del período
+- Crea al menos un [lote](/getting-started/lots/).
+- Para planear necesitas un [contratista](/field-tasks/contractors/) y una [labor](/field-tasks/tasks/). Para registrar no: el formulario los crea al guardar.
+- [Insumos](/supplies/introduction/) es opcional: lo necesitas para el «Plan de insumos».
 
-### El enfoque de ciclos
+La página **Configuración de Labores de Campo** te guía en tres pasos: contratistas, labor y ciclo.
 
-Arlo organiza el trabajo en **Ciclos de Campo** - períodos de **1 a 4 semanas ISO** (lunes–domingo) donde:
+## Conceptos clave
 
-1. **Planificas** qué trabajo se hará y cuánto costará
-2. **Ejecutas** registrando el trabajo completado día a día
-3. **Comparas** presupuesto vs. real antes de cerrar el ciclo
-4. **Ajustas** para el siguiente ciclo basándote en datos reales
+| Término | Qué es |
+|---|---|
+| Labor de campo | Un tipo de trabajo del catálogo, con unidad, método de costo y precio opcional. |
+| Ciclo de campo | Un periodo de 1 a 4 semanas de lunes a domingo. |
+| Labor de ciclo | Una asignación del ciclo: labor, lote, contratista o grupo, cantidad y días. |
+| Asignación abierta | Trabajo planeado sin contratista. Cada registro debe decir quién trabajó. |
+| No planificada | Trabajo registrado sin un plan que coincida. Suma costo, pero no presupuesto. |
 
-Este ritmo de ciclos cortos es similar a los "sprints" en desarrollo de software: períodos acotados que permiten retroalimentación rápida y corrección de rumbo.
+## Ajustes
 
----
+Ve a **Módulos → Labores de campo → Ajustes**. Solo propietarios y administradores.
 
-## Anatomía de un Ciclo de Campo
+- **Prefijo Serie Ciclos de Campo**: inicio del serial de cada ciclo (FC por defecto).
+- **Duración del Ciclo de Campo (semanas)**: de 1 a 4, también para los ciclos que crea un registro.
+- **Valor por defecto del jornal**: para contratistas sin tarifa propia.
 
-### Estructura
+Los permisos de Labores se asignan por persona en [Usuarios y permisos](/getting-started/users-roles/).
 
-```
-┌─────────────────────────────────────────────────────────┐
-│ CICLO DE CAMPO: FC-2026-SEM-33                          │
-│ Inicio: lun 10 ago 2026  │  Fin: dom 16 ago 2026      │
-├─────────────────────────────────────────────────────────┤
-│ LABOR 1: Poda - Lote Norte - Contratista García        │
-│   Presupuesto: 500 árboles × $2.00 = $1,000           │
-│   Real: 480 árboles × $2.00 = $960                    │
-│   Progreso: 96%                                        │
-├─────────────────────────────────────────────────────────┤
-│ LABOR 2: Fertilización - Lote Sur - Contratista López  │
-│   Presupuesto: 200 árboles × $1.50 = $300             │
-│   Real: 200 árboles × $1.50 = $300                    │
-│   Progreso: 100%                                       │
-├─────────────────────────────────────────────────────────┤
-│ RESUMEN DEL CICLO                                      │
-│   Costo Presupuestado: $1,300                         │
-│   Costo Real: $1,260                                  │
-│   Variación: -$40 (3% bajo presupuesto)               │
-└─────────────────────────────────────────────────────────┘
-```
+## Relacionado
 
-### Componentes clave
-
-| Componente | Descripción |
-|------------|-------------|
-| **Serial** | Identificador único sugerido desde las semanas ISO (FC-2026-SEM-33) |
-| **Semana de inicio** | Lunes de la primera semana del ciclo |
-| **Fin** | Domingo de la última semana (1–4 semanas, se acorta si hay solape) |
-| **Labores** | Líneas de trabajo con contratista, tarea, lote y presupuesto |
-| **Logs** | Registros diarios de trabajo completado |
-
----
-
-## Ciclo de Vida de una Labor
-
-Cada labor dentro de un ciclo pasa por estados que reflejan su progreso:
-
-```
-┌──────────┐    ┌─────────────┐    ┌───────────┐    ┌────────────┐
-│ Pendiente│───▶│ Programada  │───▶│En Progreso│───▶│ Completada │
-└──────────┘    └─────────────┘    └───────────┘    └────────────┘
-     │                │                  │                │
-     │                ▼                  │                │
-     │         ┌───────────┐            │                │
-     │         │ Retrasada │◀───────────┘                │
-     │         └───────────┘                             │
-     │                                                   │
-     └──────────────────────────────────────────────────▶│
-                                                   ┌────────────┐
-                                                   │ Incompleta │
-                                                   └────────────┘
-```
-
-| Estado | Condición |
-|--------|-----------|
-| **Pendiente** | Sin fecha programada, sin trabajo registrado |
-| **Programada** | Con fecha futura asignada |
-| **Retrasada** | La fecha programada pasó sin iniciar trabajo |
-| **En Progreso** | Al menos un log registrado, progreso < 100% |
-| **Completada** | Progreso = 100% o marcada manualmente como finalizada |
-| **Incompleta** | El ciclo cerró con progreso < 100% |
-
-:::note[Período de gracia]
-Existe un período de gracia de 5 días para registrar logs atrasados. Después de este período, los logs de fechas anteriores requieren aprobación de administrador.
-:::
-
----
-
-## Configuración de Duración de Ciclos
-
-La duración preferida se configura en **Finca → Configuración → Configuración de Labores**: **1 a 4 semanas ISO** (lunes–domingo).
-
-| Semanas | Caso de uso |
-|---------|-------------|
-| **1** | Seguimiento semanal |
-| **2** | Ritmo quincenal de pago a contratistas |
-| **3–4** | Planificación operativa más larga |
-
-Cuando creas un nuevo ciclo:
-1. Seleccionas la semana de inicio
-2. El sistema llena esa cantidad de semanas libres (y acorta si una semana posterior está ocupada)
-3. Se sugiere un serial (ej. FC-2026-SEM-33)
-
----
-
-## Detrás de Escenas
-
-### Cálculos automáticos
-
-**Costo presupuestado de labor:**
-```
-costo_presupuestado = cantidad_presupuestada × precio_por_defecto
-```
-
-**Progreso de labor:**
-```
-progreso = (suma_unidades_logs / cantidad_presupuestada) × 100
-```
-
-**Costo real de labor:**
-```
-costo_real = suma(unidades_log × precio_log)
-```
-
-**Costo real del ciclo:**
-```
-costo_real_ciclo = suma(costo_real de todas las labores)
-```
-
-### Marcas de tiempo automáticas
-
-- `started_at`: Se establece con la fecha del primer log
-- `completed_at`: Se establece cuando el progreso llega a 100%
-
-### Protección de datos
-
-- No puedes eliminar una labor si tiene logs con progreso > 0
-- El serial del ciclo es inmutable una vez creado
-- Los cambios en logs se registran para auditoría
-
----
-
-## Flujo de Trabajo Típico
-
-### Inicio del ciclo (Día 1-2)
-
-1. Crear nuevo ciclo de campo
-2. Agregar labores con:
-   - Contratista responsable
-   - Tipo de labor
-   - Lote asignado
-   - Cantidad presupuestada
-3. Opcionalmente, programar fechas específicas dentro del ciclo
-
-### Durante el ciclo (Días 3-13)
-
-4. Registrar logs diariamente:
-   - Fecha del trabajo
-   - Unidades completadas
-   - Notas opcionales
-5. Monitorear progreso en el dashboard del ciclo
-6. Ajustar programación si hay retrasos
-
-### Cierre del ciclo (Días 14-15)
-
-7. Verificar que todas las labores estén completas o marcadas
-8. Revisar reporte de costos
-9. Exportar resúmenes para contabilidad
-10. Identificar lecciones para el siguiente ciclo
-
----
-
-## Métricas Clave
-
-| Métrica | Fórmula | Interpretación |
-|---------|---------|----------------|
-| **Variación de costo** | (Real - Presupuesto) / Presupuesto | Negativo = bajo presupuesto |
-| **Eficiencia de contratista** | Unidades / Días trabajados | Mayor = más productivo |
-| **Tasa de completitud** | Labores completadas / Total labores | 100% = ciclo exitoso |
-
----
-
-## Próximos Pasos
-
-1. **[Registra contratistas](/field-tasks/contractors/)** - Las personas o empresas que ejecutan trabajo
-2. **[Define labores de campo](/field-tasks/tasks/)** - El catálogo de tareas con precios
-3. **[Crea tu primer ciclo](/field-tasks/cycles/)** - Comienza a planificar trabajo
+- [Planea y registra las labores de la semana](/guides/weekly-field-work/)
+- [Controla los costos de tu finca](/guides/track-costs/)

@@ -1,79 +1,62 @@
 ---
-title: Ciclos de Campo
-description: Domina la gestión de los ciclos de trabajo, desde la planificación y el presupuesto hasta la ejecución y el análisis final de costos.
+title: Planear un ciclo de campo
+description: Crea un ciclo de campo, programa labores por lote y contratista, planea sus insumos y sigue el avance de la semana.
 ---
 
-Los **Ciclos de Campo** son el núcleo de la planificación operativa. Te permiten agrupar múltiples labores de campo durante una ventana de tiempo específica, asignarlas a contratistas y lotes, y rastrear su progreso físico y financiero.
+Un ciclo de campo es el plan de trabajo de 1 a 4 semanas, de lunes a domingo. Programas labores y registras su avance contra el plan.
 
----
+Necesitas un lote, un contratista, una labor y permiso de escritura en Labores.
 
-## 1. Comprender la Duración del Ciclo
+## Crear un ciclo
 
-Cada finca tiene un ritmo preferido de **1 a 4 semanas ISO** (lunes–domingo). Configúralo en **Finca → Configuración → Configuración de Labores**.
+1. Ve a **Planificación → Ciclos de campo**.
+2. Haz clic en **Agregar ciclo de campo**.
+3. Elige la **Duración del ciclo (semanas)**, de 1 a 4.
+4. Elige la **Semana de inicio**. Las semanas con ciclo dicen **Ocupada**.
+5. Revisa el **Serial** sugerido. Puedes cambiarlo.
+6. Haz clic en **Crear Ciclo de campo**.
 
-- **¿Por qué configurar esto?** Cuando creas un nuevo ciclo, eliges la **semana de inicio**. El sistema llena esa cantidad de semanas libres y acorta el ciclo si una semana posterior ya está ocupada.
-- **Ritmos:**
-  - **1 semana:** seguimiento semanal.
-  - **2 semanas:** ritmo quincenal de pago a contratistas.
-  - **3–4 semanas:** planificación operativa más larga.
+Si una semana siguiente está ocupada, el ciclo se acorta. Si editas el inicio (lápiz del encabezado), sus días y registros se mueven igual. Solo puedes eliminar un ciclo sin labores.
 
-Los ciclos nuevos no se miden en 15 o 30 días corridos. El serial se sugiere desde las semanas elegidas (por ejemplo `FC-2026-SEM-33`). Pueden existir ciclos antiguos con otras duraciones.
+## Programar una labor
 
----
+1. En el ciclo, haz clic en **Programar labor**.
+2. En **Labor**, elige una labor o escribe una nueva.
+3. En **Cuándo**, marca los días. Los días seguidos forman una sola labor de varios días.
+4. En **Asignaciones**, agrega una fila por lote y contratista con **Agregar asignación**. En cada fila elige **Lote**, **Contratista o grupo** y **Cobrar por:**, y llena **Cant** o **Jornales**.
+5. Revisa el «Plan de insumos»: trae los insumos por defecto.
+6. Haz clic en **Crear labor de ciclo**.
 
-## 2. Planificar el Ciclo (Labores)
+Para trabajo sin contratista aún, elige **Otro → Asignación abierta**: tiene cantidad, pero no costo planeado. En un grupo, **Personas asignadas** fija los jornales y la tarifa de cada persona.
 
-Una vez creado un ciclo, agregas trabajos específicos utilizando las **Labores**.
+## Planear insumos
 
-### Crear Labores
+En la tarjeta **Insumos** del ciclo, haz clic en **Programar insumo**. Elige **Labor de campo**, **Lote** e **Insumo**, y escribe la **Cantidad esperada**. Las salidas que no coinciden con el plan aparecen como «No planeado» en [Salidas de insumos](/supplies/exits/).
 
-En la página de detalles del Ciclo de Campo, haz clic en **Agregar Labor al Ciclo**. Para cada labor, defines:
+## Editar, duplicar o eliminar una labor
 
-- **Contratista:** ¿Quién es el responsable?
-- **Labor de Campo:** ¿Cuál es el trabajo específico (ej. Poda)?
-- **Lote:** ¿Dónde se realizará?
-- **Cantidad Presupuestada:** ¿Cuántas unidades (árboles, metros, etc.) están planeadas?
-- **Programación (Opcional):** Puedes elegir una fecha/hora específica dentro de la ventana del ciclo para organizar tu calendario.
+Abre el menú de la barra en la semana (**Acciones de la labor**):
 
-### Costo Presupuestado vs. Real
+- **Editar**: contratista, fechas, cantidad, precio o personas. Tras el primer registro, la labor, el método, el contratista y las personas quedan fijos, y la cantidad no baja de lo registrado.
+- **Duplicar**: copia la labor a otras fechas.
+- **Eliminar**: solo mientras el avance es 0%.
 
-- **Costo Presupuestado:** Se calcula automáticamente como `Cantidad Presupuestada × Precio por Defecto de la Labor`. Esto te da una proyección financiera del ciclo antes de que comience cualquier trabajo.
-- **Costo Real:** Se calcula a partir de los **Registros (Logs)** subidos a medida que se ejecuta el trabajo. Esto representa lo que realmente le debes al contratista.
+## Seguir la semana
 
----
+- **Semana**: filas **Por lote**, **Por contratista** o **Por labor**, con una barra por labor. El encabezado de un día abre la hoja del día, con lo pendiente y lo registrado.
+- **Avance**: avance y costo real contra el plan, por lote, contratista o labor.
 
-## 3. Seguimiento de Ejecución (Logs)
+| Estado | Cuándo |
+|---|---|
+| Pendiente | Sin fecha ni registros |
+| Programado | Fecha hoy o después, sin registros |
+| Retrasado | Fecha pasada, sin registros |
+| En progreso | Con registros, el ciclo no ha terminado |
+| Incompleto | Con registros, el ciclo terminó sin completarla |
+| Completado | Se alcanzó la cantidad planeada, o labor no planificada con registro |
 
-A medida que el trabajo se completa en el campo, lo registras usando **Logs**.
+## Relacionado
 
-- **Agregar un Log:** Haz clic en una labor para agregar las unidades completadas, la fecha del trabajo y notas opcionales.
-- **Porcentaje de Progreso:** El sistema actualiza automáticamente el progreso (ej. si presupuestaste 100 árboles y registras 50, la labor pasa al 50% de progreso).
-- **Registro de Cambios:** Cada cambio en una programación o log es rastreado. Puedes ver cuándo se inició una labor, cuándo llegó al 100% y quién modificó el registro.
-
----
-
-## 4. Ciclo de Vida de los Estados
-
-Las labores pasan por varios estados, indicados por colores:
-
-- **⚪ Pendiente:** No programado y no iniciado.
-- **🔵 Programado:** Planeado para una fecha futura.
-- **🔴 Retrasado:** Programado para el pasado pero no se ha registrado trabajo.
-- **🟢 Completado:** Llegó al 100% de progreso o se marcó como finalizado.
-- **🟣 Incompleto:** El ciclo terminó antes de que el trabajo llegara al 100%.
-
----
-
-## 5. Navegar por la Vista del Ciclo
-
-La **Página de Detalle del Ciclo** ofrece varias herramientas de gestión:
-
-- **Navegación del Calendario:** Mira el trabajo por semana. Usa los botones de flecha para avanzar o retroceder dentro de la ventana del ciclo.
-- **Filtros:** Aísla rápidamente el trabajo por un **Contratista**, **Lote** o **Estado** específico.
-- **Exportaciones:**
-  - **XLSX:** Descarga una hoja de cálculo detallada que incluye cada log y un resumen de costos por contratista.
-  - **PDF ZIP:** Genera "Órdenes de Servicio" o "Resúmenes de Pago" individuales para cada contratista en un solo archivo ZIP. Úsalos como registros formales para tu departamento de contabilidad.
-
-:::tip[Consejo Profesional]
-Puedes mover el trabajo programado directamente en el calendario editando la labor. Esto te ayuda a reequilibrar la carga de trabajo si un contratista se está quedando atrás.
-:::
+- [Registrar labores](/field-tasks/log-work/)
+- [Reportes de labores](/field-tasks/reports/)
+- [Planea y registra las labores de la semana](/guides/weekly-field-work/)

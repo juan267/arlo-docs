@@ -1,0 +1,55 @@
+---
+title: Reportes de sanidad
+description: Revisa rutas en el mapa, sigue el puntaje de salud y la incidencia por lote y exporta los datos de sanidad.
+---
+
+Los reportes de sanidad juntan todas las rutas completadas de un formulario. Úsalos para ver dónde está una plaga, si mejora o empeora y si los monitores cubren todos los lotes.
+
+## Abrir los reportes
+
+1. Ve a **Reportes → Sanidad**.
+2. En **Reportes de rutas**, haz clic en **Abrir mapa**, **Abrir análisis** u **Abrir operaciones**.
+
+Cada tarjeta muestra datos de la semana, y **Rutas recientes** lleva a las últimas rutas. Las pestañas **Mapa** y **Analíticas** cambian de reporte.
+
+## Ver las rutas en el mapa
+
+1. Elige el **Formulario de Sanidad**.
+2. Opcional: filtra por **Lotes y Bloques**, **Rango de Fechas** (máximo 365 días) y **Agrupar Por**.
+3. En **Campos a Mostrar**, haz clic en las preguntas que quieras ver.
+
+Cada ruta aparece como un recorrido; haz clic en una para ver sus árboles y en **Abrir ruta** para ir a ella. **Colorear lotes por campo de ruta** pinta los lotes según el promedio de una pregunta numérica de recorrido. Debajo están **Resumen de Rutas**, **Estadísticas Agregadas** y la lista **Ver Rutas**. El ícono de descarga baja un Excel.
+
+## Analizar tendencias por lote
+
+Necesitas el permiso de reportes de Sanidad.
+
+1. Elige el formulario.
+2. En **Lotes** o **Bloques**, elige de 2 a 5 para comparar, o déjalo vacío para ver **Todos los Lotes (agregado)**.
+3. Elige el rango de fechas y **Agrupar Por**.
+4. Opcional: **Filtrar por Campos**.
+
+Arriba ves el **Puntaje de Salud** con su tendencia, árboles, rutas, **Cobertura** y alertas. El puntaje va de 0 a 100 y sale de las preguntas Si/No según su dirección del resultado.
+
+La pestaña **Hallazgos** grafica **Presencia / Ausencia**, **Mediciones Numéricas** y **Distribución por Categoría**, con líneas de umbral de las alertas. Haz clic en un período para verlo por lote; **Ver todos los períodos** vuelve. La pestaña **Operaciones** muestra **Eficiencia del Monitor** y **Cobertura de Rutas por Lote**.
+
+El rango máximo depende de la agrupación:
+
+| Agrupar por | Rango máximo |
+|---|---|
+| Día | 90 días |
+| Semana | 365 días |
+| Mes | 730 días |
+
+## Exportar los datos
+
+En el reporte analítico, abre **Exportar Datos**:
+
+- **Reporte Procesado**: Excel inmediato para rangos de 30 días o menos; si es más largo, llega por email.
+- **Datos Crudos**: siempre llega por email.
+
+## Relacionado
+
+- [Revisar una ruta](/sanitation/route-analysis/)
+- [Alertas de sanidad](/alerts/configure/)
+- [Exportaciones](/advanced/exports/)

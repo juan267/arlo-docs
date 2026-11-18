@@ -1,80 +1,53 @@
 ---
-title: Ciclos de Cosecha
-description: Planifique y monitoree sus períodos de cosecha con calendarios y seguimiento del rendimiento.
+title: Ciclos de cosecha
+description: Crea un ciclo de cosecha con su inventario inicial y precios, lee su página y entiende los ciclos que Arlo crea solo.
 ---
 
-Un **Ciclo de Cosecha** agrupa programación, reales, envíos y precios en un tramo de **1 a 4 semanas ISO** (lunes–domingo). No es una temporada libre con fechas sueltas.
+Un ciclo de cosecha agrupa de 1 a 4 semanas seguidas, de lunes a domingo: programaciones, cosecha real, despachos, inventario inicial y precios. Los ciclos no se cruzan.
 
----
+## Crear un ciclo
 
-## 1. Crear un Ciclo de Cosecha
+1. Ve a **Planificación → Ciclos de cosecha**.
+2. Haz clic en **Agregar ciclo de cosecha**.
+3. Elige la **Duración del ciclo (semanas)**, de 1 a 4.
+4. En **Semana de inicio**, elige una semana libre. Las semanas con ciclo dicen **Ocupada**.
+5. Revisa el **Código de referencia** sugerido, como HC-2026-SEM-33. Puedes cambiarlo; debe ser único.
+6. Escribe el **Inventario inicial (kg)** de cada tipo de cultivo, o usa **Reutilizar stock final del ciclo anterior**.
+7. Guarda.
 
-Navegue a **Cosecha → Ciclos de Cosecha** y haga clic en **Agregar Ciclo de Cosecha**.
+Se abre la página del ciclo. Si una semana posterior ya tiene ciclo, el nuevo se acorta a las semanas libres.
 
-La duración preferida (1–4 semanas) se configura en **Cosecha → Configuración de entradas de cosecha** (o al guardar un ciclo, si puede editar la configuración de la finca).
+## Ponerle precios
 
-### Campos
+Al crear o editar el ciclo, activa **Habilitar precios de cosecha**. Para cada tipo de cultivo elige **Por kg** o **Por unidad de cosecha** y escribe un precio mayor que 0. El ciclo muestra entonces **Costo planificado** y **Costo real**.
 
-- **Semana de inicio:** Elige el lunes de la primera semana. El sistema llena las semanas libres siguientes según la duración preferida y acorta el ciclo si una semana posterior ya está ocupada.
-- **Código de referencia:** Se sugiere desde las semanas (por ejemplo `HC-2026-SEM-33`). Puede editarlo.
+## Leer la página del ciclo
 
-:::note[Integridad de Fechas]
-Los ciclos de cosecha no se superponen. No puede eliminar un ciclo si ya tiene programas planificados o si ya ha pasado su fecha de finalización. Pueden existir ciclos antiguos que no siguen semanas ISO.
-:::
+El encabezado muestra la fase (**Planificación**, **En Progreso** o **Completado**), **Peso planificado**, **Peso Real**, **Rendimiento** e **Inventario Disponible**. Tiene tres pestañas:
 
----
+- **Resumen**: cosecha y despachos de hoy, desempeño por lote, tipo de cultivo y cliente, y el balance de inventario.
+- **Plan de Cosecha**: el calendario de programaciones.
+- **Plan de Despachos**: las entregas planeadas a clientes.
 
-## 2. Planificación vs. Reales
+Para trabajar en cada pestaña, ver [Plan de cosecha e inventario](/harvest/scheduling/).
 
-La vista del Ciclo de Cosecha se divide en tres secciones interactivas principales:
+## Ciclos creados automáticamente
 
-### Programas de Cosecha (Planificación)
+Arlo crea un ciclo para la semana cuando:
 
-Aquí es donde planifica su trabajo. En el **Calendario**, puede hacer clic en cualquier fecha para programar una cosecha.
+- guardas un ingreso de cosecha en un día sin ciclo, desde el formulario, una importación, WhatsApp, el Asistente o una remisión;
+- [Embolse](/bagging/introduction/) escribe las programaciones del lunes en una semana sin ciclo.
 
-- **Seleccionar Lote y Grupo:** Especifique quién cosechará y dónde.
-- **Seleccionar Unidad y Cantidad:** El sistema calculará el peso esperado.
-- **Filtros:** Puede filtrar el calendario por Lote o Grupo de Cosecha para ver planes específicos.
+El ciclo usa la duración preferida de **Módulos → Cosecha → Ajustes** y no tiene precios. Si el ciclo anterior termina el domingo antes, copia su inventario final.
 
-### Cosechas Reales (Ejecución)
+Dueños y administradores reciben un correo con un enlace para poner precios. Por WhatsApp, Arlo ofrece copiar los precios del último ciclo con precios: responde «sí». Las importaciones no envían avisos.
 
-El sistema agrega automáticamente sus **Entradas de Cosecha** en esta sección.
+## Editar o eliminar un ciclo
 
-- **Estado de Rendimiento:** Cada combinación de día/lote/grupo tiene un código de colores:
-  - <span style="color: #10b981; font-weight: bold;">Verde (En Meta):</span> 95% - 105% del plan.
-  - <span style="color: #f59e0b; font-weight: bold;">Ámbar (Bajo Meta):</span> Menos del 95% del plan.
-  - <span style="color: #3b82f6; font-weight: bold;">Azul (Sobre Meta):</span> Más del 105% del plan.
-  - <span style="color: #6b7280; font-weight: bold;">Gris:</span> Sin plan o sin entradas registradas.
+Edita con el lápiz del encabezado. Las fechas no pueden dejar por fuera una programación existente. Eliminar (papelera) solo se puede si el ciclo no tiene programaciones y no ha terminado; necesitas permiso de eliminación en Cosecha.
 
-### Envíos de Cosecha
+## Relacionado
 
-Rastree lo que ha enviado a los clientes. Esta sección incluye su propio calendario y tablas resumen por cliente.
-
----
-
-## 3. El Tablero Interactivo
-
-La página de "Detalles" del Ciclo de Cosecha proporciona información en tiempo real:
-
-- **Tablas Resumen:** Vea los totales por Lote, Cliente y Unidad de Cosecha.
-- **Resumen de Rendimiento:** Una vista de alto nivel de cuánto se ha cosechado vs. lo que se planificó para todo el ciclo.
-- **Exportación PDF:** Use el icono de la **Impresora** en la sección de Programas para descargar un PDF profesional de su plan de cosecha.
-
----
-
-## 4. Entendiendo los Componentes
-
-### Programa de Cosecha vs. Cosecha Real
-
-- **Programa:** Su plan "Ideal" creado antes de que comience el trabajo.
-- **Real:** La "Realidad" calculada automáticamente a partir de los pesos netos registrados en las **Entradas de Cosecha**.
-
-El sistema los vincula por **Fecha, Lote y Grupo de Cosecha** para calcular la varianza y el porcentaje de rendimiento.
-
----
-
-## 5. Mejores Prácticas
-
-- **Planifique Temprano:** Complete sus programas de cosecha al inicio de la semana o mes.
-- **Use el PDF:** Imprima el programa de cosecha y entrégueselo a los supervisores para que sepan exactamente cuáles son las metas.
-- **Monitoree las Variaciones:** Si un lote está constantemente "Bajo Meta" (Ámbar), investigue si hay problemas de salud en esos árboles o si el grupo de cosecha necesita más apoyo.
+- [Plan de cosecha e inventario](/harvest/scheduling/)
+- [Ingresos de cosecha](/harvest/entries/)
+- [Cosecha](/harvest/introduction/)

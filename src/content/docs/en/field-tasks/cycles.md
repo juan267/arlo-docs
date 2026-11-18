@@ -1,79 +1,62 @@
 ---
-title: Field Cycles
-description: Master the management of work cycles, from planning and budgeting to execution and final cost analysis.
+title: Plan a field cycle
+description: Create a field cycle, schedule tasks by lot and contractor, plan their supplies and follow the week's progress.
 ---
 
-**Field Cycles** (Ciclos de Labor) are the core of operational planning. They allow you to group multiple field tasks over a specific time window, assign them to contractors and lots, and track their financial and physical progress.
+A field cycle is a work plan of 1 to 4 weeks, Monday to Sunday. You schedule tasks and log progress against the plan.
 
----
+You need a lot, a contractor, a field task and Field Tasks write permission.
 
-## 1. Understanding Cycle Duration
+## Create a cycle
 
-Every farm has a preferred rhythm of **1 to 4 ISO weeks** (Monday–Sunday). Set it in **Farm → Configuration → Field Task Configuration**.
+1. Go to **Planning → Field Cycles**.
+2. Click **Add Field Cycle**.
+3. Choose the **Cycle length (weeks)**, 1 to 4.
+4. Choose the **Start week**. Weeks with a cycle show **Taken**.
+5. Check the suggested **Serial**. You can change it.
+6. Click **Create Field Cycle**.
 
-- **Why configure this?** When you create a new cycle, you pick the **start week**. The system fills that many free weeks and shortens the cycle if a later week is already occupied.
-- **Rhythms:**
-  - **1 week:** weekly tracking.
-  - **2 weeks:** bi-weekly contractor payment rhythm.
-  - **3–4 weeks:** longer operational planning.
+If a later week is taken, the cycle is shortened. If you edit the start (pencil in the header), its days and logs move with it. You can only delete a cycle with no tasks.
 
-New cycles are not 15- or 30-day spans. The serial is suggested from the selected weeks (for example `FC-2026-W-33`). Legacy cycles with other durations may still exist.
+## Schedule a task
 
----
+1. In the cycle, click **Schedule labor**.
+2. In **Field task**, pick a field task or type a new one.
+3. In **When**, tick the days. Consecutive days become one multi-day task.
+4. In **Assignments**, add one row per lot and contractor with **Add assignment**. In each row choose **Lot**, **Contractor or group** and **Cost by:**, and fill **Qty** or **Work days**.
+5. Check the "Supply plan": it brings the default supplies.
+6. Click **Create Line Item**.
 
-## 2. Planning the Cycle (Line Items)
+For work with no contractor yet, choose **Other → Open assignment**: it has a quantity, but no planned cost. For a group, **Assignment people** sets each person's work days and rate.
 
-Once a cycle is created, you add specific jobs to it using **Field Cycle Line Items**.
+## Plan supplies
 
-### Creating Line Items
+In the cycle's **Supplies** card, click **Plan supply**. Choose the **Field task**, **Lot** and **Supply**, and enter the **Expected quantity**. Exits that don't match the plan show "Not planned" in [Supply exits](/en/supplies/exits/).
 
-On the Field Cycle details page, click **Add Cycle Field Task**. For each item, you define:
+## Edit, duplicate or delete a task
 
-- **Contractor:** Who is responsible?
-- **Field Task:** What is the specific job (e.g., Pruning)?
-- **Lot:** Where will it be done?
-- **Budgeted Quantity:** How many units (trees, meters, etc.) are planned?
-- **Schedule (Optional):** You can pick a specific date/time within the cycle window to organize your calendar.
+Open the bar's menu on the week (**Task actions**):
 
-### Budgeted vs. Actual Cost
+- **Edit**: contractor, dates, quantity, price or people. After the first log, the field task, cost method, contractor and people are locked, and the quantity can't drop below what's logged.
+- **Duplicate**: copies the task to other dates.
+- **Delete**: only while progress is 0%.
 
-- **Budgeted Cost:** Automatically calculated as `Budgeted Quantity × Task Default Price`. This gives you a financial projection of the cycle before any work starts.
-- **Actual Cost:** Calculated from the **Logs** uploaded as the work is executed. This represents what you actually owe the contractor.
+## Follow the week
 
----
+- **Week**: rows **By lot**, **By contractor** or **By task**, with one bar per task. A day header opens the day sheet, with what's pending and what's logged.
+- **Progress**: progress and actual vs planned cost, by lot, contractor or task.
 
-## 3. Execution Tracking (Logs)
+| Status | When |
+|---|---|
+| Pending | No date and no logs |
+| Scheduled | Date today or later, no logs |
+| Delayed | Date passed, no logs |
+| In Progress | Has logs, the cycle hasn't ended |
+| Incomplete | Has logs, the cycle ended before it was finished |
+| Completed | The planned quantity was reached, or an unplanned task has a log |
 
-As work is completed in the field, you record it using **Logs**.
+## Related
 
-- **Adding a Log:** Click on a line item to add units completed, the date of the work, and optional notes.
-- **Progress Percentage:** The system automatically updates the progress (e.g., if you budgeted 100 trees and log 50, the item moves to 50% progress).
-- **Record of Changes:** Every change to a schedule or log is tracked. You can see when an item was started, when it reached 100%, and who modified the record.
-
----
-
-## 4. Status Lifecycle
-
-Line items move through several states, indicated by colors:
-
-- **⚪ Pending:** Not scheduled and not started.
-- **🔵 Scheduled:** Planned for a future date.
-- **🔴 Delayed:** Scheduled for the past but no work has been logged.
-- **🟢 Completed:** Reached 100% progress or marked as finished.
-- **🟣 Incomplete:** The cycle ended before the work reached 100%.
-
----
-
-## 5. Navigating the Cycle View
-
-The **Cycle Show Page** provides several tools for management:
-
-- **Calendar Navigation:** View work by week. Use the arrow buttons to move forward or backward within the cycle window.
-- **Filters:** Quickly isolate work by a specific **Contractor**, **Lot**, or **Status**.
-- **Exports:**
-  - **XLSX:** Download a detailed spreadsheet including every log and a summary of costs per contractor.
-  - **PDF ZIP:** Generates individual "Service Orders" or "Payment Summaries" for each contractor in a single ZIP file. Use these as formal records for your accounting department.
-
-:::tip[Pro Tip]
-You can move scheduled work directly in the calendar by editing the line item. This helps you re-balance the workload if a contractor is falling behind.
-:::
+- [Log field work](/en/field-tasks/log-work/)
+- [Field task reports](/en/field-tasks/reports/)
+- [Plan and log the week's field work](/en/guides/weekly-field-work/)

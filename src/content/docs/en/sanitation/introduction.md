@@ -1,142 +1,50 @@
 ---
-title: Introduction to Sanitation Monitoring
-description: Integrated pest management principles and how Arlo helps you implement systematic monitoring on your farm.
+title: Sanitation
+description: Inspect your lots for pests and diseases with forms, scheduled routes and reports.
 ---
 
-The Sanitation module is the heart of preventive monitoring in Arlo. It allows you to detect pest and disease problems before they cause significant economic damage, using a systematic, data-driven approach.
+Sanitation helps you inspect your lots for pests, diseases and other conditions, the same way every time. Monitors do the routes on their phones.
 
----
+## How it works
 
-## Why Systematic Monitoring?
+- You create a sanitation form: how the lot is walked and what is asked.
+- You schedule routes on the calendar: each route is one form, one lot and one monitor.
+- The monitor does the route on a phone, offline, and uploads it when there is signal.
+- You review each route, the reports and any alerts that trigger.
 
-In perennial crops like citrus, avocado, or coffee, pests and diseases can go unnoticed until damage is considerable. Ad-hoc or reactive monitoring has several problems:
+## Before you start
 
-- **Late detection**: Problems are identified when already visible to the naked eye
-- **Inconsistent coverage**: Some lots get checked more than others
-- **Non-comparable data**: Without standard structure, it's hard to see trends
-- **Intuition-based decisions**: Without historical data, treatment decisions are subjective
+- The Sanitation module turned on for your farm: [Create and set up your farm](/en/getting-started/farm-setup/).
+- At least one lot with its **Number of Trees**: [Lots](/en/getting-started/lots/).
+- At least one form with a question: [Sanitation forms](/en/sanitation/forms/guide/).
+- At least one monitor: [Monitors](/en/sanitation/monitors/).
 
-### The Arlo Approach
+There is no module settings page: everything is set up on each form. Calculated questions, Create with AI, the AI debrief and alerts depend on your organization's plan.
 
-Arlo implements a digital **Integrated Pest Management (IPM)** system:
+## Common tasks
 
-1. **Planned monitoring**: Weekly routes with clear deadlines and responsibilities
-2. **Standardized forms**: Same questions in each inspection for comparable data
-3. **Action thresholds**: Automatic alerts when levels require intervention
-4. **Historical analysis**: Trends and patterns for informed decisions
+- [Create a form](/en/sanitation/forms/guide/) from a template, by hand or with AI.
+- [Add questions](/en/sanitation/forms/custom-fields/) to the form.
+- [Schedule routes](/en/sanitation/calendar/) on the calendar.
+- [Do a field route](/en/sanitation/launcher/) on a phone.
+- [Review a route](/en/sanitation/route-analysis/) and [see the reports](/en/sanitation/reports/).
 
----
+## Key concepts
 
-## How Routes Work
+| Term | What it is |
+|---|---|
+| Sanitation form | The inspection protocol: sampling mode and questions at three levels (route, tree and sample). |
+| Sanitation route | One run of a form on one lot by one monitor. Serial `SR-123`. |
+| Status | **Scheduled**, **Overdue**, **Uploading**, **Completed** or **Canceled**. |
+| Incidence | % of recorded trees or samples where a pest or disease is present. |
+| Health Score | From 0 to 100; higher is better. |
 
-A **sanitation route** is a scheduled inspection that includes:
+## Permissions
 
-- **Form**: What data to collect (pests, diseases, observations)
-- **Lots**: Where to perform the inspection
-- **Monitor**: Who will execute it
-- **Due date**: When it must be completed
+Sanitation has read, write, delete and reports permissions. Read opens the pages and the map report; write lets you create and edit; reports opens the analytics report. See [Users and permissions](/en/getting-started/users-roles/).
 
-### The Typical Weekly Cycle
+## Related
 
-```
-Monday      → Schedule week's routes
-Tue-Thu     → Execute field inspections
-Friday      → Review results, make decisions
-```
-
-This weekly rhythm keeps the team in a constant monitoring-analysis-action cycle.
-
-### Route Statuses
-
-| Status | Meaning |
-|--------|---------|
-| **Scheduled** | Created but not yet started |
-| **In progress** | Monitor has started the inspection |
-| **Completed** | All data captured and synced |
-| **Overdue** | Due date passed without completion |
-
-:::caution[Automatic overdue detection]
-When a route exceeds its due date (`due_at`), the system automatically marks it as "Overdue." This allows quick identification of pending work in the calendar.
-:::
-
----
-
-## Coverage Strategy
-
-A good monitoring program balances two factors:
-
-### Frequency vs. Depth
-
-- **High frequency, low depth**: Check all lots superficially each week
-- **Low frequency, high depth**: Check few lots exhaustively each month
-
-Most farms use a hybrid approach:
-- Weekly **quick surveillance** inspections in all lots
-- **Detailed** monthly inspections or when problems are detected
-
-### Representative Sampling
-
-For high-density crops, it's impractical to check every tree. Arlo forms support two modes:
-
-- **Closed sampling**: Fixed number of trees per lot (e.g., 10 trees/lot)
-- **Open sampling**: Monitor decides how many points to evaluate based on lot size
-
----
-
-## Module Components
-
-### Configuration
-
-| Component | Purpose |
-|-----------|---------|
-| **Monitors** | Registration of field inspectors |
-| **Forms** | Design of what data to collect |
-| **Alerts** | Thresholds and automatic notifications |
-
-### Operations
-
-| Component | Purpose |
-|-----------|---------|
-| **Calendar** | Route scheduling and tracking |
-| **Launcher** | Starting inspections with offline support |
-| **Data entry** | Mobile capture with GPS and photos |
-
-### Analysis
-
-| Component | Purpose |
-|-----------|---------|
-| **Route analysis** | Individual results with AI summary |
-| **Sanitation map** | Spatial visualization of findings |
-| **Analytical reports** | Trends, coverage, and metrics |
-
----
-
-## Behind the Scenes
-
-Arlo automates several processes that facilitate work:
-
-### Automatic status transitions
-- When a monitor starts a route → Status changes to "In progress"
-- When all data is synced → Status changes to "Completed"
-- When due date passes without completion → Status changes to "Overdue"
-
-### Report generation
-When completing a route, the system automatically:
-- Aggregates counts by field type
-- Calculates averages and percentages
-- Generates an AI summary including weather context
-- Triggers alerts if thresholds are exceeded
-
-### Calculated fields
-Forms can include fields that are calculated automatically:
-- Cross-references between levels (tree can use route data)
-- Averages, sums, and counts by section
-- Custom composite indices
-
----
-
-## Next Steps
-
-1. **[Register your monitors](/en/sanitation/monitors/)** - The people who will do inspections
-2. **[Create your first form](/en/sanitation/forms/guide/)** - Define what data to collect
-3. **[Schedule a route](/en/sanitation/calendar/)** - Assign date, lots, and responsible person
+- [Run weekly sanitation monitoring](/en/guides/weekly-sanitation/)
+- [Sanitation forms](/en/sanitation/forms/guide/)
+- [Sanitation alerts](/en/alerts/configure/)

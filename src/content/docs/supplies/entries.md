@@ -1,50 +1,48 @@
 ---
-title: Entradas de Inventario
-description: Registra órdenes de compra y reabastece tu inventario manteniendo una base de costos precisa.
+title: Entradas de insumos
+description: Registra una compra con sus productos, fechas de vencimiento y precios, y corrígela después.
 ---
 
-Una **Entrada de Insumo** representa un evento de compra. Es el mecanismo que añade stock físico a tu bodega y actualiza el valor financiero (WAVCO) de tus insumos.
+Una entrada es un documento de compra (factura o remisión) con un producto por cada insumo comprado. Cada producto sube el inventario y recalcula el precio WAVCO. Necesitas al menos un [proveedor y un insumo](/supplies/catalog/) y permiso de escritura en Insumos.
 
----
+## Registrar una compra
 
-## 1. Agrupación de Insumos
+1. Ve a **Captura de datos → Entrada de insumos**.
+2. Haz clic en **Agregar entrada de insumos**.
+3. Elige el **Proveedor de insumos**.
+4. Escribe el **Numero de factura / remisión**.
+5. Elige la **Fecha de entrada** (fecha y hora).
+6. Haz clic en **Crear entrada de insumo**. Se abre la página de la entrada.
+7. Haz clic en **Agregar Producto**.
+8. Elige el **Insumo**, escribe la cantidad en su unidad de compra y el **Precio por** unidad. El **Total estimado** se actualiza mientras escribes.
+9. Guarda el producto. Repite los pasos 7 a 9 por cada insumo de la factura.
 
-Las órdenes de compra a menudo contienen múltiples artículos diferentes del mismo vendedor. El sistema te permite agrupar estos en una sola Entrada:
+Al guardar cada producto, el inventario sube y el precio WAVCO se recalcula. Crear la entrada sola no mueve inventario.
 
-- **Información del Encabezado:** Incluye el **Proveedor de Insumos**, el **Número de Documento** (Factura o Recibo) y la **Fecha de Entrada**.
-- **Items de Línea:** Puedes agregar múltiples insumos a una sola entrada. Para cada artículo, especificas la **Cantidad de Compra** y el **Precio de Unidad de Compra**.
+También puedes empezar desde **Registrar Entrada** en la lista de insumos, el panel de control o el buscador.
 
----
-
-## 2. Cálculos Automáticos
-
-Cuando registras una compra en **Unidades de Compra**, el sistema realiza automáticamente varias tareas en segundo plano para asegurar la integridad de los datos:
-
-- **Cantidad de Consumo:** Utiliza tu **Conversión de Unidades** predefinida para calcular cuántas unidades de consumo se están añadiendo (ej. ingresar 2 bultos de 50kg calculará automáticamente 100kg de stock de consumo).
-- **Precio de Unidad de Consumo:** Divide automáticamente el precio de compra por el factor de conversión para obtener el costo granular.
-- **Actualización de WAVCO:** Recalcula el Costo Promedio Ponderado para todo el stock de ese insumo, mezclando el precio de la nueva compra con el inventario existente.
-
----
-
-## 3. Lógica de Validación
-
-Para prevenir errores en el ingreso de datos, el sistema incluye una capa estricta de validación:
-
-- **Coincidencia de Totales:** El sistema verifica que el **Monto Total** calculado para las unidades de compra coincida con el total para las unidades de consumo. Si hay una discrepancia (más allá de una pequeña tolerancia por redondeo), la entrada no se guardará.
-- **Proveedor Obligatorio:** Cada entrada debe estar vinculada a un **Proveedor de Insumos** válido.
-- **Bloqueos Históricos:** Para mantener la integridad contable, el sistema impide editar entradas que tengan más de 2 meses de antigüedad.
-
----
-
-## 4. Cómo Crear una Entrada
-
-1. Navega a **Insumos → Entradas de Insumos**.
-2. Haz clic en **Nueva Entrada**.
-3. Selecciona el **Proveedor** e ingresa el **Número de Factura**.
-4. Establece la **Fecha** (por defecto es hoy).
-5. Agrega tus insumos como **Items de Línea**.
-6. **Guarda** para actualizar tus niveles de inventario instantáneamente.
-
-:::tip[Carga Masiva]
-Si estás migrando una gran cantidad de stock de un sistema antiguo o realizando un reabastecimiento masivo anual, puedes usar la función de **Carga Masiva** en el índice de Insumos para inicializar tus niveles de stock.
+:::tip
+Escribe la **Fecha de vencimiento** del producto si la trae. Las salidas usan primero lo que vence antes, y Arlo te avisa por correo cuando algo está por vencer.
 :::
+
+## Corregir una entrada
+
+- **Producto**: usa el lápiz para editarlo o la papelera para eliminarlo. Arlo recalcula todo el historial del insumo. Las salidas ya registradas conservan su precio.
+- **Encabezado** (proveedor, número, fecha, notas): edítalo desde la entrada. No recalcula nada.
+- **Entrada completa**: haz clic en la papelera de la entrada y confirma.
+
+Si un cambio deja el inventario negativo y la finca no lo permite, Arlo lo rechaza y te pide rebalancear ese insumo.
+
+:::note
+Los productos registrados hace más de 6 meses no se pueden editar ni eliminar. El plazo cuenta desde que se guardaron, no desde su fecha. Las entradas con productos archivados por un [rebalanceo](/supplies/stock/) tampoco se pueden modificar ni eliminar.
+:::
+
+## Descargar las entradas
+
+En la lista, filtra por fecha y proveedor. **Descargar Excel** pide un rango de fechas y te envía el archivo por correo, con las entradas y sus productos.
+
+## Relacionado
+
+- [Proveedores y catálogo](/supplies/catalog/)
+- [Salidas de insumos](/supplies/exits/)
+- [Inventario y rebalanceo](/supplies/stock/)

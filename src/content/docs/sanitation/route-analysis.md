@@ -1,59 +1,50 @@
 ---
-title: Análisis de Resultados de Ruta
-description: Aprende a revisar y analizar los datos recolectados durante una ruta de sanidad.
+title: Revisar una ruta
+description: Revisa el mapa, los resultados, las fotos, las alertas y el resumen de IA de una ruta de sanidad.
 ---
 
-Una vez que una ruta de sanidad se completa y se sube al sistema, puedes realizar un análisis profundo de los hallazgos. La página de **Detalles de la Ruta** ofrece una visión integral de los datos de campo, combinando inteligencia artificial, resúmenes estadísticos y mapas interactivos.
+La página de una ruta muestra todo lo que registró el monitor: mapa, resultados, fotos, alertas y el resumen de IA. Ábrela desde una tarjeta del calendario, desde **Rutas de sanidad** en un lote, desde **Rutas recientes** en los reportes o desde el reporte de mapa.
 
-## Información General
-En la parte superior de la página encontrarás el contexto básico de la inspección:
-- **Lote y Formulario**: Qué área se inspeccionó y qué protocolo se utilizó.
-- **Monitor**: Quién realizó el trabajo.
-- **Fechas**: Cuándo estaba programada la ruta y cuándo se completó realmente.
-- **Estado**: Indica si la ruta fue exitosa o si hubo retrasos.
+## Leer los datos de la ruta
 
----
+El encabezado muestra lote, formulario, monitor, estado, **Programado para**, **Completado en** y **Arboles inspeccionados**. Compara la meta de árboles con el **porcentaje analizado** y avisa si no se alcanzó.
 
-## Arlo AI: Informe Automatizado
-Arlo utiliza inteligencia artificial para ayudarte a entender grandes cantidades de datos al instante. La sección de **Informe de IA (Debrief)** incluye:
+El ícono de descarga del encabezado baja un Excel con los datos crudos de la ruta completada.
 
--   **Resumen**: Una descripción en lenguaje sencillo de los hallazgos más importantes.
--   **Hallazgos Clave**: Resalta problemas específicos (ej. "Alta infestación de ácaros en el sector Norte") con niveles de severidad (Alta, Media, Baja) y tendencias (Aumentando, Estable, Disminuyendo).
--   **Acciones Recomendadas**: Sugerencias específicas y priorizadas sobre qué hacer a continuación (ej. "Priorizar aplicación química en el Lote A").
--   **Calidad de los Datos**: Una evaluación de qué tan confiables son los datos basada en la cobertura del lote.
+## Revisar el mapa
 
----
+El mapa dibuja los árboles en el orden en que se visitaron, con las capas **Mapa de calor** y **Presencia**. Los puntos fuera del lote se ocultan. **Calidad GPS** muestra el % de puntos con ubicación confiable, los puntos sin ubicación, los saltos bruscos y los árboles registrados en el mismo sitio.
 
-## Alertas Disparadas
-Si has configurado **Alertas** para tus formularios, cualquier condición crítica que se haya cumplido durante la ruta se mostrará aquí. Por ejemplo, si el "Promedio de pH" supera tu umbral, aparecerá una tarjeta de advertencia mostrando exactamente qué disparó la alerta.
+Haz clic en un árbol para ver sus respuestas y fotos, y un enlace a Google Maps para llegar caminando. Desde ahí también puedes eliminar el árbol: Arlo renumera los árboles y regenera los reportes.
 
----
+## Revisar los resultados
 
-## Resúmenes Estadísticos
-El sistema agrega automáticamente los datos de cada punto recolectado:
+Las tablas **Resultados**, **Arboles** y **Muestras** resumen cada pregunta:
 
--   **Totales**: Árboles totales en el lote vs. árboles realmente inspeccionados.
--   **Resúmenes por Sección**: Tablas detalladas para los niveles de **Ruta**, **Árbol** y **Muestra**.
--   **Agregaciones**: Para campos numéricos, verás la **Suma**, el **Promedio** y la **Mediana**. Para casillas (checkboxes), verás el **Porcentaje de Incidencia** (cuántos árboles resultaron afectados).
+- Si/No: % positivo y % negativo.
+- Números: suma, promedio, mediana y máximo.
+- Selección: la distribución de respuestas.
 
----
+Las preguntas eliminadas aparecen en **Campos eliminados**. **Ver Imágenes y Archivos** abre las fotos agrupadas por ruta, árbol y muestra, y avisa si faltan fotos requeridas. **Alertas Activadas** lista las alertas que la ruta disparó, con su valor y umbral.
 
-## Capacidades del Mapa Interactivo
-El mapa es una herramienta poderosa para el análisis geográfico. Puedes utilizar las siguientes funciones:
+## Comparar con otra ruta
 
-### 1. Capas y Selectores
-Usa los controles del mapa para alternar entre diferentes vistas:
--   **Mapas de Calor (Heatmaps)**: Visualiza la intensidad de un problema (ej. dónde es mayor la presión de la plaga).
--   **Marcadores**: Mira la ubicación exacta de cada árbol o hallazgo.
--   **Recorrido de la Ruta**: Mira el camino real seguido por el monitor (útil para verificar la cobertura).
+1. Haz clic en **Comparar rutas**.
+2. Elige otra ruta completada del mismo formulario en el mismo lote.
 
-### 2. Investigar Árboles Específicos
-Cada punto en el mapa es interactivo.
--   **Navegar**: Haz clic en un marcador para abrir la página de **Detalles del Árbol**.
--   **Detalles**: Aquí puedes ver las coordenadas GPS específicas, todas las respuestas proporcionadas para ese árbol y cualquier foto tomada en ese punto exacto.
--   **Google Maps**: Usa el enlace de "Cómo llegar" para obtener navegación GPS de regreso a ese árbol exacto en el campo.
+Ves las métricas lado a lado con su cambio. El mapa alterna entre la ruta anterior, la actual, **Ambas** y la diferencia, con la leyenda **Empeoró** y **Mejoró**.
 
----
+## Leer el resumen de IA
 
-## Evidencia Visual
-Si se tomaron fotos durante la ruta, puedes acceder a ellas a través del botón **Ver imágenes y archivos**. Esto abre un panel lateral donde puedes explorar toda la evidencia fotográfica organizada por árbol y sección.
+El **Resumen de IA** aparece en rutas completadas desde el 16 de enero de 2026, si tu plan lo incluye. Se genera después de subir la ruta y tiene:
+
+- Un resumen.
+- **Hallazgos Clave**, con severidad y tendencia.
+- **Acciones Recomendadas**, con prioridad Urgente, Pronto o Rutina.
+- **Calidad de Datos**, con confianza Alta, Moderada o Baja.
+
+## Relacionado
+
+- [Reportes de sanidad](/sanitation/reports/)
+- [Alertas de sanidad](/alerts/configure/)
+- [Calendario de rutas](/sanitation/calendar/)

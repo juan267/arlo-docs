@@ -1,208 +1,49 @@
 ---
-title: Introducción a Formularios Personalizados
-description: Captura cualquier dato adicional que tu finca necesite con formularios flexibles para auditorías, checklists de calidad e inspecciones especiales.
+title: Formularios personalizados
+description: Crea tus propios formularios para auditorías, inspecciones y registros que no cubren los demás módulos.
 ---
 
-Los **Formularios Personalizados** te permiten crear formularios para capturar datos que no encajan en los módulos estándar de Arlo. Son ideales para auditorías, checklists de calidad, inspecciones especiales y cualquier proceso que requiera documentación estructurada.
+Los formularios personalizados sirven para registrar lo que los demás módulos no cubren: auditorías, revisiones de seguridad, mantenimiento o inspecciones de calidad. Tu equipo los llena desde el navegador y tú revisas o exportas las respuestas.
 
----
+## Cómo funciona
 
-## ¿Cuándo Usar Formularios Personalizados?
+- Creas el formulario y sus campos en **Módulos → Formularios → Formularios Personalizados**.
+- Tu equipo lo llena en **Captura de datos → Llenar formularios**, y puede guardar borradores.
+- Cada respuesta enviada aparece en el formulario y en **Actividad de Respuestas**.
+- Exportas las respuestas a Excel.
 
-### Casos de uso típicos
+## Antes de empezar
 
-| Caso | Ejemplo |
-|------|---------|
-| **Auditorías internas** | Checklist de buenas prácticas agrícolas |
-| **Certificaciones** | Inspección para certificación orgánica o GlobalGAP |
-| **Seguridad** | Revisión de EPP y condiciones de trabajo |
-| **Calidad** | Evaluación de fruta en empacadora |
-| **Mantenimiento** | Checklist de revisión de equipos y maquinaria |
-| **Inventario especial** | Conteo de activos no incluidos en Insumos |
+- El plan de la finca debe incluir Formularios Personalizados. Si no lo incluye, el menú no aparece.
+- Cada persona necesita permiso en Formularios Personalizados. Los empleados y monitores no lo tienen por defecto. Ve a [Usuarios y permisos](/getting-started/users-roles/).
 
-### ¿Formularios Personalizados o Sanidad?
+## Tareas comunes
 
-| Característica | Sanidad | Formularios Personalizados |
-|----------------|---------|---------------------------|
-| Vinculado a rutas y lotes | ✓ | ✗ |
-| GPS y seguimiento | ✓ | ✗ |
-| Alertas automáticas | ✓ | ✗ |
-| Análisis espacial | ✓ | ✗ |
-| Uso general (cualquier tema) | ✗ | ✓ |
-| Sin necesidad de monitor | ✗ | ✓ |
-| Respuestas independientes | ✗ | ✓ |
+- [Crear un formulario](/custom-forms/create/): campos, condiciones, cálculos y carga masiva.
+- [Llenar formularios](/custom-forms/fill/): llenar, guardar borradores y editar respuestas.
+- [Exportar respuestas](/custom-forms/export/): descargar en Excel y revisar la actividad.
 
-**Regla simple**: Si es monitoreo de plagas/enfermedades en campo, usa Sanidad. Para todo lo demás, usa Formularios Personalizados.
+## Conceptos clave
 
----
+- **Formulario personalizado**: la plantilla. Su nombre no se puede repetir en la finca.
+- **Campo**: una pregunta del formulario.
+- **Respuesta**: un formulario llenado y enviado.
+- **Borrador**: una respuesta guardada sin enviar. Solo la ve quien la creó.
 
-## Estructura de un Formulario
+Los formularios personalizados no tienen alertas ni modo sin conexión. Para monitorear plagas y enfermedades, usa [Sanidad](/sanitation/introduction/).
 
-Un formulario personalizado tiene:
+## Permisos
 
-### Metadatos
+| Permiso | Qué permite |
+|---|---|
+| **Lectura** | Ver y llenar formularios, manejar tus borradores, editar respuestas enviadas, exportar y hacer cargas masivas. |
+| **Escritura** | Crear y editar formularios y sus campos. |
+| **Eliminación** | Eliminar formularios y respuestas enviadas. |
 
-- **Nombre**: Identificador del formulario
-- **Descripción**: Explicación de su propósito
-- **Estado**: Activo o inactivo
+El propietario y los administradores tienen todos los permisos. El operador de ventas tiene solo lectura.
 
-### Campos
+## Relacionado
 
-Los campos son las preguntas o datos a capturar. Cada campo tiene:
-
-| Atributo | Descripción |
-|----------|-------------|
-| **Etiqueta** | Pregunta o nombre del campo |
-| **Tipo** | Texto, número, selección, fecha, foto, etc. |
-| **Obligatorio** | Si debe completarse o es opcional |
-| **Opciones** | Para campos de selección, las opciones disponibles |
-
-### Dependencias (condicionales)
-
-Puedes configurar campos que solo aparecen si otro campo tiene cierto valor:
-
-```
-Campo: ¿Encontró anomalías?
-  - Opción: Sí → Muestra campo "Describa la anomalía"
-  - Opción: No → Oculta el campo de descripción
-```
-
----
-
-## Tipos de Campos Disponibles
-
-| Tipo | Uso | Ejemplo |
-|------|-----|---------|
-| **Texto corto** | Respuestas breves | Nombre del inspector |
-| **Texto largo** | Descripciones | Observaciones detalladas |
-| **Número** | Cantidades | Temperatura, conteos |
-| **Selección única** | Una opción | Estado: Bueno/Regular/Malo |
-| **Selección múltiple** | Varias opciones | Problemas detectados |
-| **Fecha** | Fechas | Fecha de última revisión |
-| **Hora** | Tiempos | Hora de inicio |
-| **Foto** | Imágenes | Evidencia fotográfica |
-| **Firma** | Firmas digitales | Aprobación del responsable |
-| **Ubicación** | Coordenadas GPS | Punto de inspección |
-
----
-
-## Flujo de Trabajo
-
-### Crear formulario (una vez)
-
-```
-1. Diseñar estructura del formulario
-2. Agregar campos necesarios
-3. Configurar campos obligatorios
-4. Establecer dependencias si aplica
-5. Activar el formulario
-```
-
-### Usar formulario (cada vez que se necesite)
-
-```
-1. Seleccionar el formulario
-2. Crear nueva respuesta
-3. Completar los campos
-4. Guardar como borrador o finalizar
-5. Exportar si es necesario
-```
-
----
-
-## Borradores vs. Respuestas Completadas
-
-### Borrador
-
-- Respuesta guardada pero no finalizada
-- Puede editarse y completarse después
-- No aparece en exportaciones por defecto
-- Útil para inspecciones que toman múltiples sesiones
-
-### Respuesta completada
-
-- Respuesta finalizada y validada
-- No puede modificarse (integridad de datos)
-- Incluida en exportaciones y reportes
-- Marca de tiempo de completitud
-
-:::note[Validación al completar]
-Al marcar una respuesta como completada, el sistema valida que todos los campos obligatorios estén llenos. Si falta alguno, no permitirá finalizar.
-:::
-
----
-
-## Ejemplos de Formularios
-
-### Checklist de Buenas Prácticas Agrícolas (BPA)
-
-```
-📋 Checklist BPA
-
-1. Área de almacenamiento de agroquímicos
-   - [ ] Área cerrada con llave
-   - [ ] Piso impermeable
-   - [ ] Ventilación adecuada
-   - [ ] Señalización visible
-   - Foto: [📷]
-
-2. Equipos de protección personal
-   - [ ] Guantes disponibles
-   - [ ] Mascarillas disponibles
-   - [ ] Gafas de seguridad
-   - [ ] Overoles de protección
-   - Estado general: [Bueno/Regular/Malo]
-
-3. Registros
-   - [ ] Bitácora de aplicaciones actualizada
-   - [ ] Fichas técnicas disponibles
-   - Fecha última actualización: [📅]
-
-4. Observaciones generales: [_______________]
-
-5. Firma del inspector: [✍️]
-```
-
-### Revisión de Maquinaria
-
-```
-📋 Revisión de Tractor
-
-Equipo: [Selección: Tractor 1, Tractor 2, etc.]
-Fecha: [📅]
-Horómetro actual: [####]
-
-Revisión visual:
-- Nivel de aceite: [OK/Bajo/Crítico]
-- Nivel de combustible: [%]
-- Estado de llantas: [Bueno/Regular/Malo]
-- Luces funcionando: [Sí/No]
-
-Problemas detectados: [_______________]
-Requiere mantenimiento: [Sí/No]
-  → Si Sí: Tipo de mantenimiento: [___]
-           Urgencia: [Alta/Media/Baja]
-
-Foto de tablero: [📷]
-Firma del operador: [✍️]
-```
-
----
-
-## Diferencias con Otros Módulos
-
-| Aspecto | Formularios Personalizados | Sanidad | Labores |
-|---------|---------------------------|---------|---------|
-| Propósito | Cualquier dato | Plagas/enfermedades | Trabajo de campo |
-| Vinculación | Independiente | Lotes y rutas | Contratistas y ciclos |
-| Seguimiento GPS | Opcional | Automático | No aplica |
-| Alertas | No | Sí | No |
-| Análisis | Exportación básica | Mapas y tendencias | Costos y progreso |
-
----
-
-## Próximos Pasos
-
-1. **[Crear un formulario](/custom-forms/create/)** - Diseña tu primer formulario
-2. **[Llenar formularios](/custom-forms/fill/)** - Captura respuestas
-3. **[Exportar datos](/custom-forms/export/)** - Obtén los datos en Excel
+- [Crear un formulario](/custom-forms/create/)
+- [Llenar formularios](/custom-forms/fill/)
+- [Usuarios y permisos](/getting-started/users-roles/)

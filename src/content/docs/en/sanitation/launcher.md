@@ -1,44 +1,60 @@
 ---
-title: Route Launcher
-description: Learn how to start, resume, and manage your field inspections using the Route Launcher.
+title: Do a field route
+description: Download the forms, do a sanitation route offline on a phone and upload it when you have signal again.
 ---
 
-The **Route Launcher** is the primary workspace for monitors and field workers. It is designed to work seamlessly in areas with poor or no internet connectivity, ensuring that data collection never stops.
+Monitors do routes on a phone from **Data entry → Start field route**. It works offline: the data stays on the phone until you upload the route.
 
-## How it Works: Offline First
-
-To enable offline work, the system uses your browser's local storage. This means you must **Download** the forms while you have an internet connection before heading out to the field.
-
-### Downloading Forms
-1.  **Download All**: Use the "Download All" button at the top to save all available sanitation forms to your device. This ensures you have everything you need before going offline.
-2.  **Automatic Updates**: The system automatically checks if a form has been modified on the server. If an update is detected, you will see a notice, and you should click "Download All" again to get the latest versions.
-
----
-
-## Starting a New Route
-
-Once a form is downloaded, you can start a new inspection:
-1.  Locate the form in the **New Route Forms** list.
-2.  Click **Start Route**.
-3.  Select the **Lot** and the **Monitor** assigned to the route.
-4.  The system will transition to the data collection screens.
-
----
-
-## Managing Your Routes
-
-The top section of the launcher, **In-Progress Route Forms**, keeps track of all the work currently stored on your device.
-
-### 1. In Progress Routes
-These are routes that you have started but not yet finished.
-- **Continue**: Click the play icon (▶️) to pick up exactly where you left off.
-- **Delete**: If you made a mistake or the route is no longer needed, use the trash icon to remove it from your device.
-- **Upload**: If you want to save what you have so far to the server, you can upload even if the route isn't fully completed.
-
-### 2. Completed Routes
-These are routes where all required data has been collected but is still sitting on your device.
-- **Upload to Server**: This is the most important step. Click the **Upload** button once you are back in an area with internet. This moves the data from your device to the finca's official reports and maps.
-
-:::warning[Don't Clear Your Browser Cache]
-Since your routes are stored locally in your browser, clearing your cache or browsing data before uploading will result in losing any routes that haven't been sent to the server.
+:::tip
+Add Arlo to the phone's Home Screen before going to the field. See [Mobile app and search](/en/getting-started/mobile-and-search/).
 :::
+
+## Prepare the phone
+
+1. While online, go to **Data entry → Start field route**.
+2. Click **Download all**. Each form should show **Downloaded**.
+
+While online, forms that changed update on their own. The **Requirements** card appears if lots, monitors or forms are missing.
+
+## Do the route
+
+1. Under **Start sanitation route**, click **Start route** on the form.
+2. Pick the **Sanitation Monitor** and the **Lot**.
+3. Wait until the indicator reads **GPS ready**.
+4. Answer the route questions.
+5. On each tree, answer the tree questions and then each sample. On each sample, pick the **Sample type**.
+
+Each answer saves the location. If the GPS is weak, there is no signal or the point jumps more than 30 m, Arlo asks you to confirm; you can save without a location.
+
+If the form samples part or all of the lot, the route ends on its own after the last sample of the last tree. If it logs findings, after each one you choose **Add Data** or **Finish Route**. With open-ended samples you also see **Next Sample**, **Finish Section** and **Finish Tree**.
+
+To leave, use **Pause route**; the phone's back gesture is blocked.
+
+## Upload the route
+
+1. While online, tap **Upload Route** on the final screen, or in **Your local routes → Pending upload**.
+
+You can also upload a route in progress: it finishes with the data it has. Large routes upload in parts and photos go last; retrying doesn't duplicate data.
+
+On upload, the route completes the oldest scheduled route with the same lot, monitor and form that is due today or earlier. If there is none, a new route dated today is created. Then Arlo computes calculated questions, builds the reports, checks alerts and prepares the AI debrief.
+
+## Manage routes saved on the phone
+
+In **Your local routes**:
+
+- **Continue** resumes a paused route.
+- **Delete Route** deletes only the copy on the phone.
+- **Download backup** saves a file support can load if the upload fails.
+- **Resync local routes** reloads the routes stored on the phone.
+
+Local routes belong to one farm: switch farms to see another farm's routes. If you see **Storage running low** or **Storage almost full**, upload your pending routes.
+
+:::caution
+If you clear the browser data or uninstall the app before uploading, you lose the routes. Download a backup first.
+:::
+
+## Related
+
+- [Route calendar](/en/sanitation/calendar/)
+- [Review a route](/en/sanitation/route-analysis/)
+- [Mobile app and search](/en/getting-started/mobile-and-search/)

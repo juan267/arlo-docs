@@ -1,186 +1,44 @@
 ---
-title: Documentación de Arlo Agro
-description: Tu guía completa para gestionar fincas de cultivos perennes con monitoreo de sanidad, control de labores, inventario, cosecha y más.
+title: Documentación de Arlo
+description: Aprende a usar Arlo para gestionar sanidad, labores, insumos, cosecha, ventas y costos de tu finca.
 template: splash
 hero:
-  tagline: Transforma datos de campo en decisiones informadas. Gestiona sanidad, labores, inventario y cosecha desde una sola plataforma.
+  tagline: Todo lo que necesitas para usar Arlo en tu finca, en pasos cortos.
   image:
     file: ../../assets/logo.svg
   actions:
-    - text: Comenzar
-      link: /getting-started/welcome/
+    - text: Pon en marcha tu finca
+      link: /guides/start-your-farm/
       icon: right-arrow
+    - text: Qué es Arlo
+      link: /getting-started/welcome/
+      variant: minimal
 ---
 
-import { Card, CardGrid, LinkCard } from "@astrojs/starlight/components";
+import { CardGrid, LinkCard } from "@astrojs/starlight/components";
 
-## Primeros Pasos
-
-¿Nuevo en Arlo? Comienza aquí para configurar tu finca y entender los conceptos fundamentales.
+## Guías
 
 <CardGrid>
-  <LinkCard
-    title="Bienvenido a Arlo"
-    href="/getting-started/welcome/"
-    description="Conoce la plataforma, los módulos disponibles y el concepto de ciclos."
-  />
-  <LinkCard
-    title="Configuración de Finca"
-    href="/getting-started/farm-setup/"
-    description="Crea tu finca, carga lotes GeoJSON y configura parámetros operativos."
-  />
-  <LinkCard
-    title="Usuarios y Roles"
-    href="/getting-started/users-roles/"
-    description="Invita a tu equipo y asigna los permisos correctos."
-  />
-  <LinkCard
-    title="Tu Primera Semana"
-    href="/getting-started/first-week/"
-    description="Guía día a día para poner en marcha todos los módulos básicos."
-  />
+  <LinkCard title="Pon en marcha tu finca" href="/guides/start-your-farm/" description="De la cuenta nueva al primer registro en cada módulo." />
+  <LinkCard title="Controla tus costos" href="/guides/track-costs/" description="Qué registrar para ver el PyG de cada lote completo." />
+  <LinkCard title="Sanidad semanal" href="/guides/weekly-sanitation/" description="Programa rutas, hazlas en campo y revisa los resultados." />
+  <LinkCard title="Labores de la semana" href="/guides/weekly-field-work/" description="Planea, registra y cierra la semana de labores." />
+  <LinkCard title="De la cosecha a la venta" href="/guides/harvest-to-sale/" description="Ingresos de cosecha, despachos, remisiones y liquidaciones." />
+  <LinkCard title="Inventario de insumos" href="/guides/supply-inventory/" description="Compras, salidas y conteo de inventario sin descuadres." />
 </CardGrid>
 
----
-
-## Módulos Principales
-
-### Sanidad
-
-Monitoreo sistemático de plagas, enfermedades y salud de cultivos con recolección de datos offline y analíticas avanzadas.
+## Módulos
 
 <CardGrid>
-  <Card title="Formularios" icon="document">
-    Crea formularios de inspección con modos de muestreo flexibles, campos
-    personalizados y alertas automáticas. [Guía de Formularios
-    →](/sanitation/forms/guide/)
-  </Card>
-  <Card title="Rutas y Calendario" icon="seti:clock">
-    Programa rutas semanales, rastrea el estado de inspecciones e identifica
-    trabajo atrasado. [Ver Calendario →](/sanitation/calendar/)
-  </Card>
-  <Card title="Análisis" icon="puzzle">
-    Revisa resultados con mapas de calor, gráficos de tendencias e insights
-    generados por IA. [Informes →](/sanitation/reports/analytical-reports/)
-  </Card>
-</CardGrid>
-
-### Labores
-
-Gestión completa de mano de obra, contratistas y costos operativos organizados en ciclos de trabajo.
-
-<CardGrid>
-  <Card title="Contratistas y Tareas" icon="star">
-    Registra contratistas, define tu catálogo de labores y precios por defecto.
-    [Ver Contratistas →](/field-tasks/contractors/)
-  </Card>
-  <Card title="Ciclos de Campo" icon="seti:clock">
-    Planifica trabajo en ciclos de 1 a 4 semanas ISO, asigna presupuestos y rastrea
-    ejecución. [Ver Ciclos →](/field-tasks/cycles/)
-  </Card>
-  <Card title="Reportes de Costos" icon="list-format">
-    Compara costos presupuestados vs. reales, genera órdenes de servicio por
-    contratista. [Guía de Gestión →](/field-tasks/guides/)
-  </Card>
-</CardGrid>
-
-### Insumos
-
-Control de inventario para fertilizantes, agroquímicos y materiales usando el método WAVCO.
-
-<CardGrid>
-  <Card title="Catálogo" icon="open-book">
-    Define productos con unidades de compra y consumo, conversiones automáticas.
-    [Ver Catálogo →](/supplies/catalog/)
-  </Card>
-  <Card title="Movimientos" icon="right-arrow">
-    Registra entradas de compra y salidas vinculadas a labores de campo.
-    [Entradas →](/supplies/entries/) | [Salidas →](/supplies/exits/)
-  </Card>
-</CardGrid>
-
-### Cosecha
-
-Planificación y seguimiento de la cosecha con comparación de rendimientos planeados vs. reales.
-
-<CardGrid>
-  <Card title="Ciclos y Programas" icon="seti:clock">
-    Define ciclos de cosecha y programa rendimientos esperados por lote y grupo.
-    [Ver Ciclos →](/harvest/cycles/)
-  </Card>
-  <Card title="Entradas de Cosecha" icon="pencil">
-    Registra peso neto (báscula menos tara, o capacidad × cantidad).
-    [Ver Entradas →](/harvest/entries/)
-  </Card>
-</CardGrid>
-
-### Remisiones
-
-Documentación profesional de envíos a clientes vinculada a tu cosecha.
-
-<CardGrid>
-  <LinkCard
-    title="Crear Remisiones"
-    href="/statements/guide/"
-    description="Genera documentos de envío con detalles de producto, peso y cliente."
-  />
-  <LinkCard
-    title="Gestionar Clientes"
-    href="/statements/clients/"
-    description="Registra clientes con información de contacto y facturación."
-  />
-</CardGrid>
-
----
-
-## Herramientas Avanzadas
-
-<CardGrid>
-  <LinkCard
-    title="Formularios Personalizados"
-    href="/custom-forms/introduction/"
-    description="Captura datos adicionales con formularios flexibles para auditorías y checklists."
-  />
-  <LinkCard
-    title="Sistema de Alertas"
-    href="/alerts/overview/"
-    description="Configura notificaciones inteligentes cuando indicadores superen umbrales."
-  />
-  <LinkCard
-    title="Análisis con IA"
-    href="/analysis/ai-analysis/"
-    description="Interpreta datos complejos con resúmenes y recomendaciones generadas por IA."
-  />
-  <LinkCard
-    title="Guías por Rol"
-    href="/role-guides/owner/"
-    description="Documentación específica para propietarios, administradores y supervisores."
-  />
-</CardGrid>
-
----
-
-## Enlaces Rápidos
-
-<CardGrid>
-  <LinkCard
-    title="Campos Personalizados"
-    href="/sanitation/forms/custom-fields/"
-    description="Aprende a agregar números, casillas, fotos y más a tus formularios."
-  />
-  <LinkCard
-    title="Alertas de Sanidad"
-    href="/sanitation/forms/alerts/"
-    description="Configura alertas automáticas cuando los niveles de plagas superen umbrales."
-  />
-  <LinkCard
-    title="Mapa de Sanidad"
-    href="/sanitation/reports/map-reports/"
-    description="Visualiza tus datos de inspección con mapas interactivos."
-  />
-  <LinkCard
-    title="Exportaciones"
-    href="/advanced/exports/"
-    description="Genera reportes XLSX, PDF y envíos automáticos por correo."
-  />
+  <LinkCard title="Sanidad" href="/sanitation/introduction/" description="Formularios, rutas de monitoreo y reportes de plagas." />
+  <LinkCard title="Labores" href="/field-tasks/introduction/" description="Contratistas, ciclos de campo y registro de labores." />
+  <LinkCard title="Insumos" href="/supplies/introduction/" description="Entradas, salidas e inventario a costo promedio." />
+  <LinkCard title="Cosecha" href="/harvest/introduction/" description="Ciclos, plan de cosecha e ingresos de cosecha." />
+  <LinkCard title="Embolse" href="/bagging/introduction/" description="Cohortes, cintas, racimos en campo y proyección." />
+  <LinkCard title="Remisiones" href="/statements/introduction/" description="Remisiones a clientes y sus liquidaciones." />
+  <LinkCard title="Costos" href="/costs/lot-pnl/" description="Costos indirectos y PyG por lote." />
+  <LinkCard title="Formularios personalizados" href="/custom-forms/introduction/" description="Captura cualquier dato con tus propios formularios." />
+  <LinkCard title="Alertas" href="/alerts/overview/" description="Avisos por email de sanidad y clima." />
+  <LinkCard title="Asistente de IA" href="/assistant/overview/" description="Pregunta y registra datos desde el chat, WhatsApp u otras apps de IA." />
 </CardGrid>

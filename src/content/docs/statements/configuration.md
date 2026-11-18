@@ -1,70 +1,56 @@
 ---
-title: "Configuración de Remisiones"
-description: Aprenda a configurar las remisiones de venta de su finca, incluyendo imagen corporativa, prefijos y automatización de correos.
+title: Ajustes de remisiones
+description: Configura el serial, la liquidación del cliente, la cosecha desde remisiones, el PDF, los campos personalizados y los destinatarios.
 ---
 
-Antes de comenzar a crear remisiones, debe configurar la identidad visual y los ajustes técnicos de su finca para asegurar documentos profesionales y flujos de trabajo automatizados.
+Estos ajustes definen cómo se numeran, se llenan y se envían las remisiones. Ve a **Módulos → Ventas → Ajustes** (página **Configuración de remisiones**). Necesitas **Escritura** en Remisiones.
 
-Navegue a **Configuración de la Finca → Configuración de Remisiones** para gestionar estos ajustes.
+## Información de la empresa
 
----
+Nombre y dirección de la finca para el PDF. **Subir logo** agrega el logo.
 
-## 1. Prefijo de Número de Serie
+## Configurar el serial
 
-El **Prefijo de Serie** es un código de texto corto que precede al número único de cada remisión completada (ej: "REM" para REM-001, REM-002).
+En **Configuración de prefijo**:
 
-- **Consistencia**: Esto ayuda a organizar e identificar sus documentos de venta fácilmente.
-- **Generación Automática**: Una vez que una remisión se marca como "Completada", el sistema asigna automáticamente el siguiente número secuencial usando este prefijo.
+- **Prefijo de serie para remisiones**: por defecto `ST`, así que los seriales quedan `ST-1`, `ST-2`…
+- **Número inicial**: dónde empieza la numeración. Se ignora si ya hay seriales más altos con ese prefijo.
+- **Próximo serial generado** muestra el siguiente.
 
----
+La remisión recibe su serial al salir de borrador y lo conserva aunque se cancele.
 
-## 2. Imagen Corporativa e Información de la Empresa
+## Exigir la liquidación del cliente
 
-Para que sus remisiones se vean profesionales, puede personalizar la identidad visual:
+En **Liquidación del cliente**, activa **Exigir liquidación del cliente para completar remisiones**. Las remisiones **Sin precios** se completan solo al confirmar su [liquidación del cliente](/statements/settlements/), y al quedar pendientes se envían al cliente. Las creadas **Con precios** se completan como siempre.
 
-### Logo de la Empresa
+## Conectar remisiones con cosecha
 
-Suba el logo de su finca o empresa. Este aparecerá en la parte superior de cada remisión generada en PDF.
+La tarjeta **Cosecha** aparece si la finca tiene el módulo de Cosecha, y solo para propietarios y administradores.
 
-### Encabezado Personalizado
+- **Líneas en unidades de cosecha**: las líneas de remisiones nuevas se escriben en unidades (por ejemplo, 204 canastillas) y la remisión lleva un solo peso de báscula.
+- **Crear ingresos de cosecha desde remisiones**: cada línea queda como un [ingreso de cosecha](/harvest/entries/) de su lote en la fecha de envío. Pide un **Grupo de cosecha**.
+- **Unidad de cosecha predeterminada**: obligatoria para ambas opciones. Si un cultivo usa otra unidad, elígela en su fila en vez de **Usar la predeterminada**.
 
-Use el editor de texto enriquecido para añadir la información oficial de su empresa, como:
+Los ingresos se crean cuando la remisión sale de borrador y se borran si se cancela o vuelve a borrador. No se crean para un lote que ya tiene ingreso ese día. Ambas opciones aplican solo a remisiones nuevas.
 
-- Razón Social y NIT/RUT
-- Certificaciones (ej: GlobalG.A.P.)
-- Direcciones de oficina o números de contacto
+:::caution
+Con **Crear ingresos de cosecha desde remisiones** activo, las remisiones son la única forma de registrar cosecha: no se crean ingresos a mano, por carga masiva, con el Asistente ni por WhatsApp.
+:::
 
-### Pie de Página Personalizado
+## Personalizar el PDF
 
-Añada información que deba aparecer al final de cada página:
+**Encabezado personalizado** y **Pie de página personalizado** agregan texto con formato a cada PDF.
 
-- Términos y condiciones
-- Detalles de cuenta bancaria para pagos
-- Descargos legales o mensajes de agradecimiento
+## Agregar campos personalizados
 
----
+En **Campos personalizados**, haz clic en **Agregar campo personalizado**. Márcalo **Obligatorio** o muéstralo según otro campo con **Visible si**. **Archivar** lo quita de remisiones nuevas sin borrar valores pasados; **Recuperar** lo devuelve.
 
-## 3. Automatización de Correos
+## Agregar destinatarios
 
-Puede configurar el sistema para que envíe automáticamente una copia del PDF de la remisión completada a personas específicas.
+En **Correos electrónicos**, haz clic en **Agregar destinatario**. Cada destinatario recibe en copia oculta toda remisión completada con precios.
 
-- **Entrega Automatizada**: Cuando el estado de una remisión cambia a "Completada", se envía un correo a:
-  1. El **Cliente** (si tiene una dirección de correo registrada).
-  2. El **Usuario** que finalizó el documento.
-  3. Cualquier **Destinatario Adicional** añadido en la configuración.
-- **Seguimiento Centralizado**: Añada los correos de su departamento de contabilidad o de los propietarios para mantenerlos informados de cada venta en tiempo real.
+## Relacionado
 
----
-
-## 4. Campos Personalizados
-
-Cada finca tiene necesidades de datos diferentes. Use los **Campos Personalizados** para añadir información específica a sus remisiones que no esté incluida por defecto.
-
-Ejemplos de campos personalizados comunes:
-
-- **Placa del Vehículo**: Para rastrear el camión que recogió el producto.
-- **Nombre del Conductor**: Identificar a la persona responsable del transporte.
-- **# de Certificado de Calidad**: Vincular la venta a un resultado de laboratorio específico.
-- **Número de Precinto**: Para seguridad logística.
-
-Puede marcar estos campos como **obligatorios**, asegurando que ninguna remisión se complete sin esta información crítica.
+- [Crear una remisión](/statements/create/)
+- [Liquidaciones del cliente](/statements/settlements/)
+- [Ingresos de cosecha](/harvest/entries/)

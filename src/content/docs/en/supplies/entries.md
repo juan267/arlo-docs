@@ -1,50 +1,48 @@
 ---
-title: Supply Entries
-description: Record purchase orders and restock your inventory while maintaining accurate cost basis.
+title: Supply entries
+description: Record a purchase with its products, expiration dates and prices, and correct it later.
 ---
 
-A **Supply Entry** represents a purchase event. It is the mechanism that adds physical stock to your warehouse and updates the financial value (WAVCO) of your supplies.
+An entry is one purchase document (invoice or delivery note) with one product per supply bought. Each product adds stock and recalculates the WAVCO price. You need at least one [provider and one supply](/en/supplies/catalog/) and write permission in Supplies.
 
----
+## Record a purchase
 
-## 1. Grouping Supplies
-
-Purchase orders often contain multiple different items from the same vendor. The system allows you to group these into a single Entry:
-
-- **Header Information:** Includes the **Supply Provider**, the **Document Number** (Invoice or Receipt), and the **Date of Entry**.
-- **Line Items:** You can add multiple supplies to a single entry. For each item, you specify the **Buying Quantity** and the **Buying Unit Price**.
-
----
-
-## 2. Automatic Calculations
-
-When you enter a purchase in **Buying Units**, the system automatically performs several background tasks to ensure data integrity:
-
-- **Consumption Quantity:** Uses your predefined **Unit Conversion** to calculate how many consumption units are being added (e.g., entering 2 bags of 50kg will automatically calculate 100kg of consumption stock).
-- **Consumption Unit Price:** Automatically divides the buying price by the conversion factor to get the granular cost.
-- **WAVCO Update:** Recalculates the Weighted Average Cost for the entire stock of that supply, blending the new purchase price with the existing inventory.
-
----
-
-## 3. Validation Logic
-
-To prevent data entry errors, the system includes a strict validation layer:
-
-- **Total Matching:** The system verifies that the **Total Amount** calculated for the buying units matches the total for the consumption units. If there is a discrepancy (beyond a tiny rounding tolerance), the entry will not be saved.
-- **Provider Required:** Every entry must be linked to a valid **Supply Provider**.
-- **Historical Locks:** To maintain accounting integrity, the system prevents editing entries that are older than 2 months.
-
----
-
-## 4. How to Create an Entry
-
-1. Navigate to **Supplies → Supply Entries**.
+1. Go to **Data entry → Supply Entries**.
 2. Click **New Supply Entry**.
-3. Select the **Provider** and enter the **Invoice Number**.
-4. Set the **Date** (defaults to today).
-5. Add your supplies as **Line Items**.
-6. **Save** to update your inventory levels instantly.
+3. Pick the **Supply provider**.
+4. Enter the **Document number**.
+5. Pick the **Entry date** (date and time).
+6. Click **Create supply entry**. The entry page opens.
+7. Click **Add Product**.
+8. Pick the **Supply**, then enter the quantity in its buying unit and the **Price per** unit. The **Estimated total** updates as you type.
+9. Save the product. Repeat steps 7 to 9 for each supply on the invoice.
 
-:::tip[Bulk Upload]
-If you are moving a large amount of stock from an old system or doing a massive yearly restock, you can use the **Bulk Upload** feature in the Supplies index to initialize your stock levels.
+When you save each product, stock goes up and the WAVCO price is recalculated. Creating the entry alone moves no stock.
+
+You can also start from **Record Entry** on the supply list, the dashboard or Search.
+
+:::tip
+Enter the product's **Expiration date** if it has one. Exits use what expires first, and Arlo emails you when something is about to expire.
 :::
+
+## Correct an entry
+
+- **Product**: use the pencil to edit it or the trash icon to delete it. Arlo recalculates the supply's whole history. Exits already recorded keep their price.
+- **Header** (provider, number, date, notes): edit it from the entry. It doesn't recalculate anything.
+- **Whole entry**: click the entry's trash icon and confirm.
+
+If a change would leave stock negative and the farm doesn't allow it, Arlo refuses it and asks you to rebalance that supply.
+
+:::note
+Products recorded more than 6 months ago can't be edited or deleted. The limit counts from when they were saved, not from their date. Entries with products archived by a [rebalance](/en/supplies/stock/) can't be changed or deleted either.
+:::
+
+## Download entries
+
+On the list, filter by date and provider. **Download Excel** asks for a date range and emails you the file, with the entries and their products.
+
+## Related
+
+- [Providers and catalog](/en/supplies/catalog/)
+- [Supply exits](/en/supplies/exits/)
+- [Stock and rebalancing](/en/supplies/stock/)

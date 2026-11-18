@@ -1,70 +1,56 @@
 ---
-title: "Statement Configuration"
-description: Learn how to configure your farm's sales statements, including branding, prefixes, and email automation.
+title: Statement settings
+description: Set up the serial, client settlements, harvest from statements, the PDF, custom fields and email recipients.
 ---
 
-Before you start creating statements, you should configure your farm's branding and technical settings to ensure professional-looking documents and automated workflows.
+These settings decide how statements are numbered, filled in and sent. Go to **Modules → Sales → Settings** (page **Statement Configuration**). You need **Write** on Statements.
 
-Navigate to **Farm Configuration → Statement Configuration** (or **Configuración de Remisiones**) to manage these settings.
+## Company Information
 
----
+The farm name and address for the PDF. **Upload logo** adds the logo.
 
-## 1. Serial Number Prefix
+## Set up the serial
 
-The **Serial Prefix** is a short text code that precedes the unique number of each completed statement (e.g., "REM" for REM-001, REM-002).
+Under **Prefix Configuration**:
 
-- **Consistency**: This helps you organize and identify sales documents easily.
-- **Auto-generation**: Once a statement is marked as "Completed", the system automatically assigns the next sequential number using this prefix.
+- **Statements Serial Prefix**: `ST` by default, so serials read `ST-1`, `ST-2`…
+- **Starting number**: where numbering starts. Ignored if higher serials already exist for that prefix.
+- **Next generated serial** shows the next one.
 
----
+A statement gets its serial when it leaves draft and keeps it even if canceled.
 
-## 2. Branding & Company Information
+## Require the client settlement
 
-To make your statements professional, you can customize the visual identity:
+Under **Client settlement**, turn on **Require a client settlement to complete remisiones**. Statements **Without prices** then complete only when their [client settlement](/en/statements/settlements/) is confirmed, and are emailed to the client when they turn pending. Statements created **With prices** complete as usual.
 
-### Company Logo
+## Connect statements with harvest
 
-Upload your farm or company logo. This will appear at the top of every generated PDF statement.
+The **Harvest** card appears if the farm has the Harvest module, and only for owners and admins.
 
-### Custom Header
+- **Line items in harvest units**: lines on new statements are entered in units (for example, 204 crates), and the statement carries one scale weight.
+- **Create harvest entries from statements**: each line becomes a [harvest entry](/en/harvest/entries/) for its lot on the shipping date. It needs a **Harvest group**.
+- **Default harvest unit**: required for both options. If a crop uses another unit, pick it on its row instead of **Use the default**.
 
-Use the rich text editor to add your company's official information, such as:
+Entries are created when the statement leaves draft, and deleted if it's canceled or sent back to draft. None is created for a lot that already has an entry that day. Both options apply only to new statements.
 
-- Legal Name and Tax ID (NIT/RUT)
-- Certifications (e.g., GlobalG.A.P.)
-- Office addresses or contact phone numbers
+:::caution
+With **Create harvest entries from statements** on, statements are the only way to record harvest: no entries by hand, by bulk upload, with the Assistant or over WhatsApp.
+:::
 
-### Custom Footer
+## Customize the PDF
 
-Add information that should appear at the bottom of every page:
+**Custom Header** and **Custom Footer** add formatted text to every PDF.
 
-- Terms and conditions
-- Bank account details for payments
-- Legal disclaimers or "Thank you" messages
+## Add custom fields
 
----
+Under **Custom Fields**, click **Add Custom Field**. Mark it **Required**, or show it based on another field with **Visible if**. **Archive** removes it from new statements without erasing past values; **Recover** brings it back.
 
-## 3. Email Automation
+## Add email recipients
 
-You can configure the system to automatically send a copy of the completed statement PDF to specific people.
+Under **Email Recipients**, click **Add Recipient**. Each recipient gets a blind copy of every statement completed with prices.
 
-- **Automated Delivery**: When a statement status changes to "Completed", an email is sent to:
-  1. The **Client** (if they have an email address).
-  2. The **User** who finalized the document.
-  3. Any **Additional Recipients** added in the configuration.
-- **Centralized Tracking**: Add your accounting department or owner emails here to keep them informed of every sale in real-time.
+## Related
 
----
-
-## 4. Custom Fields
-
-Every farm has different data needs. Use **Custom Fields** to add specific information to your statements that isn't included by default.
-
-Examples of common custom fields:
-
-- **Vehicle License Plate**: For tracking the truck that picked up the product.
-- **Driver Name**: Identifying the person responsible for transport.
-- **Quality Certificate #**: Linking the sale to a specific laboratory result.
-- **Seal Number**: For logistics security.
-
-You can make these fields **required**, ensuring that no statement is completed without this critical information.
+- [Create a statement](/en/statements/create/)
+- [Client settlements](/en/statements/settlements/)
+- [Harvest entries](/en/harvest/entries/)

@@ -1,156 +1,51 @@
 ---
-title: Bulk Uploads
-description: How to import batch data to Arlo using CSV and Excel files for initial setup or migrations.
+title: Bulk uploads
+description: Where each Arlo import lives, which file it takes and how you get the result.
 ---
 
-**Bulk uploads** allow you to import large amounts of data to Arlo at once, instead of registering each item manually. Especially useful for initial setup or migration from other systems.
+Bulk uploads create or update many records from a file. Use them when you start on Arlo or to bring in historical data.
 
----
+## Upload from a template
 
-## When to Use Bulk Uploads?
+1. Open the record's page (see the table) and click its import button.
+2. Click **Download template**. The template includes lists of your lots, units or catalogs.
+3. Fill one row per record and save the file.
+4. Upload the file and confirm.
 
-### Typical use cases
+Most uploads run in the background and you get an email with the result. Valid rows are saved; the email lists the rows with errors so you can fix them and upload again.
 
-| Scenario | Example |
-|----------|---------|
-| **Initial setup** | Upload 50 lots with detailed information |
-| **Migration** | Import catalog of 200 supplies from previous system |
-| **Mass update** | Update prices for all tasks |
-| **Historical load** | Import harvest data from previous months |
+You usually need write permission on the module. Lots and rebalancing are for owners and admins only.
 
-### When NOT to use?
+## Every import
 
-- For few records (< 10): Faster manually
-- Data requiring one-by-one validation
-- When you don't have a structured file
+| What you import | Where | File | Result |
+|---|---|---|---|
+| [Lots](/en/getting-started/lots/) | **Lots → More actions (⋯) → Import Lots** | Shapefile .zip, GeoJSON, KML, KMZ | On-screen preview; all or nothing |
+| [Contractors](/en/field-tasks/contractors/) | **Modules → Field Tasks → Contractors → Import contractors** | CSV, XLSX, XLS | Email; updates by name |
+| [Field tasks](/en/field-tasks/tasks/) | **Modules → Field Tasks → Field Tasks → Configure field tasks from Excel** | CSV, XLSX, XLS | Email; updates by code |
+| [Past field logs](/en/field-tasks/backfill/) | **Field Cycles** or **Field logs → Load logs from Excel** | XLSX (up to 10 MB and 5,000 rows) | On-screen review before saving |
+| [Supplies and initial inventory](/en/supplies/catalog/) | **Supplies → Configure supplies from Excel** | XLSX, XLS | Email |
+| [Inventory rebalancing](/en/supplies/stock/) | **Supplies → Rebalance Inventory** | XLSX, XLS | Email; all or nothing |
+| [Harvest entries](/en/harvest/entries/) | **Harvest Entries → Import harvest entries** | CSV, XLSX, XLS | Email; each row is a without-vehicle entry |
+| [Clients](/en/statements/clients/) | **Modules → Sales → Clients → Import clients** | CSV, XLSX, XLS | Email; updates by name |
+| [Historical statements](/en/statements/create/) | **Statements → Import statements** | CSV, XLSX, XLS | Completed statements, no emails sent |
+| [Form responses](/en/custom-forms/export/) | Form → **Download Template** → **Bulk Upload** | CSV, XLSX | Email; completed responses under your name |
+| [Bagging opening](/en/bagging/record/) | **Bagging → More actions (⋯) → Import opening cohorts** | CSV, XLSX, XLS | **Last upload** when you reopen the panel |
 
----
+Harvest entries can't be imported if the farm creates its entries from statements. Supply entries and exits have no import.
 
-## Data That Can Be Bulk Uploaded
+:::tip
+To update contractors or supplies, download the template first: it already holds the current records.
+:::
 
-| Module | Importable data |
-|--------|-----------------|
-| **Farm** | Lots with GeoJSON coordinates |
-| **Sanitation** | Monitors |
-| **Field Tasks** | Contractors, Field tasks, Cycle tasks |
-| **Supplies** | Providers, Supply catalog, Inventory entries |
-| **Harvest** | Vehicles, Units, Groups, Historical entries |
+## FAQ
 
----
+**Does uploading the same file twice create duplicates?** It depends. Contractors, clients, field tasks and supplies update by name or code. Past field logs skip work already logged. A completed statement with the same serial is refused.
 
-## Supported Formats
+**Can I import monitors, providers, vehicles or harvest groups?** No. Create them by hand in their module.
 
-### Excel (.xlsx)
+## Related
 
-Recommended format for most users.
-
-```
-✓ Easy to edit in Excel/Google Sheets
-✓ Supports special characters
-✓ Can have multiple sheets
-```
-
-### CSV (.csv)
-
-For automated integrations or very large files.
-
-```
-✓ Universal format
-✓ Smaller files
-✓ Easy to generate from other systems
-
-⚠️ Use UTF-8 encoding for special characters
-```
-
-### GeoJSON (.geojson)
-
-Exclusive for importing lots with geometry.
-
-```
-✓ Includes polygons for each lot
-✓ Geospatial standard
-✓ Must be WGS 84 (EPSG:4326)
-```
-
----
-
-## General Process
-
-### 1. Download template
-
-```
-1. Go to corresponding module
-2. Find "Import" or "Bulk upload" option
-3. Click "Download template"
-4. File downloads with correct columns
-```
-
-### 2. Fill the template
-
-```
-1. Open in Excel or Google Sheets
-2. Review instructions ("Instructions" sheet)
-3. Fill data following the format
-4. Don't modify headers
-5. Save in original format (.xlsx or .csv)
-```
-
-### 3. Validate before uploading
-
-```
-Manual checks:
-  □ All required columns have data
-  □ Correct formats (dates, numbers)
-  □ No empty intermediate rows
-  □ Unique codes not duplicated
-```
-
-### 4. Upload the file
-
-```
-1. Go to "Import" in the module
-2. Select your file
-3. Click "Validate"
-4. Review validation summary
-5. If errors, correct and retry
-6. If everything OK, click "Import"
-```
-
-### 5. Verify results
-
-```
-1. Review import summary
-2. Spot-check some records manually
-3. If problems, use error report
-```
-
----
-
-## Best Practices
-
-### Before importing
-
-1. **Backup** existing data (export first)
-2. **Test with few records** before complete load
-3. **Validate file** with Arlo tool
-4. **Review summary** before confirming
-
-### Large files
-
-1. Divide into batches of 500-1000 records
-2. Import one batch, verify, continue
-3. Avoid importing during peak usage hours
-
-### After importing
-
-1. Spot-check records manually
-2. Test that references work
-3. Document the import performed
-
----
-
-## Next Steps
-
-1. **[Exports](/en/advanced/exports/)** - Extract data from Arlo
-2. **[Farm Setup](/en/getting-started/farm-setup/)** - Initial configuration
-3. **[Supply Catalog](/en/supplies/catalog/)** - After importing
+- [Exports](/en/advanced/exports/)
+- [Lots](/en/getting-started/lots/)
+- [Get your farm running](/en/guides/start-your-farm/)

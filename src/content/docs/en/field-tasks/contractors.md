@@ -1,43 +1,56 @@
 ---
-title: Contractors
-description: Learn how to manage the external workforce and field workers responsible for your farm's tasks.
+title: Contractors and crews
+description: Add contractors with their work-day rate, import them from Excel and group them into crews.
 ---
 
-**Contractors** (Contratistas) are the individuals or companies responsible for performing specific jobs on your finca. In the Field Tasks module, every piece of work is assigned to a contractor, allowing you to track exactly who is doing what, how much they should be paid, and how efficient they are.
+A contractor is a person or crew that does field work. Contractor groups bring several together so you can assign them to a task at once.
 
----
+You need Field Tasks write permission to create and edit, and delete permission to archive.
 
-## 1. Creating a Contractor
+## Add a contractor
 
-To register a new contractor, navigate to **Farm → Contractors** and click on **Add Contractor**.
+1. Go to **Modules → Field Tasks → Contractors**.
+2. Click **Add Contractor**.
+3. Enter the **Contractor name**.
+4. Click **Create Contractor**.
 
-### Field Meanings
+Optional fields:
 
-When filling out the creation form, keep in mind the following:
+- **Contractor type**: **Field** (default), **Harvest** or **Other**.
+- **Work-day rate**: the rate used when this contractor is paid per work day. Without one, Arlo uses the **Default work-day rate** in [settings](/en/field-tasks/introduction/#settings).
+- **Email**, **Phone**, **Document ID** and **Address**.
 
-- **Name:** The full name of the worker or the company name. This is how they will appear in dropdowns and reports.
-- **Contractor Type:**
-  - **Field Worker:** Standard workers who perform tasks like pruning, weeding, or fertilizing.
-  - **Harvester:** Specialized workers or crews focused on harvest operations.
-  - **Other:** Any other type of external service provider.
-- **Document ID:** The legal identification number (NIT, CC, or ID). This is crucial for formal payment records and generated PDFs.
-- **Email & Phone:** Contact information. While optional, providing an email allows the system to send notifications or reports if configured.
-- **Address:** The physical location of the contractor.
+Names and emails are saved in lowercase and can't repeat among active contractors. If you type a rate while planning or logging for a contractor who has none, it's saved to their profile.
 
----
+## Import or update contractors from Excel
 
-## 2. Managing Your Workforce
+1. On **Contractors**, click **Import contractors**.
+2. Click **Download template**. The file already holds your active contractors.
+3. Edit or add rows.
+4. Click **Upload file** (CSV, XLSX or XLS).
 
-Once created, contractors can be assigned to **Field Cycle Line Items**.
+Rows match by name: an existing name is updated and a new one is created. The file is processed in the background and the result arrives by email.
 
-### Why is this important?
+## Create a contractor group
 
-By assigning work to specific contractors, the system can:
+1. On **Contractors**, click **Contractor groups**.
+2. Click **Add group**.
+3. Enter the **Name**.
+4. Tick the **Members**. At least one active contractor is required.
+5. Click **Create Contractor group**.
 
-1.  **Generate Payment Reports:** Create a PDF summary of all work completed by a specific person within a cycle.
-2.  **Track Efficiency:** Compare how different contractors perform the same task (e.g., who is faster at "Plateo" while maintaining quality).
-3.  **Audit Work:** Link every field log back to the person responsible for the execution.
+When you assign a group to a task, each active member is added as an assigned person.
 
-:::tip[Pro Tip]
-If you have internal employees whom you pay per unit of work (destajo), you should also register them as **Contractors** to take advantage of the cost tracking and automated payment summaries.
+## Archive or reactivate
+
+Click the archive icon in the contractor's or group's row. It no longer appears in new assignments, but its history is kept. To bring it back, open the **Inactive** tab and click **Reactivate**.
+
+:::note
+You can't archive the farm's last active contractor.
 :::
+
+## Related
+
+- [Field task catalog](/en/field-tasks/tasks/)
+- [Plan a field cycle](/en/field-tasks/cycles/)
+- [Bulk uploads](/en/advanced/bulk-uploads/)

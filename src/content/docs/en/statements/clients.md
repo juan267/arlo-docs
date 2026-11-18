@@ -1,42 +1,54 @@
 ---
-title: "Clients"
-description: Manage your client database for efficient sales and statement generation.
+title: Clients and catalogs
+description: Create, import and archive clients, and manage crop qualities, varieties and descarte reasons.
 ---
 
-The **Clients** (Clientes) module acts as your farm's customer database. By maintaining an accurate client list, you can generate sales statements quickly without re-entering the same information every time.
+Clients, qualities and varieties are the catalogs every statement line uses. Descarte reasons group the descarte from client settlements.
 
----
+## Add a client
 
-## 1. Why Manage Clients?
+You need **Write** on Statements.
 
-- **Efficiency**: Select a client from a dropdown in the statement editor, and all their details (Address, Document ID, Email) will populate automatically.
-- **Analytics**: Track your sales performance by client to identify your most important buyers.
-- **Automation**: Ensure that completed statements are sent to the correct email address automatically.
+1. Go to **Modules → Sales → Clients**.
+2. Click **Add Client**.
+3. Enter the **Client name**. It must be unique.
+4. Optional: **Email**, **Phone**, **Address** and **Document ID**.
+5. Save the form.
 
----
+If the client has an email, it receives every statement completed with prices. The email must also be unique. You can create a client without leaving the statement editor.
 
-## 2. Managing Clients
+A client's page shows **Total Revenue**, **Total Statements**, **Avg Order Value**, **Last Sale** and its statements. From there, **New Statement** creates a statement for that client.
 
-Navigate to **Sales → Clients** to view and manage your list.
+## Import clients
 
-### Creating a Client
+Click **Import clients**, use **Download template**, fill in the rows and upload the file (CSV, XLSX or XLS). A name that already exists updates that client; a new name creates one. The result arrives by email.
 
-When adding a new client, you will provide:
+## Archive or reactivate a client
 
-- **Name**: The legal or commercial name of the buyer.
-- **Document ID**: Tax identification number (e.g., NIT, RUT, or personal ID).
-- **Email**: Crucial for automated statement delivery.
-- **Phone & Address**: For logistics and official documentation.
+Click **Archive** on the client. It moves to the **Inactive** tab and can't be used on new statements or shipments. **Reactivate** moves it back to **Active**. Archiving needs **Delete** on Statements, and you can't archive the farm's last client.
 
-:::tip[Client Uniqueness]
-The system ensures you don't create duplicate clients by validating that the Name and Email are unique within your farm.
-:::
+## Crop qualities
 
----
+A quality is a grade for one crop type. Go to **Modules → Sales → Crop Qualities** and click **Add Crop Quality**. Pick the crop type and enter the name, unique per type. Qualities can be edited, not deleted.
 
-## 3. Using Clients in Statements
+A statement line only accepts qualities of its lot's crop. From the editor, **Create quality** creates one on the spot.
 
-When you start a new statement, the **Client Selection** section allows you to pick from your saved list.
+## Crop varieties
 
-- **Drafting**: You can start a statement as a draft without a client.
-- **Completion**: A client **must** be assigned before a statement can be marked as "Completed".
+Go to **Settings → General → Crop Varieties** and click **Add Crop Variety**. Each variety belongs to one crop type. You need write access on Statements, Harvest or Post-Harvest, as with qualities.
+
+## Descarte reasons
+
+Go to **Modules → Sales → Descarte reasons**. You need **Write** on Statements and **Manage Prices**.
+
+- **Add reason** creates one. Reasons are also created when you confirm a [client settlement](/en/statements/settlements/).
+- **Edit** renames it. If you use another reason's name, Arlo offers to **Merge**: its lines move to that reason.
+- **Delete** works only if the reason has no lines. If it has, merge it.
+- **Sin causa del cliente** is built in and can't be renamed or deleted.
+
+## Related
+
+- [Statements](/en/statements/introduction/)
+- [Create a statement](/en/statements/create/)
+- [Lots](/en/getting-started/lots/)
+- [Bulk uploads](/en/advanced/bulk-uploads/)

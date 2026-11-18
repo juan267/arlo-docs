@@ -1,77 +1,57 @@
 ---
-title: Entradas de Cosecha
-description: Registre los datos reales de la cosecha a medida que llegan del campo.
+title: Ingresos de cosecha
+description: Registra lo que entra del campo con báscula o contando unidades, desde la web, el celular sin conexión, WhatsApp o una importación.
 ---
 
-Las **Entradas de Cosecha** son los registros centrales de sus operaciones diarias de cosecha: hora, lote, grupo, unidades y peso neto.
+Un ingreso de cosecha es lo que realmente entró del campo: lote, grupo, unidad, cantidad y peso neto. Arlo suma los ingresos del día por lote y grupo y los compara con la [programación](/harvest/scheduling/).
 
-La finca habilita uno o ambos flujos en **Cosecha → Configuración de entradas de cosecha**:
+## Registrar un ingreso
 
-- **Con vehículo:** peso neto = peso en báscula menos peso vacío del vehículo.
-- **Sin vehículo:** peso neto = capacidad de la unidad de cosecha × cantidad (puede sobrescribirlo si una unidad no estuvo llena).
+1. Ve a **Captura de datos → Ingresos de cosecha**.
+2. Haz clic en **Agregar ingreso de cosecha**.
+3. Si la finca usa ambos flujos, elige **Con vehículo** o **Sin vehículo**.
+4. Elige la **Fecha de ingreso**, el lote, el grupo de cosecha y la unidad de cosecha.
+5. Escribe las **Unidades de cosecha**, un número entero.
+6. Con vehículo: elige el vehículo y escribe el **Peso bascula** y el **Peso vehículo vacío**. Sin vehículo: revisa el **Peso neto**.
+7. Haz clic en **Guardar Ingreso de Cosecha**.
 
-Si ambos están activos, al crear una entrada elija el flujo.
+La cosecha real del día se actualiza. Si ningún ciclo cubre ese día, Arlo [crea uno](/harvest/cycles/).
 
----
+**Ticket bascula** y **Remisión de campo** son opcionales.
 
-## 1. Requisitos antes de comenzar
+## Entender el peso neto
 
-En ambos flujos necesita **grupos de cosecha**, **lotes** y **unidades de cosecha**.
+- **Con vehículo**: peso báscula − peso vacío. El primer ingreso del día de un vehículo pide el peso vacío; los siguientes de ese día lo copian.
+- **Sin vehículo**: capacidad de la unidad × cantidad. Corrígelo si alguna unidad no iba llena.
 
-El flujo **con vehículo** también requiere **vehículos** con peso vacío. El flujo **sin vehículo** no.
+## Registrar sin conexión o por WhatsApp
 
----
+En la [app instalada](/getting-started/mobile-and-search/), el formulario funciona sin internet. Los ingresos quedan **pendientes de sincronizar** y se envían solos al volver la conexión.
 
-## 2. Significado de los campos
+Por [WhatsApp](/assistant/whatsapp/), escribe «cosecha» y responde lote, grupo, unidad y cantidad; confirma con «sí». Crea un ingreso sin vehículo, así que el flujo **Sin vehículo** debe estar activo.
 
-Ruta: **Cosecha → Entradas de Cosecha → Agregar Entrada de Cosecha**. Use el formulario que muestre su finca.
+## Importar ingresos históricos
 
-### Común a ambos flujos
+1. Haz clic en **Importar ingresos de cosecha** y luego en **Descargar plantilla**.
+2. Llena una fila por ingreso: fecha y hora, lote, grupo, unidad y cantidad de unidades.
+3. Sube el archivo (CSV, XLSX o XLS).
 
-- **Hora de Entrada:** La fecha y hora en que se registró la cosecha.
-- **Lote:** El lote donde se cosechó.
-- **Grupo de Cosecha:** El equipo que realizó el trabajo.
-- **Unidades de Cosecha:** Número de contenedores (canastillas, bines, etc.).
-- **Código Ticket de Báscula** y **Código de Planilla de Campo:** Opcionales, para seguimiento.
+Cada fila es un ingreso sin vehículo. La carga corre en segundo plano y el resultado llega por correo. **Descargar ingresos actuales** exporta la lista en la misma plantilla.
 
-### Con vehículo
+## Editar o eliminar un ingreso
 
-- **Vehículo:** El vehículo que entregó el cultivo.
-- **Peso en Báscula:** Peso total (vehículo + cultivo).
-- **Peso Vehículo Vacío:** Tara. El sistema recuerda el peso vacío de un vehículo para el día actual y lo sugiere en viajes siguientes.
-- **Peso Neto:** Peso en báscula menos peso vacío.
+Usa el lápiz para editar (permiso de escritura) y la papelera para eliminar (permiso de eliminación). Filtra la lista por fecha, vehículo, lote, grupo o semana.
 
-### Sin vehículo
+## Ingresos desde remisiones
 
-- **Unidad de Cosecha:** Contenedor con capacidad conocida. El peso neto se calcula como capacidad × cantidad.
-- **Peso Neto:** Calculado; puede sobrescribirlo si una unidad no estuvo llena.
+Con **Crear ingresos de cosecha desde remisiones** activo en [Ajustes de remisiones](/statements/configuration/), cada remisión crea sus ingresos al salir de borrador, con la fecha de envío y la etiqueta **Remisión**. Mientras esté activo, no se pueden crear ingresos a mano, por importación, por el Asistente ni por WhatsApp.
 
-**Peso promedio por unidad** (cuando aplica): peso neto dividido por unidades.
+:::note
+[Embolse](/bagging/introduction/) cuenta racimos y no crea ingresos de cosecha. Los kg de Cosecha solo vienen de esta página o de las remisiones.
+:::
 
----
+## Relacionado
 
-## 3. Cómo se utilizan los pesos
-
-El sistema utiliza un sistema de peso medido para garantizar la precisión:
-
-- **Conversiones Automáticas:** Puede ingresar pesos en diferentes unidades (kg, lb, toneladas) y el sistema los normalizará para los informes.
-- **Precisión:** Maneja valores decimales para asegurar que los rendimientos totales de su finca sean precisos hasta el grammo si es necesario.
-- **Validación:** El sistema evita guardar entradas con un peso neto de cero o valores negativos.
-
----
-
-## 4. Agregación Automática
-
-Una vez que guarda una Entrada de Cosecha, el sistema no solo la almacena; automáticamente:
-
-1.  **Actualiza los Reales Diarios:** Agrupa todas las entradas del mismo día, lote y grupo en un registro de **Cosecha Real**.
-2.  **Recalcula el Rendimiento:** Compara inmediatamente el nuevo total con cualquier programa planificado para actualizar sus indicadores de rendimiento (Verde/Ámbar/Azul).
-3.  **Actualiza Informes:** Todos los gráficos y tarjetas KPI en el tablero de Informes se actualizan en tiempo real.
-
----
-
-## 5. Mejores Prácticas
-
-- **Registro en Tiempo Real:** Registre las entradas a medida que ocurren para asegurar que sus tableros de rendimiento siempre reflejen el estado actual de la finca.
-- **Verificar Tickets de Báscula:** Siempre verifique el Código del Ticket de Báscula para mantener una pista de auditoría clara.
-- **Monitorear Promedios:** Esté atento al "Peso Promedio por Unidad". Si se desvía significativamente de la capacidad de su Unidad de Cosecha, podría indicar un llenado desigual de los contenedores o un error en el conteo de unidades.
+- [Plan de cosecha e inventario](/harvest/scheduling/)
+- [Vehículos, unidades y grupos](/harvest/setup/)
+- [WhatsApp](/assistant/whatsapp/)

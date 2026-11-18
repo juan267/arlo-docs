@@ -1,80 +1,53 @@
 ---
-title: Harvest Cycles
-description: Plan and monitor your harvest periods with calendars and performance tracking.
+title: Harvest cycles
+description: Create a harvest cycle with its initial inventory and prices, read its page, and understand the cycles Arlo creates on its own.
 ---
 
-A **Harvest Cycle** groups schedules, actuals, shipments, and pricing over **1 to 4 ISO weeks** (Monday–Sunday). It is not a free-form season with loose start and end dates.
+A harvest cycle groups 1 to 4 consecutive weeks, Monday to Sunday: schedules, actual harvest, shipments, initial inventory and prices. Cycles never overlap.
 
----
+## Create a cycle
 
-## 1. Creating a Harvest Cycle
+1. Go to **Planning → Harvest Cycles**.
+2. Click **Add harvest cycle**.
+3. Choose the **Cycle length (weeks)**, from 1 to 4.
+4. In **Start week**, pick a free week. Weeks that have a cycle say **Taken**.
+5. Check the suggested **Reference code**, such as HC-2026-W-33. You can change it; it must be unique.
+6. Enter the **Initial inventory (kg)** for each crop type, or use **Reuse previous cycle ending stock**.
+7. Save.
 
-Navigate to **Harvest → Harvest Cycles** and click **Add Harvest Cycle**.
+The cycle page opens. If a later week already has a cycle, the new one shrinks to the free weeks.
 
-Preferred length (1–4 weeks) is set in **Harvest → Harvest entry configuration** (or when you save a cycle, if you can edit farm configuration).
+## Add prices
 
-### Fields
+When you create or edit the cycle, turn on **Enable harvest pricing**. For each crop type choose **Per kg** or **Per harvest unit** and enter a price greater than 0. The cycle then shows **Planned cost** and **Actual cost**.
 
-- **Start week:** Pick the Monday of the first week. The system fills the following free weeks at the preferred length and shortens the cycle if a later week is already occupied.
-- **Reference code:** Suggested from the selected weeks (for example `HC-2026-W-33`). You can edit it.
+## Read the cycle page
 
-:::note[Date Integrity]
-Harvest cycles do not overlap. You cannot delete a cycle that already has planned schedules or whose end date has passed. Legacy cycles that are not ISO weeks may still exist.
-:::
+The header shows the phase (**Planning**, **In Progress** or **Completed**), **Planned weight**, **Actual weight**, **Performance** and **On-hand Inventory**. It has three tabs:
 
----
+- **Overview**: today's harvests and shipments, performance by lot, crop type and client, and the inventory balance.
+- **Harvest Plan**: the schedule calendar.
+- **Shipments**: planned deliveries to clients.
 
-## 2. Planning vs. Actuals
+To work in each tab, see [Harvest plan and inventory](/en/harvest/scheduling/).
 
-The Harvest Cycle view is divided into three main interactive sections:
+## Cycles created automatically
 
-### Harvest Schedules (Planning)
+Arlo creates a cycle for the week when:
 
-This is where you plan your work. In the **Calendar**, you can click on any date to schedule a harvest.
+- you save a harvest entry on a day no cycle covers, from the form, an import, WhatsApp, the Assistant or a statement;
+- [Bagging](/en/bagging/introduction/) writes its Monday schedules in a week with no cycle.
 
-- **Select Lot & Group:** Specify who will harvest where.
-- **Select Unit & Quantity:** The system will calculate the expected weight.
-- **Filters:** You can filter the calendar by Lot or Harvest Group to see specific plans.
+The cycle uses the preferred length from **Modules → Harvest → Settings** and has no prices. If the previous cycle ends the Sunday before, it copies that cycle's ending inventory.
 
-### Harvest Actuals (Execution)
+Owners and admins get an email with a link to set prices. On WhatsApp, Arlo offers to copy the prices of the last priced cycle: reply yes. Imports send no notices.
 
-The system automatically aggregates your **Harvest Entries** into this section.
+## Edit or delete a cycle
 
-- **Performance Status:** Each day/lot/group combination is color-coded:
-  - <span style="color: #10b981; font-weight: bold;">Green (On Target):</span> 95% - 105% of plan.
-  - <span style="color: #f59e0b; font-weight: bold;">Amber (Under Target):</span> Less than 95% of plan.
-  - <span style="color: #3b82f6; font-weight: bold;">Blue (Over Target):</span> More than 105% of plan.
-  - <span style="color: #6b7280; font-weight: bold;">Gray:</span> No plan or no entries recorded.
+Edit with the pencil on the header. The dates can't leave out an existing schedule. Delete (trash) works only if the cycle has no schedules and hasn't ended; you need delete permission on Harvest.
 
-### Harvest Shipments
+## Related
 
-Track what you have sent to clients. This section includes its own calendar and summary tables by client.
-
----
-
-## 3. The Interactive Dashboard
-
-The Harvest Cycle "Show" page (`/farms/X/harvest_cycles/Y`) provides real-time insights:
-
-- **Summary Tables:** See totals by Lot, Client, and Harvest Unit.
-- **Performance Summary:** A high-level view of how much has been harvested vs. what was planned for the entire cycle.
-- **PDF Export:** Use the **Printer** icon in the Schedule section to download a professional PDF of your harvest plan.
-
----
-
-## 4. Understanding the Components
-
-### Harvest Schedule vs. Harvest Actual
-
-- **Schedule:** Your "Ideal" plan created before the work starts.
-- **Actual:** The "Reality" calculated automatically from the net weights recorded in **Harvest Entries**.
-
-The system links them by **Date, Lot, and Harvest Group** to calculate the variance and performance percentage.
-
----
-
-## 5. Best Practices
-
-- **Plan Early:** Fill out your harvest schedules at the start of the week or month.
-- **Use the PDF:** Print the harvest schedule and give it to supervisors so they know exactly what the targets are.
-- **Monitor Variances:** If a lot is consistently "Under Target" (Amber), investigate if there are health issues in those trees or if the harvest group needs more support.
+- [Harvest plan and inventory](/en/harvest/scheduling/)
+- [Harvest entries](/en/harvest/entries/)
+- [Harvest](/en/harvest/introduction/)

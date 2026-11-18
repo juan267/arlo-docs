@@ -1,175 +1,47 @@
 ---
-title: Export Responses
-description: How to export custom form data to Excel for analysis, reports, and documentation.
+title: Export responses
+description: Review the submitted responses to your custom forms and download them to Excel.
 ---
 
-Data captured in custom forms can be exported to Excel (XLSX) for external analysis, report generation, or integration with other systems.
+Review the submitted responses to all your forms and download them to Excel, by date range or one at a time. You need read permission on Custom Forms.
 
----
+## Review response activity
 
-## Basic Export
+1. Go to **Modules → Forms → Custom Forms**.
+2. Click **Response Activity**.
+3. Filter by **Custom form**, **Submitted from**, **Submitted to** or **Responder**.
 
-### Export all responses
+The list shows submitted responses from every form. Click one to open it.
 
-1. Go to **Custom Forms**
-2. Select the form
-3. Go to the **Responses** tab
-4. Click **Export** or the download icon
-5. An XLSX file is generated
+## Export responses in a date range
 
-### File contents
+1. In **Custom Forms**, open the form.
+2. Click **Download Excel**.
+3. Pick the **Start Date** and **End Date**.
+4. Click **Download**.
 
-The Excel file includes:
+Arlo emails you the file. It includes responses submitted within the range, without drafts, in two sheets:
 
-| Column | Description |
-|--------|-------------|
-| ID | Unique response identifier |
-| Status | Draft or Completed |
-| Creation date | When response was started |
-| Completion date | When finalized (if applicable) |
-| User | Who completed the form |
-| Field 1 | First question value |
-| Field 2 | Second question value |
-| ... | ... |
-| Field N | Last question value |
+- **Responses Summary**: each response's number, user, status and dates.
+- **Field Values Detail**: one row per response and one column per field.
 
----
+Yes/No fields export as Yes or No, associations as the record's name and photos or files as a link. An empty answer exports as "--".
 
-## Filter Before Exporting
+## Export a single response
 
-### By date range
+1. Open the response from the form or from **Response Activity**.
+2. Click **Download Excel**.
 
-1. Use the date filters in the response list
-2. Select start and end dates
-3. List is filtered
-4. Export only visible responses
+The file downloads right away, with the sheets **Response Details** and **Field Values**.
 
-### By status
+## FAQ
 
-- **Completed only**: Excludes drafts (default behavior)
-- **Include drafts**: Check the corresponding option
+**Can I export only one person's responses?** No. The export includes every submitted response in the range. To see one person's responses, filter by **Responder** in **Response Activity**.
 
-### By user
+**Are drafts exported?** No. Only submitted responses are exported.
 
-If multiple users complete the form:
+## Related
 
-1. Filter by specific user
-2. Export only their responses
-
----
-
-## Excel File Format
-
-### Sheet structure
-
-**Sheet 1: Responses**
-Contains all responses in tabular format, one row per response.
-
-**Sheet 2: Metadata (if available)**
-Information about the form and export:
-- Form name
-- Export date
-- Filters applied
-- Total records
-
-### Data types
-
-| Field type | Excel format |
-|------------|--------------|
-| Text | Plain text |
-| Number | Number with configured decimals |
-| Single selection | Option text |
-| Multiple selection | Options separated by comma |
-| Date | Date format (YYYY-MM-DD) |
-| Time | Time format (HH:MM) |
-| Photo | Image URL |
-| Signature | Indicator (Yes/No) |
-| Location | Coordinates (lat, lng) |
-
----
-
-## Use Cases
-
-### Audit reports
-
-1. Export all responses for the period
-2. Create a pivot table in Excel
-3. Group by evaluated criteria
-4. Calculate compliance percentages
-
-### Historical tracking
-
-1. Export responses from several periods
-2. Combine in a single file
-3. Create trend charts
-4. Identify patterns
-
-### Integration with other systems
-
-1. Export data
-2. Import into your management system
-3. Use columns as reference for mapping
-
----
-
-## Handling Photos
-
-### Photo URLs
-
-Photos are exported as URLs pointing to stored files.
-
-### Download photos
-
-URLs are valid as long as you have farm access. To download:
-
-1. Copy the URL from the cell
-2. Paste in your browser
-3. Image opens/downloads
-
----
-
-## Scheduled Exports
-
-### Automatic exports
-
-If you need regular exports (daily, weekly):
-
-1. Contact support team
-2. Automatic email sending can be configured
-3. File is attached on scheduled date
-
----
-
-## Best Practices
-
-### File naming
-
-Save files with descriptive names:
-
-```
-✓ Safety_Checklist_2025-01.xlsx
-✓ BPA_Audit_January2025.xlsx
-✗ export.xlsx
-✗ data(1).xlsx
-```
-
-### Organization
-
-1. Create folders by period or form type
-2. Keep a master file with consolidated data
-3. Document filters used in each export
-
-### Security
-
-- Files may contain sensitive information
-- Store in secure locations
-- Delete files you no longer need
-- Don't share photo URLs publicly
-
----
-
-## Next Steps
-
-1. **[Create new forms](/en/custom-forms/create/)** - Design forms for other processes
-2. **[AI Analysis](/en/analysis/ai-analysis/)** - Use AI to interpret your data
-3. **[Executive reports](/en/analysis/executive-reports/)** - Generate reports for stakeholders
+- [Fill forms](/en/custom-forms/fill/)
+- [Create a form](/en/custom-forms/create/)
+- [Exports](/en/advanced/exports/)

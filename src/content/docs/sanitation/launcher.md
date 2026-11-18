@@ -1,44 +1,60 @@
 ---
-title: Lanzador de Rutas
-description: Aprende a iniciar, retomar y gestionar tus inspecciones de campo usando el Lanzador de Rutas.
+title: Hacer una ruta en campo
+description: Descarga los formularios, haz una ruta de sanidad sin internet en el celular y súbela al volver a tener señal.
 ---
 
-El **Lanzador de Rutas** es el espacio de trabajo principal para los monitores y trabajadores de campo. Está diseñado para funcionar sin problemas en áreas con poca o ninguna conexión a internet, asegurando que la recolección de datos nunca se detenga.
+Los monitores hacen las rutas en el celular desde **Captura de datos → Iniciar ruta de campo**. Funciona sin internet: los datos quedan en el teléfono hasta que subes la ruta.
 
-## Cómo funciona: Primero lo local (Offline)
-
-Para permitir el trabajo sin conexión, el sistema utiliza el almacenamiento local de tu navegador. Esto significa que debes **Descargar** los formularios mientras tengas conexión a internet antes de salir al campo.
-
-### Descarga de Formularios
-1.  **Descargar Todo**: Usa el botón "Descargar Todo" en la parte superior para guardar todos los formularios de sanidad disponibles en tu dispositivo. Esto asegura que tengas todo lo necesario antes de quedar sin conexión.
-2.  **Actualizaciones Automáticas**: El sistema verifica automáticamente si un formulario ha sido modificado en el servidor. Si se detecta una actualización, verás un aviso y deberás hacer clic en "Descargar Todo" nuevamente para obtener las versiones más recientes.
-
----
-
-## Iniciar una Nueva Ruta
-
-Una vez que un formulario está descargado, puedes iniciar una nueva inspección:
-1.  Ubica el formulario en la lista de **Nuevos Formularios de Ruta**.
-2.  Haz clic en **Iniciar Ruta**.
-3.  Selecciona el **Lote** y el **Monitor** asignado a la ruta.
-4.  El sistema pasará a las pantallas de recolección de datos.
-
----
-
-## Gestión de tus Rutas
-
-La sección superior del lanzador, **Rutas en Progreso**, realiza un seguimiento de todo el trabajo almacenado actualmente en tu dispositivo.
-
-### 1. Rutas en Progreso
-Estas son rutas que has iniciado pero aún no has terminado.
-- **Continuar**: Haz clic en el icono de reproducción (▶️) para retomar el trabajo exactamente donde lo dejaste.
-- **Eliminar**: Si cometiste un error o la ruta ya no es necesaria, usa el icono de la papelera para eliminarla de tu dispositivo.
-- **Subir**: Si deseas guardar lo que llevas hasta ahora en el servidor, puedes subir la ruta incluso si no está totalmente completada.
-
-### 2. Rutas Completadas
-Estas son rutas donde ya se recolectaron todos los datos requeridos pero aún están guardadas solo en tu dispositivo.
-- **Subir al Servidor**: Este es el paso más importante. Haz clic en el botón **Subir** una vez que estés de vuelta en un área con internet. Esto mueve los datos de tu dispositivo a los informes y mapas oficiales de la finca.
-
-:::warning[No borres el caché de tu navegador]
-Dado que tus rutas se guardan localmente en tu navegador, borrar el caché o los datos de navegación antes de subir las rutas resultará en la pérdida de cualquier trabajo que no haya sido enviado al servidor.
+:::tip
+Agrega Arlo a la pantalla de inicio del celular antes de salir al campo. Ver [App móvil y búsqueda](/getting-started/mobile-and-search/).
 :::
+
+## Preparar el celular
+
+1. Con internet, ve a **Captura de datos → Iniciar ruta de campo**.
+2. Haz clic en **Descargar todo**. Cada formulario debe mostrar **Descargado**.
+
+Con internet, los formularios que cambiaron se actualizan solos. La tarjeta **Requisitos** aparece si faltan lotes, monitores o formularios.
+
+## Hacer la ruta
+
+1. En **Iniciar ruta de sanidad**, haz clic en **Iniciar ruta** en el formulario.
+2. Elige el **Monitor de Sanidad** y el **Lote**.
+3. Espera a que el indicador diga **GPS listo**.
+4. Responde las preguntas de recorrido.
+5. En cada árbol, responde las preguntas del árbol y luego cada muestra. En cada muestra elige el **Tipo de muestra**.
+
+Cada respuesta guarda la ubicación. Si el GPS está débil, no hay señal o el punto salta más de 30 m, Arlo pide confirmar; puedes guardar sin ubicación.
+
+Si el formulario muestrea parte o todo el lote, la ruta termina sola tras la última muestra del último árbol. Si registra hallazgos, después de cada uno eliges **Agregar dato** o **Finalizar ruta**. Con muestras abiertas también ves **Siguiente muestra**, **Finalizar Sección** y **Finalizar Árbol**.
+
+Para salir, usa **Pausar ruta**; el gesto de volver del celular está bloqueado.
+
+## Subir la ruta
+
+1. Con internet, toca **Subir Ruta** en la pantalla final, o en **Tus rutas locales → Pendientes de subir**.
+
+También puedes subir una ruta en progreso: termina con los datos que tenga. Las rutas grandes suben por partes y las fotos al final; reintentar no duplica datos.
+
+Al subir, la ruta completa la ruta programada más antigua con el mismo lote, monitor y formulario cuyo día programado sea hoy o antes. Si no hay, se crea una ruta nueva con fecha de hoy. Luego Arlo calcula las preguntas de cálculo, genera los reportes, revisa las alertas y prepara el resumen de IA.
+
+## Manejar las rutas guardadas en el celular
+
+En **Tus rutas locales**:
+
+- **Continuar** retoma una ruta pausada.
+- **Eliminar Ruta** borra solo la copia del celular.
+- **Descargar respaldo** guarda un archivo que soporte puede cargar si la subida falla.
+- **Resincronizar rutas locales** vuelve a leer las rutas del celular.
+
+Las rutas locales pertenecen a una finca: cambia de finca para ver las de otra. Si aparece **Poco almacenamiento disponible** o **Almacenamiento casi lleno**, sube las rutas pendientes.
+
+:::caution
+Si borras los datos del navegador o desinstalas la app antes de subir, pierdes las rutas. Descarga un respaldo antes.
+:::
+
+## Relacionado
+
+- [Calendario de rutas](/sanitation/calendar/)
+- [Revisar una ruta](/sanitation/route-analysis/)
+- [App móvil y búsqueda](/getting-started/mobile-and-search/)

@@ -1,145 +1,46 @@
 ---
-title: Introduction to Supplies
-description: Inventory control for fertilizers, agrochemicals, and agricultural materials using the WAVCO weighted average cost method.
+title: Supplies
+description: Track the stock and average cost of fertilizers, agrochemicals and other inputs, from the purchase to the lot.
 ---
 
-The Supplies module allows you to manage inventory of fertilizers, agrochemicals, seeds, and other materials your farm uses, with complete traceability from purchase to field consumption.
+Supplies tracks the stock and average cost of every supply. Each exit is costed automatically, and that cost reaches field cycles, Lot P&L and reports.
 
----
+## How it works
 
-## The Agricultural Inventory Problem
+- An **entry** (purchase) adds stock and recalculates the WAVCO price.
+- An **exit** removes stock and carries its cost to the lot, field task and contractor.
+- Unused quantity from an exit comes back as a **return**.
+- A **rebalance** corrects stock from a physical count.
 
-Farms handle dozens of different products: fertilizers, fungicides, insecticides, herbicides, packaging materials, fuels. Without a control system:
+## Before you start
 
-- **Surprise stockouts**: You run out of a critical product at the worst time
-- **Overstock**: Capital tied up in products that expire before use
-- **Unknown costs**: Don't know actual application cost per hectare
-- **Undetected losses**: Differences between theoretical and physical inventory
+- Your farm's plan includes Supplies, and the **Currency** is set in **Settings → General → Farm**.
+- To record exits you need lots, [contractors](/en/field-tasks/contractors/) and [field tasks](/en/field-tasks/tasks/).
+- The Supplies card on the dashboard opens **Supplies Setup**: providers, supplies and initial inventory.
 
-### The Arlo Approach
+## Common tasks
 
-Arlo implements a perpetual inventory system with:
+- [Providers and catalog](/en/supplies/catalog/): create providers and supplies.
+- [Supply entries](/en/supplies/entries/): record a purchase.
+- [Supply exits](/en/supplies/exits/): record applications and returns.
+- [Stock and rebalancing](/en/supplies/stock/): check and correct stock.
+- [Supply reports](/en/supplies/reports/): purchases, consumption and value.
 
-1. **Warehouses**: Physical storage locations
-2. **Supply catalog**: Products with purchase and consumption units
-3. **Movements**: Entries (purchases) and exits (consumption)
-4. **WAVCO costing**: Automatic weighted average cost
+## Key concepts
 
----
+- **Buying unit / Consumption unit**: how you buy the supply (Sack) and how you apply it (Kg).
+- **Unit conversion**: consumption units in one buying unit (1 sack = 50 Kg).
+- **WAVCO Price**: weighted average cost. It prices exits.
+- **Expiration date**: optional per purchase. Exits use what expires first.
 
-## Key Concept: WAVCO
+## Settings and permissions
 
-**WAVCO** (Weighted Average Cost) is the costing method Arlo uses to value inventory.
+**Modules → Supplies → Settings** has one switch, **Allow Negative Supply Stock**, off by default. While it's off, Arlo refuses anything that would push stock below zero.
 
-### How does it work?
+The permissions are **Read**, **Write**, **Delete**, **View Reports** and **See Prices**. Settings and rebalancing are for owners and admins only. See [Users and permissions](/en/getting-started/users-roles/).
 
-Every time you purchase a product, the system recalculates the average cost:
+## Related
 
-```
-Example: NPK Fertilizer
-
-Purchase 1: 100 kg at $10/kg = $1,000
-  → Average cost: $10/kg
-
-Purchase 2: 50 kg at $12/kg = $600
-  → Total inventory: 150 kg
-  → Total cost: $1,600
-  → New average cost: $1,600 / 150 = $10.67/kg
-
-Exit: 30 kg for application
-  → Exit cost: 30 × $10.67 = $320
-  → Remaining inventory: 120 kg at $10.67/kg
-```
-
-### Why WAVCO?
-
-- **Simple**: No need to track individual lots
-- **Realistic**: Cost reflects all purchases, not just first or last
-- **Standard**: Method accepted by international accounting standards
-- **Automatic**: Arlo does the calculation for you
-
----
-
-## Module Structure
-
-### Configuration
-
-| Component | Purpose |
-|-----------|---------|
-| **Warehouses** | Storage locations (central warehouse, field warehouse, etc.) |
-| **Providers** | Companies that sell you supplies |
-| **Catalog** | Products with units and conversions |
-
-### Movements
-
-| Component | Purpose |
-|-----------|---------|
-| **Entries** | Record purchases and receive inventory |
-| **Exits** | Record field consumption |
-| **Rebalancing** | Adjustments for inventory differences |
-
----
-
-## Purchase vs. Consumption Units
-
-An important concept in Arlo is the distinction between:
-
-### Purchase unit
-How you buy the product from the provider.
-- Example: 50 kg bags, gallons, 200 L drums
-
-### Consumption unit
-How you use the product in the field.
-- Example: Kilograms, liters, grams
-
-### Conversion factor
-
-When creating a supply, you define the conversion:
-
-```
-Supply: Triple 15 Fertilizer
-- Purchase unit: Bag
-- Consumption unit: Kilogram
-- Conversion factor: 1 bag = 50 kg
-
-When you buy 10 bags:
-- Entry recorded: 10 bags × $500 = $5,000
-- System inventory: 500 kg at $10/kg
-
-When you use 25 kg:
-- Exit recorded: 25 kg
-- Exit cost: 25 × $10 = $250
-```
-
----
-
-## Link with Field Tasks
-
-A powerful feature is linking inventory exits with field tasks.
-
-### Example
-
-```
-Task: Fertilization - North Lot
-  - Contractor: Garcia
-  - Quantity: 100 trees
-
-Linked supply exit:
-  - Product: NPK Fertilizer
-  - Quantity: 50 kg
-  - Linked to: Task "Fertilization - North Lot"
-```
-
-This allows:
-- Calculate total task cost (labor + supplies)
-- Know how much supply was used per tree/hectare
-- Detect deviations in expected consumption
-
----
-
-## Next Steps
-
-1. **[Configure warehouses](/en/supplies/configuration/)** - Define storage locations
-2. **[Register providers](/en/supplies/providers/)** - Your supply sources
-3. **[Create the catalog](/en/supplies/catalog/)** - Products with units and conversions
-4. **[Record your first entry](/en/supplies/entries/)** - Start controlling inventory
+- [Keep your supply inventory accurate](/en/guides/supply-inventory/)
+- [Track your farm's costs](/en/guides/track-costs/)
+- [Plan a field cycle](/en/field-tasks/cycles/)

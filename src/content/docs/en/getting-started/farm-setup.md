@@ -1,155 +1,69 @@
 ---
-title: Farm Setup
-description: Learn how to create and configure your farm in Arlo Agro, including uploading georeferenced lots and operational parameters.
+title: Create and set up your farm
+description: Create your account, your organization and your first farm, adjust the farm and set up each module.
 ---
 
-Your farm's initial setup is the foundation for everything you'll do in Arlo. A good configuration will save you time and prevent problems later.
+To use Arlo you create an account, an organization (your company) and its first farm. Then you adjust the farm and finish each module's setup.
 
----
+## Create your account
 
-## 1. Create Your Farm
+1. Open Arlo's sign-up page, `/sign_up`. The sign-in page has no sign-up link.
+2. Fill **Email**, **First name**, **Last name**, **Password** (at least 6 characters) and **Confirm password**.
+3. Click **Sign up**.
 
-When you first log in, you'll be prompted to create a farm. If you already have access to an existing farm, you can create additional farms from the farm selector at the top.
+Arlo emails you a verification link and opens the organization form.
 
-### Basic Information
+## Create the organization and first farm
 
-- **Farm Name**: The name that will identify your farm throughout the platform
-- **Country**: Sets timezone and currency format
-- **Currency**: For labor costs, supplies, and financial reports
+1. Fill in the organization name.
+2. Under **Farm information**, fill **Farm name**, **Country**, **City** and **Address**. **Region** is optional.
+3. Click **Create organization**.
 
----
+You become the owner. Currency, language and time zone come from the country, and the address sets the weather point. You land on **Lots** to [create your lots](/en/getting-started/lots/).
 
-## 2. Configure Your Lots
+## Adjust the farm
 
-**Lots** are the fundamental geographic units of your farm. Everything in Arlo is organized by lot: sanitation inspections, field tasks, harvests, and inventory.
+Owners and admins only.
 
-### Upload Lots from GeoJSON
+1. Go to **Settings → Farm**.
+2. Change what you need:
+   - **Currency**: the currency for every amount on the farm.
+   - **Locale**: the default language (Español or English). Each person can pick their own in **Profile**.
+   - **Loading Rate Unit**: kg or lb, for harvest loading costs.
+3. Click **Save Changes**.
 
-The most accurate way to set up your lots is by uploading a GeoJSON file with each lot's polygons.
+In the **Logo** card, click **Click to upload logo** (PNG or JPG). The logo appears on statement PDFs.
 
-**File requirements:**
-- Format: GeoJSON (`.geojson` or `.json`)
-- Coordinate system: **WGS 84 (EPSG:4326)**
-- Each Feature must have a `name` property for the lot name
-
-```json
-{
-  "type": "FeatureCollection",
-  "features": [
-    {
-      "type": "Feature",
-      "properties": {
-        "name": "North Lot A"
-      },
-      "geometry": {
-        "type": "Polygon",
-        "coordinates": [[[...], [...], [...]]]
-      }
-    }
-  ]
-}
-```
-
-:::caution[Important]
-Make sure your file uses the WGS 84 (EPSG:4326) coordinate system. If your data is in another system (like UTM), you'll need to convert it before uploading.
+:::note
+You can't edit the time zone. It comes from the farm's country: change the country and the zone changes.
 :::
 
-### Create Lots Manually
+## Set up a module
 
-If you don't have a GeoJSON file, you can create lots manually:
+Each module has a card on the **Dashboard**. If it says **Setup required**, click **Set Up**. Inside the module you'll see the **Set Up Module** button.
 
-1. Go to **Farm → Lots**
-2. Click **Add Lot**
-3. Enter the lot name and area
-4. Optionally, draw the polygon on the map
+The setup page walks you through each step:
 
-### Lot Information
+| Module | Steps |
+|---|---|
+| Sanitation | lots, form, at least one question, monitors |
+| Field tasks | contractors, field tasks, first field cycle |
+| Supplies | providers, supplies, initial inventory (optional) |
+| Harvest | lots, harvest groups, harvest units, clients |
+| Statements | lots, crop qualities, clients |
+| Custom forms | one form |
 
-For each lot you can record:
-- **Name**: Unique lot identifier
-- **Code**: Short code for internal use
-- **Area**: Hectares or your preferred unit
-- **Crop**: Type of crop planted
-- **Variety**: Specific variety
-- **Planting year**: To calculate crop age
-- **Plant count**: Total trees or plants
+When you finish you'll see **{Module} Unlocked!** and the **Start Using {module}** button. After that, a **Getting started** card suggests the next step; hide it with **Skip guide**.
 
----
+Each module's own settings are in **Modules → {module} → Settings**.
 
-## 3. General Farm Settings
+## FAQ
 
-Navigate to **Farm → Settings** to adjust operational parameters.
+**How do I turn on a module I don't see?** There is no switch. Your organization's plan decides which modules exist, and only the Arlo team changes it.
 
-### Field Tasks Settings
+## Related
 
-| Parameter | Description | Default Value |
-|-----------|-------------|---------------|
-| **Field cycle weeks** | ISO weeks (Monday–Sunday) per new cycle | 1 week |
-
-**Preferred length** is 1 to 4 ISO weeks. When you create a cycle you pick the start week; the system fills that many free weeks (and shortens if a later week is occupied). Example: 2 weeks from 2026 week 33 is Monday 10 Aug – Sunday 23 Aug, not “15 consecutive days from January 1st.”
-
-:::tip[Rhythms]
-- **1 week**: weekly tracking
-- **2 weeks**: bi-weekly contractor payment rhythm
-- **3–4 weeks**: longer operational planning
-:::
-
-### Harvest Settings
-
-- **Weight units**: Kilograms, pounds, tons
-- **Yield tolerance**: Percentage to determine if harvest is "on target"
-
-### Inventory Settings
-
-- **Costing method**: WAVCO (Weighted Average Cost)
-- **Warehouses**: Define storage locations
-
----
-
-## 4. Module Configurations
-
-Each module has its own initial setup:
-
-### Sanitation
-- Register monitors (field inspectors)
-- Create inspection forms
-- Define alerts and thresholds
-
-### Field Tasks
-- Register contractors
-- Create field task catalog
-- Define default prices
-
-### Supplies
-- Configure warehouses
-- Register providers
-- Create supply catalog
-
-### Harvest
-- Choose entry flows (with vehicle, without vehicle, or both)
-- Register vehicles with empty weight if you use the with-vehicle flow
-- Define harvest units (baskets, crates)
-- Create harvest groups
-
----
-
-## 5. Configuration Verification
-
-Before starting operations, verify that you have:
-
-- [ ] At least one lot configured with area
-- [ ] Correct timezone for your location
-- [ ] Currency configured for financial reports
-- [ ] Field cycle length set (1–4 ISO weeks) according to your payment rhythm
-
----
-
-## Next Steps
-
-With your farm configured, the next step is to add your team:
-
-**[Users & Roles →](/en/getting-started/users-roles/)**
-
-:::note[Need help?]
-If you have GeoJSON files from other platforms or need to convert formats, the support team can assist with data migration.
-:::
+- [Lots](/en/getting-started/lots/)
+- [Users and permissions](/en/getting-started/users-roles/)
+- [Alert settings and email reports](/en/alerts/settings/)
+- [Add and switch farms](/en/getting-started/add-farm/)

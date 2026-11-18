@@ -1,152 +1,60 @@
 ---
-title: Harvest Scheduling
-description: How to plan expected yields by date, lot, and harvest group to compare with actual results.
+title: Harvest plan and inventory
+description: Schedule a cycle's harvests and shipments, follow the inventory balance, and simulate changes before turning them into a plan.
 ---
 
-**Harvest scheduling** allows you to define how much you expect to harvest each day, in which lots, and with which groups. This planning is the basis for comparing actual performance against expectations.
+Inside a [harvest cycle](/en/harvest/cycles/) you plan what each group harvests per day and how many kg go to each client.
 
----
+## Schedule a harvest
 
-## What is a Harvest Schedule?
+1. Open the cycle in **Planning → Harvest Cycles**.
+2. In **Harvest Plan**, click a day on the calendar or click **Plan Harvest**.
+3. Choose the **Schedule Date** (inside the cycle), the lot, the harvest group and the harvest unit.
+4. Enter the **Total Harvest Units**, a whole number.
+5. Save.
 
-A harvest schedule is your **ideal plan** before work begins. It defines:
+The form shows the **Total Weight**. To edit or delete, click the schedule. **Print schedule PDF** prints the plan.
 
-| Field | Description |
-|-------|-------------|
-| **Date** | Day harvest is planned |
-| **Lot** | Where harvest will take place |
-| **Harvest Group** | Who will execute the work |
-| **Unit** | Container type (basket, crate, etc.) |
-| **Quantity** | Number of expected units |
-| **Expected weight** | Calculated automatically |
+To record what was harvested, use **Record harvest entry** on the schedule: it opens the [entry](/en/harvest/entries/) with lot, group and date filled in.
 
-### Expected weight calculation
-
-```
-expected_weight = quantity × unit_capacity
-
-Example:
-  Unit: Basket (capacity: 25 kg)
-  Quantity: 40 baskets
-  Expected weight: 40 × 25 = 1,000 kg
-```
-
----
-
-## Creating Harvest Schedules
-
-### From the cycle calendar
-
-1. Open an active harvest cycle
-2. Go to the **Harvest Schedules** section
-3. Click on a date in the calendar
-4. Complete the fields:
-   - Lot
-   - Harvest group
-   - Harvest unit
-   - Expected quantity
-5. Save the schedule
-
-### From the list view
-
-1. In the cycle, click **Add Schedule**
-2. Select date, lot, group, unit, and quantity
-3. Save
-
-:::tip[Quick scheduling]
-You can create multiple schedules for the same day if you have several groups working in different lots.
+:::note
+On farms with [Bagging](/en/bagging/introduction/), schedules with the bunches due that week are written every Monday. A lot that already has a schedule that week is skipped. Adjust them here: Bagging never deletes them.
 :::
 
----
+## Plan a shipment
 
-## Scheduling Rules
+1. In **Shipments**, click a day or click **Plan Shipment**.
+2. Choose the **Shipment Date**, the **Client** (active) and the **Crop Type**.
+3. Enter the **Weight** and, optionally, a **Note**.
+4. Save.
 
-### One unique combination
+Each shipment shows its statement and fulfillment: **Fulfilled** (95–105%), **Partially Fulfilled**, **Unfulfilled** or **Over Delivered**.
 
-For each combination of **date + lot + group**, only one schedule can exist. This prevents duplicates and confusion.
+## Create a shipment's statement
 
-```
-✓ Allowed:
-  - Jan 15 | North Lot | Group A | 40 baskets
-  - Jan 15 | North Lot | Group B | 35 baskets  (different group)
-  - Jan 15 | South Lot | Group A | 30 baskets  (different lot)
+Click **Create statement** on the shipment, or **Create shipment statement** in the cycle header. A draft linked to the shipment opens; continue in [Create a statement](/en/statements/create/).
 
-✗ Not allowed:
-  - Jan 15 | North Lot | Group A | 40 baskets
-  - Jan 15 | North Lot | Group A | 20 baskets  (duplicate)
-```
+## Review the inventory balance
 
-### Within cycle range
+In **Overview**, the **Inventory Balance** shows each day: opening + harvest − sales = balance, actual and planned. Actual sales are pending or completed statements, by shipping date; planned sales are shipments.
 
-Schedules can only be created for dates within the harvest cycle's range.
+- **Current plan** starts from today's actual inventory.
+- **Original plan** shows the plan as scheduled.
 
----
+**Download Excel** exports the table.
 
-## Scheduling Strategies
+## Simulate changes
 
-### By group capacity
+1. In the **Inventory Balance**, click **Simulate**.
+2. Click cells to change each day's harvest and sales, or use **Add harvest** and **Add sales**.
+3. Click **Convert to plan**.
+4. Review the rows (**New**, **Updates**, **Deletes**) and assign a lot or client where missing.
+5. Click **Create records**.
 
-Estimate how much each group can harvest per day and schedule accordingly.
+The simulation doesn't touch actual data until you create the records. Weights round to whole units; 0 kg deletes an existing schedule or shipment.
 
-```
-Group A: 5 people × 8 baskets/person/day = 40 baskets/day
-Group B: 4 people × 8 baskets/person/day = 32 baskets/day
-```
+## Related
 
-### By lot rotation
-
-Schedule groups to rotate between lots ensuring uniform coverage.
-
-### By crop maturity
-
-Prioritize lots where the crop is ready for harvest.
-
----
-
-## Link with Actual Harvest
-
-Schedules are automatically compared with **Actual Harvests** (aggregations of harvest entries).
-
-### How are they linked?
-
-The system joins schedule and actual by:
-- Same date
-- Same lot
-- Same harvest group
-
-```
-Schedule: Jan 15 | North Lot | Group A | 1,000 kg expected
-
-Harvest entries for Jan 15, North Lot, Group A:
-  - Entry 1: 350 kg net
-  - Entry 2: 380 kg net
-  - Entry 3: 290 kg net
-
-Actual Harvest (aggregated): 1,020 kg
-
-Performance: 1,020 / 1,000 = 102% → ON TARGET (green)
-```
-
----
-
-## Export Schedules
-
-### PDF of harvest schedule
-
-1. In the Schedules section, click the printer icon
-2. A PDF is generated with:
-   - Summary by date
-   - Detail by lot and group
-   - Expected totals
-
-**Typical use**: Print and give to field supervisors so they know the day's goals.
-
----
-
-## Next Steps
-
-With schedules created:
-
-1. **[Record harvest entries](/en/harvest/entries/)** - Capture actual weights
-2. **[Monitor dashboard](/en/harvest/cycles/)** - See real-time performance
-3. **[Generate reports](/en/harvest/guide/)** - Analyze cycle results
+- [Harvest cycles](/en/harvest/cycles/)
+- [Harvest entries](/en/harvest/entries/)
+- [Create a statement](/en/statements/create/)

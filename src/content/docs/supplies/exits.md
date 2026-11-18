@@ -1,51 +1,68 @@
 ---
-title: Salidas de Inventario
-description: Rastrea el consumo de insumos en labores de campo y lotes para monitorear costos y niveles de inventario.
+title: Salidas de insumos
+description: Registra los insumos aplicados en uno o varios lotes, llena el formulario desde una autorización de salida y registra devoluciones.
 ---
 
-Una **Salida de Insumo** se registra cada vez que un material se retira de la bodega y se aplica en el campo. Este proceso disminuye tu stock físico y asigna un costo financiero a una ubicación y actividad específica.
+Una salida es un insumo aplicado en un lote, para una labor, por un contratista. Baja el inventario y lleva su costo al lote. Necesitas permiso de escritura en Insumos.
 
----
+## Registrar salidas
 
-## 1. Uso Contextual
+Cada lote que elijas recibe cada insumo que agregues.
 
-Para proporcionar información valiosa, cada salida de insumo debe estar vinculada a:
+1. Ve a **Captura de datos → Salida de insumos**.
+2. Haz clic en **Nueva salida de insumo**.
+3. Elige el **Contratista** y la **Tarea de campo**.
+4. Revisa la **Fecha de salida** (por defecto, ahora).
+5. Marca los **Lotes**, o agrega un bloque desde **Bloques de lotes**.
+6. Agrega insumos con **Agregar un insumo**, o trae los de la labor con **Cargar predeterminados**.
+7. Escribe la cantidad de cada insumo para cada lote, en unidad de consumo. **Aplicar a todos los lotes** copia un valor.
+8. Haz clic en **Guardar salidas**.
 
-- **Lote:** Exactamente dónde se aplicó el insumo. Esto te permite ver el "Costo por Lote" en tus informes.
-- **Labor de Campo:** Qué actividad requirió el insumo (ej. "Fertilización" o "Control de Plagas").
-- **Contratista:** Quién fue responsable de aplicar el material. Esto ayuda a rastrear la eficiencia y la responsabilidad.
+Se guardan todas o ninguna, y el inventario baja empezando por lo que vence antes. Sin inventario suficiente, la cantidad se rechaza, salvo que la finca permita stock negativo.
 
----
-
-## 2. Actualizaciones Automáticas de Inventario
-
-Cuando se guarda una Salida de Insumo, ocurre lo siguiente instantáneamente:
-
-1.  **Reducción de Stock:** El sistema calcula la cantidad equivalente en **Unidades de Compra** y la resta de tu inventario actual.
-2.  **Asignación de Costo:** La salida utiliza el **precio WAVCO actual** en ese momento exacto. Esto asegura que tus costos de campo se basen en lo que realmente pagaste por los insumos en stock.
-3.  **Monto Total:** El sistema calcula `Cantidad de Consumo × Precio WAVCO Actual` para determinar el impacto financiero.
-
----
-
-## 3. Protección de Stock
-
-Dependiendo de la **Configuración de tu Finca**, el sistema actúa como una salvaguarda:
-
-- **Si el Stock Negativo NO ESTÁ PERMITIDO:** El sistema bloqueará la salida si la cantidad solicitada es mayor a la disponible en la bodega. Aparecerá un mensaje de error y deberás registrar primero una **Entrada de Insumo**.
-- **Si el Stock Negativo ESTÁ PERMITIDO:** La salida se guardará y tu nivel de stock pasará a números negativos. Ten en cuenta que esto puede generar inexactitudes temporales en tus cálculos de costo promedio hasta que se registre una nueva compra.
-
----
-
-## 4. Cómo Crear una Salida
-
-1. Navega a **Insumos → Salidas de Insumos**.
-2. Haz clic en **Nueva Salida**.
-3. Selecciona el **Insumo** que se va a utilizar.
-4. Elige el **Lote**, la **Labor de Campo** y el **Contratista**.
-5. Ingresa la **Cantidad de Consumo** (ej. cuántos cc o kg se usaron).
-6. Establece la **Fecha** y añade cualquier **Nota** (ej. "Había mucho viento durante la aplicación").
-7. **Guarda** para actualizar el stock y los costos de la actividad.
-
-:::tip[Integración]
-Registrar las salidas es lo que permite que la **Guía de Gestión de Insumos** te muestre qué lotes o labores están consumiendo más recursos y hacia dónde se está yendo tu dinero.
+:::caution
+Cada salida se costea con el precio WAVCO del momento en que guardas, aunque pongas una fecha pasada.
 :::
+
+## Llenar el formulario con una autorización de salida
+
+Es el documento de la finca, en papel o PDF, con los insumos que salieron.
+
+1. En **Adjuntar autorización de salida (opcional)**, elige el PDF o una foto. Queda adjunto de una vez.
+2. Haz clic en **Llenar con el archivo** y espera unos 30 segundos.
+3. Revisa los campos marcados **Del archivo**: Arlo llena solo fecha, lotes e insumos vacíos.
+4. Elige el contratista y la labor, que nunca se llenan, y haz clic en **Guardar salidas**.
+
+La finca tiene 50 lecturas de archivos con IA por día.
+
+## Plan de insumos y «No planeado»
+
+Una salida cuenta contra el **Plan de insumos** del ciclo si coinciden insumo, labor y lote. Si no, lleva la etiqueta **No planeado**. Ver [Planear un ciclo de campo](/field-tasks/cycles/).
+
+## Editar o eliminar una salida
+
+Usa el lápiz o la papelera en la lista. Al editar:
+
+- Cambiar la cantidad ajusta el inventario y conserva el costo unitario original.
+- Cambiar el insumo vuelve a costear con el WAVCO de hoy; no se permite si tiene devoluciones.
+
+Al eliminar, el inventario vuelve. Las salidas guardadas hace más de 6 meses no se pueden editar ni eliminar.
+
+## Devolver lo que sobró
+
+1. Abre el insumo en **Finca → Insumos** y busca la salida en el **Historial de Transacciones**.
+2. Haz clic en **Devolver**.
+3. Escribe la **Cantidad a Devolver** y la **Fecha de Devolución**.
+4. Haz clic en **Crear Devolución**.
+
+El inventario sube al precio de esa salida. Una devolución no se puede eliminar.
+
+## Otras formas de registrar
+
+Por [WhatsApp](/assistant/whatsapp/), envía «salida de insumos» o reenvía la autorización. El [Asistente de IA](/assistant/overview/) también propone salidas.
+
+## Relacionado
+
+- [Entradas de insumos](/supplies/entries/)
+- [Inventario y rebalanceo](/supplies/stock/)
+- [Planear un ciclo de campo](/field-tasks/cycles/)

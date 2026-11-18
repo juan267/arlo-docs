@@ -1,68 +1,66 @@
 ---
-title: Campos Personalizados
-description: Conoce todos los tipos de campos y la lógica avanzada disponible para tus formularios.
+title: Preguntas del formulario
+description: Agrega, ordena y elimina las preguntas de un formulario de sanidad, incluidas las condicionales y las de cálculo.
 ---
 
-Los Campos Personalizados te permiten adaptar tus formularios de sanidad para recolectar exactamente el tipo de datos que necesitas. Desde números simples hasta fórmulas complejas, puedes construir herramientas poderosas de recolección de datos.
+Las preguntas son lo que el monitor responde en la ruta, en tres niveles:
 
-## Agregar Campos Personalizados
+- **Preguntas de recorrido**: una vez por ruta. Lote y monitor ya vienen incluidos.
+- **Preguntas del Árbol**: por cada árbol, o por cada hallazgo si el formulario registra hallazgos.
+- **Preguntas de muestra**: por cada muestra de cada sección.
 
-Cada formulario de sanidad tiene tres niveles donde puedes agregar campos personalizados: Recorrido, Árbol, y Muestra. Para agregar un campo, haz clic en el botón "Agregar pregunta" en el nivel correspondiente.
+## Agregar una pregunta
 
-![Sección de campos personalizados en formulario](../../../../assets/images/sanitation/forms-custom-fields-form-edit-custom-fields-es-desktop.webp)
+1. Abre el formulario en **Módulos → Sanidad → Formularios**.
+2. En la tarjeta del nivel, haz clic en **Agregar pregunta**.
+3. Escribe el **Nombre**: es lo que ve el monitor.
+4. Elige el **Tipo de Campo**: Texto, Área de Texto, Número, Número Descriptivo, Si/No, Campo de Selección, Radio, Fecha, Fecha y Hora, Foto/Archivo o Cálculo.
+5. Guarda la pregunta.
 
-La interfaz te permite ver todos los campos existentes organizados por nivel, cada uno mostrando su tipo, color identificador, condiciones de visibilidad, y opciones para editar, duplicar o eliminar.
+**Número Descriptivo** guarda un número que no se suma ni promedia, como el ID de un árbol. **Ver Guía** explica cada tipo. El tipo no se puede cambiar cuando la pregunta ya tiene datos.
 
-## Tipos de Campos
+Opciones de la pregunta:
 
-Al agregar un campo a un nivel del formulario, puedes elegir entre los siguientes tipos:
+| Opción | Para qué sirve |
+|---|---|
+| **Descripción** | Texto de ayuda bajo la pregunta en el celular. |
+| **Visible Si** y **Valor** | Muestra la pregunta solo si una pregunta Si/No del mismo nivel tiene ese valor. |
+| **Requerido** | El monitor debe responder para seguir. No aplica a Si/No ni Cálculo. |
+| **Opciones** | Las respuestas de Campo de Selección y Radio. |
+| **Validaciones** | Longitud y **Patrón** para texto; **Valor Mínimo**, **Valor Máximo** e **Incremento** para números. |
+| **Dirección del resultado** | En Si/No, Número y Cálculo: **Más alto es peor** (por defecto), **Más alto es mejor** o **Neutral**. Afecta la incidencia y el puntaje de salud. |
+| **Calcular presencia por árbol desde esta cantidad** | En números de muestra: el árbol cuenta como positivo si alguna muestra es mayor que 0. |
 
-| Tipo | Cuándo usarlo |
-| :--- | :--- |
-| **Texto** | Texto corto como comentarios o nombres. |
-| **Área de Texto** | Descripciones u observaciones más largas. |
-| **Número** | Para valores que quieras calcular o promediar (ej. "Conteo de plagas"). |
-| **Casilla (Checkbox)** | Para indicadores simples de "Sí/No" o "Presente/Ausente". |
-| **Lista de Selección** | Elegir una opción de una lista desplegable. |
-| **Botones de Radio** | Elegir una opción de una lista visible. |
-| **Fecha / Fecha y Hora** | Para registrar momentos específicos o plazos. |
-| **Archivo / Foto** | Para adjuntar evidencia fotográfica o documentos. |
-| **Asociación** | Vincular la entrada a otro registro en tu finca (ej. un Contratista o Insumo específico). |
-| **Calculado** | Para matemáticas automáticas basadas en otros campos. |
+## Crear una pregunta de cálculo
 
----
+Requiere que tu plan incluya preguntas de cálculo.
 
-## Lógica Avanzada
+1. Elige **Cálculo** como tipo de campo.
+2. Elige el **Nivel de Cálculo**: Ruta, Árbol o Muestra.
+3. Arma la fórmula con clics en **Campos directos**, **Campos agregados** y **Variables globales**, como **Total de árboles del lote**.
+4. Usa + − * /, paréntesis y funciones como sqrt, log10, round(x, 2), min y max.
 
-### Validaciones
-Puedes asegurar la calidad de los datos estableciendo reglas para tus campos:
-- **Obligatorio**: El monitor no puede terminar la entrada sin completar este campo.
-- **Valores Mín/Máx**: Para números, puedes establecer límites (ej. "La temperatura debe estar entre 0 y 50").
-- **Patrones**: Para texto, puedes forzar formatos como "Solo números" o "Alfanumérico".
+El valor se calcula al subir la ruta, no en el celular. Si cambias la fórmula, Arlo recalcula las rutas pasadas.
 
-![Configuración de validaciones para campo numérico](../../../../assets/images/sanitation/forms-custom-fields-validations-es-desktop.webp)
+## Ordenar, duplicar y eliminar preguntas
 
-En la imagen puedes ver las opciones de validación para un campo numérico: valor mínimo, valor máximo, e incremento (paso).
+- Arrastra las filas para cambiar el orden.
+- **Duplicar** copia una pregunta.
+- **Vista previa** muestra cada nivel como lo ve el monitor.
+- Una pregunta eliminada pasa a **Campos eliminados** y conserva sus resultados. **Recuperar** la devuelve.
 
-### Campos Condicionales
-Puedes ocultar o mostrar campos basados en otras respuestas.
-- *Ejemplo:* Solo mostrar un campo de "Foto" si la casilla de "Plaga presente" está marcada.
-- **Nota:** La lógica condicional en los Formularios de Sanidad actualmente funciona basada en campos de tipo **Casilla (Checkbox)**.
-
-![Configuración de campo condicional](../../../../assets/images/sanitation/forms-custom-fields-conditional-es-desktop.webp)
-
-La sección "Visible Si" te permite especificar qué campo de casilla debe estar marcado (Sí/No) para que este campo aparezca en el formulario.
-
-### Campos Calculados (Fórmulas)
-Los campos calculados realizan operaciones matemáticas automáticamente mientras el monitor ingresa datos.
-- **Fórmulas**: Puedes usar operaciones matemáticas estándar (+, -, *, /) y paréntesis.
-- **Referencias**: Usa el botón "Insertar Campo" para referenciar otros campos numéricos en tu fórmula.
-- **Jerarquía**: Un campo en el nivel de **Muestra** puede referenciar campos de los niveles de **Árbol** y **Ruta**.
-
-![Editor de fórmulas para campos calculados](../../../../assets/images/sanitation/forms-custom-fields-calculated-es-desktop.webp)
-
-El editor de fórmulas muestra los campos disponibles que puedes insertar (organizados por nivel), los operadores matemáticos, y el área de texto donde construyes tu fórmula.
-
-:::warning[Importante para Informes]
-Los tipos de campo como **Número**, **Casilla** y **Selección** son los mejores para generar gráficos y mapas claros. Los campos de texto libre son más difíciles de analizar a gran escala.
+:::caution
+Eliminar una pregunta también elimina las preguntas que dependen de ella y las alertas que la usan.
 :::
+
+Los celulares deben descargar los formularios otra vez para ver los cambios.
+
+## Configurar alertas
+
+En la tarjeta **Alertas** del formulario, **Crear Alerta** o **Configurar con IA** crean alertas que avisan cuando un resultado pasa un umbral. Ver [Alertas de sanidad](/alerts/configure/).
+
+## Relacionado
+
+- [Formularios de sanidad](/sanitation/forms/guide/)
+- [Alertas de sanidad](/alerts/configure/)
+- [Reportes de sanidad](/sanitation/reports/)

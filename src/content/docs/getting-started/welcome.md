@@ -1,86 +1,42 @@
 ---
-title: Bienvenido a Arlo Agro
-description: Conoce la plataforma de gestión agrícola que te ayuda a monitorear, planificar y optimizar las operaciones de tu finca.
+title: Bienvenido a Arlo
+description: Qué es Arlo, qué módulos tiene, cómo está organizado el menú y por dónde empezar.
 ---
 
-Arlo Agro es una plataforma integral de gestión agrícola diseñada para fincas de cultivos perennes como cítricos, aguacate, palma de aceite y café. Te ayuda a transformar datos de campo en decisiones informadas.
+Arlo registra el trabajo de tu finca (sanidad, labores, insumos, cosecha y ventas) y lo convierte en costos y reportes por lote. Funciona en el computador y en el celular.
 
-## ¿Por qué Arlo?
+## Módulos
 
-Las fincas modernas generan enormes cantidades de información: inspecciones de plagas, costos de mano de obra, rendimientos de cosecha, inventarios de insumos. El problema no es la falta de datos, sino la dificultad de organizarlos, analizarlos y actuar a tiempo.
+- [Sanidad](/sanitation/introduction/): formularios de monitoreo, rutas en campo y reportes de plagas y enfermedades.
+- [Labores](/field-tasks/introduction/): contratistas, ciclos de campo y registros del trabajo hecho.
+- [Insumos](/supplies/introduction/): compras, salidas a los lotes e inventario.
+- [Cosecha](/harvest/introduction/): ciclos, plan de cosecha e ingresos de cosecha.
+- [Embolse](/bagging/introduction/): cohortes de racimos en plátano y banano.
+- [Remisiones](/statements/introduction/): documentos de despacho y liquidaciones del cliente.
+- [Costos indirectos](/costs/indirect-costs/) y [PyG de lotes](/costs/lot-pnl/): el resultado de cada lote.
+- [Formularios personalizados](/custom-forms/introduction/): tus propios registros y listas de chequeo.
+- [Alertas](/alerts/overview/): avisos por correo de sanidad y clima.
+- [Asistente de IA](/assistant/overview/): preguntas y registros por chat o WhatsApp.
 
-Arlo centraliza toda esta información en una sola plataforma, permitiéndote:
+El plan de tu organización decide qué módulos ves. Embolse aparece solo cuando la finca tiene un lote de plátano o banano.
 
-- **Detectar problemas temprano** con monitoreo sistemático de sanidad
-- **Controlar costos** con ciclos de trabajo estructurados
-- **Optimizar rendimientos** comparando lo planeado vs. lo real
-- **Tomar decisiones basadas en datos**, no en intuición
+## Cómo está organizado el menú
 
----
+- **Finca**: **Panel de Control**, **Lotes**, **PyG de lotes**, **Alertas**, **Insumos** y **Labores**.
+- **Reportes**: los reportes de cada módulo.
+- **Planificación**: ciclos de campo y de cosecha.
+- **Captura de datos**: registros del día a día, como salidas de insumos, ingresos de cosecha y remisiones.
+- **Módulos**: catálogos y ajustes de cada módulo.
+- **Ajustes**: finca, usuarios, variedades, etiquetas y reportes por email.
 
-## Los Módulos de Arlo
+Cada opción aparece solo si tu plan incluye el módulo y tus permisos lo permiten. Usa **Buscar…** (⌘K / Ctrl K) para llegar a cualquier página.
 
-### Sanidad
+## Por dónde empezar
 
-Monitoreo sistemático de plagas, enfermedades y salud de cultivos. Crea formularios de inspección personalizados, programa rutas semanales, recolecta datos offline y analiza resultados con mapas de calor e informes con IA.
+Sigue [Pon en marcha tu finca](/guides/start-your-farm/): crea la finca, dibuja los lotes, invita a tu equipo y haz el primer registro de cada módulo.
 
-### Labores
+## Relacionado
 
-Gestión de mano de obra y contratistas. Define tareas de campo, asígnalas a ciclos con presupuestos, registra el trabajo completado y compara costos proyectados vs. reales.
-
-### Insumos
-
-Control de inventario para fertilizantes, agroquímicos y materiales. Rastrea compras, consumo y existencias por bodega usando el método WAVCO (Costo Promedio Ponderado).
-
-### Cosecha
-
-Planificación y seguimiento de la cosecha. Define ciclos con rendimientos esperados, registra pesos de báscula y analiza el desempeño por lote, grupo y período.
-
-### Remisiones
-
-Documentación de envíos a clientes. Genera remisiones profesionales vinculadas a tu cosecha y mantén un registro claro de lo vendido.
-
-### Formularios Personalizados
-
-Captura cualquier dato adicional que necesites con formularios flexibles para auditorías, checklists de calidad o inspecciones especiales.
-
-### Alertas
-
-Sistema de notificaciones inteligentes que te avisa cuando los indicadores superan umbrales definidos, para que puedas actuar antes de que los problemas escalen.
-
----
-
-## Tu Panel de Control
-
-![Panel de control principal de Arlo](../../../assets/images/getting-started/welcome-dashboard-overview-es-mobile.webp)
-
-
-![Panel de control principal de Arlo](../../../assets/images/getting-started/welcome-dashboard-overview-es-desktop.webp)
-
----
-
-## Cultivos Soportados
-
-Arlo está optimizado para **cultivos perennes** donde el monitoreo continuo y la planificación a largo plazo son esenciales:
-
-- **Cítricos** (naranja, limón, mandarina, pomelo)
-- **Aguacate**
-- **Palma de aceite**
-- **Café**
-- **Otros frutales perennes**
-
-La plataforma se adapta a las características únicas de cada cultivo, incluyendo ciclos de producción, plagas específicas y métricas de rendimiento relevantes.
-
----
-
-## Próximos Pasos
-
-Ahora que conoces los conceptos básicos, es momento de configurar tu finca:
-
-1. **[Configuración de Finca](/getting-started/farm-setup/)** - Crea tu finca y configura los parámetros iniciales
-2. **[Usuarios y Roles](/getting-started/users-roles/)** - Invita a tu equipo y asigna permisos
-3. **[Tu Primera Semana](/getting-started/first-week/)** - Una guía paso a paso para comenzar
-
-:::tip[Consejo]
-Si tienes preguntas durante la configuración, cada sección de esta documentación incluye ejemplos prácticos y mejores prácticas basadas en fincas reales.
-:::
+- [Crear y configurar tu finca](/getting-started/farm-setup/)
+- [Lotes](/getting-started/lots/)
+- [Usuarios y permisos](/getting-started/users-roles/)

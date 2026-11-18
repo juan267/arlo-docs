@@ -1,77 +1,42 @@
 ---
-title: Welcome to Arlo Agro
-description: Learn about the agricultural management platform that helps you monitor, plan, and optimize your farm operations.
+title: Welcome to Arlo
+description: What Arlo is, its modules, how the menu is organized and where to start.
 ---
 
-Arlo Agro is a comprehensive agricultural management platform designed for perennial crop farms like citrus, avocado, oil palm, and coffee. It helps you transform field data into informed decisions.
+Arlo records your farm's work (sanitation, field tasks, supplies, harvest and sales) and turns it into costs and reports per lot. It works on a computer and on a phone.
 
-## Why Arlo?
+## Modules
 
-Modern farms generate enormous amounts of information: pest inspections, labor costs, harvest yields, supply inventories. The problem isn't lack of data—it's the difficulty of organizing, analyzing, and acting on it in time.
+- [Sanitation](/en/sanitation/introduction/): monitoring forms, field routes and pest and disease reports.
+- [Field tasks](/en/field-tasks/introduction/): contractors, field cycles and logs of the work done.
+- [Supplies](/en/supplies/introduction/): purchases, exits to lots and stock.
+- [Harvest](/en/harvest/introduction/): cycles, harvest plan and harvest entries.
+- [Bagging](/en/bagging/introduction/): bunch cohorts for plantain and banana.
+- [Statements](/en/statements/introduction/): delivery documents (remisiones) and client settlements.
+- [Indirect costs](/en/costs/indirect-costs/) and [Lot P&L](/en/costs/lot-pnl/): each lot's result.
+- [Custom forms](/en/custom-forms/introduction/): your own records and checklists.
+- [Alerts](/en/alerts/overview/): email alerts for sanitation and weather.
+- [AI assistant](/en/assistant/overview/): questions and records by chat or WhatsApp.
 
-Arlo centralizes all this information in a single platform, allowing you to:
+Your organization's plan decides which modules you see. Bagging appears only when the farm has a plantain or banana lot.
 
-- **Detect problems early** with systematic sanitation monitoring
-- **Control costs** with structured work cycles
-- **Optimize yields** by comparing planned vs. actual performance
-- **Make data-driven decisions**, not intuition-based ones
+## How the menu is organized
 
----
+- **Farm**: **Dashboard**, **Lots**, **Lot P&L**, **Alerts**, **Supplies** and **Field Tasks**.
+- **Reports**: each module's reports.
+- **Planning**: field cycles and harvest cycles.
+- **Data entry**: day-to-day records, such as supply exits, harvest entries and statements.
+- **Modules**: each module's catalogs and settings.
+- **Settings**: farm, users, crop varieties, tags and email reports.
 
-## Arlo Modules
+Each item appears only if your plan includes the module and your permissions allow it. Use **Search…** (⌘K / Ctrl K) to reach any page.
 
-### Sanitation
+## Where to start
 
-Systematic monitoring of pests, diseases, and crop health. Create custom inspection forms, schedule weekly routes, collect data offline, and analyze results with heat maps and AI-powered reports.
+Follow [Get your farm running](/en/guides/start-your-farm/): create the farm, draw your lots, invite your team and make the first record in each module.
 
-### Field Tasks
+## Related
 
-Labor and contractor management. Define field tasks, assign them to cycles with budgets, log completed work, and compare projected vs. actual costs.
-
-### Supplies
-
-Inventory control for fertilizers, agrochemicals, and materials. Track purchases, consumption, and stock by warehouse using the WAVCO (Weighted Average Cost) method.
-
-### Harvest
-
-Harvest planning and tracking. Define cycles with expected yields, record scale weights, and analyze performance by lot, group, and period.
-
-### Statements
-
-Professional shipment documentation for clients. Generate statements linked to your harvest and maintain a clear record of what was sold.
-
-### Custom Forms
-
-Capture any additional data you need with flexible forms for audits, quality checklists, or special inspections.
-
-### Alerts
-
-Smart notification system that alerts you when indicators exceed defined thresholds, so you can act before problems escalate.
-
----
-
-## Supported Crops
-
-Arlo is optimized for **perennial crops** where continuous monitoring and long-term planning are essential:
-
-- **Citrus** (orange, lemon, mandarin, grapefruit)
-- **Avocado**
-- **Oil palm**
-- **Coffee**
-- **Other perennial fruit crops**
-
-The platform adapts to each crop's unique characteristics, including production cycles, specific pests, and relevant yield metrics.
-
----
-
-## Next Steps
-
-Now that you know the basics, it's time to set up your farm:
-
-1. **[Farm Setup](/en/getting-started/farm-setup/)** - Create your farm and configure initial parameters
-2. **[Users & Roles](/en/getting-started/users-roles/)** - Invite your team and assign permissions
-3. **[Your First Week](/en/getting-started/first-week/)** - A step-by-step guide to get started
-
-:::tip[Tip]
-If you have questions during setup, each section of this documentation includes practical examples and best practices based on real farms.
-:::
+- [Create and set up your farm](/en/getting-started/farm-setup/)
+- [Lots](/en/getting-started/lots/)
+- [Users and permissions](/en/getting-started/users-roles/)
