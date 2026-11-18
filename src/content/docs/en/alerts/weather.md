@@ -5,6 +5,8 @@ description: Learn about your farm's four weather alerts, when they are checked,
 
 Every farm comes with four weather alerts that check the forecast and email you. You can't create or delete them: you can only tune them or turn them off.
 
+![Editing the frost alert with its threshold and additional recipients](../../../../assets/images/alerts/weather-alerts-en.webp)
+
 ## The four alerts
 
 | Alert | Triggers when | Checked |

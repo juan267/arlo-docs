@@ -5,6 +5,8 @@ description: Analyze sales, lots and descarte from your completed statements, an
 
 Statement reports show how much you sold, to whom, from which lots, and how much descarte the client settled. You need **View Reports** on Statements; amounts need **See Prices**.
 
+![Statement report with filters, totals and sales over time](../../../../assets/images/statements/statement-reports-en.webp)
+
 ## Open the reports
 
 1. Go to **Reports → Statements**.

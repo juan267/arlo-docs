@@ -5,6 +5,8 @@ description: Registra gastos generales de la finca, únicos o recurrentes, y rep
 
 Un costo indirecto es un gasto general de la finca, como energía, internet o mantenimiento de vías. Arlo lo reparte entre los lotes según su área y lo muestra en la [PyG de lotes](/costs/lot-pnl/). Solo el propietario y los administradores pueden verlos y editarlos.
 
+![Lista de movimientos de costos indirectos](../../../assets/images/costs/indirect-costs-es.webp)
+
 Cada lote del costo necesita área: su **Área (ha)** si es mayor que 0, o si no el área de su polígono en el mapa.
 
 ## Registrar un costo indirecto

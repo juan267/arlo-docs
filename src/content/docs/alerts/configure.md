@@ -9,6 +9,8 @@ Necesitas permiso de escritura en Sanidad. Las preguntas de texto, foto y descri
 
 ## Crear una alerta
 
+![Formulario de una alerta de sanidad con sus condiciones y destinatarios](../../../assets/images/alerts/alert-form-es.webp)
+
 1. Ve a **Módulos → Sanidad → Formularios** y abre el formulario.
 2. En la tarjeta **Alertas**, haz clic en **Crear Alerta**.
 3. Escribe el **Nombre de la Alerta**.

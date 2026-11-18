@@ -7,6 +7,8 @@ An entry is one purchase document (invoice or delivery note) with one product pe
 
 ## Record a purchase
 
+![Add Product form on a supply entry](../../../../assets/images/supplies/supply-entry-en.webp)
+
 1. Go to **Data entry → Supply Entries**.
 2. Click **New Supply Entry**.
 3. Pick the **Supply provider**.

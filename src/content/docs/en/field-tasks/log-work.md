@@ -9,6 +9,8 @@ You need Field Tasks write permission.
 
 ## Log work done
 
+![Log field work form with field task, lot, contractor and quantity filled in](../../../../assets/images/field-tasks/quick-log-en.webp)
+
 1. Go to **Data entry → Field logs** and click **Log field work**. It's also in **Search…**.
 2. Choose the **Date**.
 3. Choose the **Field task**. If it's new, set its **Unit** and how it's **Paid**.
@@ -37,6 +39,8 @@ The date must fall between the cycle start and 5 days after its end. On a multi-
 :::
 
 ## Find and export logs
+
+![Field logs page with filters and the list of logs](../../../../assets/images/field-tasks/field-logs-en.webp)
 
 **Data entry → Field logs** lists the farm's logs. Filter by **From**, **To**, **Field task**, **Lot**, **Contractor** and **Field cycle**. **Updated by** shows who last saved it and from where (Web, WhatsApp, Assistant…).
 

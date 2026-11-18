@@ -5,6 +5,8 @@ description: Connect Claude, ChatGPT or Grok to Arlo to query and record your fa
 
 Connect Claude, ChatGPT, Grok or Claude Code to Arlo to ask about your farms and record data from that app. The app acts as you on every farm you can access.
 
+![Connected AI apps page with the connector URL and the steps for Claude, ChatGPT, Grok and Claude Code](../../../../assets/images/assistant/connected-ai-apps-en.webp)
+
 ## Connect an app
 
 1. Open the user menu (your name) → **Integrations** and click **Manage connected AI apps**.

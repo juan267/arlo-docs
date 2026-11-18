@@ -23,6 +23,8 @@ You become the owner. Currency, language and time zone come from the country, an
 
 ## Adjust the farm
 
+![Farm configuration with name, country, region, currency, locale and loading rate unit](../../../../assets/images/getting-started/farm-settings-en.webp)
+
 Owners and admins only.
 
 1. Go to **Settings → Farm**.

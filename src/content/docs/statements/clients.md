@@ -5,6 +5,8 @@ description: Crea, importa y archiva clientes, y administra calidades de cultivo
 
 Clientes, calidades y variedades son los catálogos que usa cada línea de remisión. Las causas de descarte agrupan el descarte de las liquidaciones del cliente.
 
+![Lista de clientes activos](../../../assets/images/statements/clients-es.webp)
+
 ## Agregar un cliente
 
 Necesitas **Escritura** en Remisiones.

@@ -5,6 +5,8 @@ description: Draw or import your farm's lots, record population changes, sowings
 
 A lot is a field on the farm with its map, variety, trees and area. Almost every module needs one. Only owners and admins can create, edit and import lots.
 
+![Lots page with the list grouped by crop and the lot map](../../../../assets/images/getting-started/lots-en.webp)
+
 ## Create a lot
 
 1. Go to **Farm → Lots** and click **Add Lot**.

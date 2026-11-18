@@ -5,6 +5,8 @@ description: Create providers and supplies, set up many supplies from Excel and 
 
 Before you record purchases you need at least one provider and one supply. You need write permission in Supplies.
 
+![Supply list with stock and average price](../../../../assets/images/supplies/supplies-en.webp)
+
 ## Add a provider
 
 1. Go to **Modules → Supplies → Providers**.

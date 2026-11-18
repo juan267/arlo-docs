@@ -5,6 +5,8 @@ description: Record farm overhead, one-time or recurring, and split it across lo
 
 An indirect cost is farm overhead, such as energy, internet or road maintenance. Arlo splits it across lots by area and shows it in the [Lot P&L](/en/costs/lot-pnl/). Only the owner and admins can see and edit indirect costs.
 
+![List of indirect cost entries](../../../../assets/images/costs/indirect-costs-en.webp)
+
 Every lot in the cost needs an area: its **Area (ha)** if greater than 0, otherwise the area of its map polygon.
 
 ## Record an indirect cost

@@ -5,13 +5,16 @@ description: Review bunch flow, weight, where bagged bunches went and age at har
 
 Bagging reports show how many bunches were bagged and harvested, how much they weighed and what happened to each cohort. Go to **Reports → Bagging**, or use the **Reports** button on the Bagging page. You need the Harvest reports permission.
 
+![Bagging reports with filters, bunch flow, weight and where bagged bunches went](../../../../assets/images/bagging/bagging-reports-en.webp)
+
 ## Filter the report
 
 1. Choose the **Crop**. The report shows one crop at a time.
 2. Choose a **Quick range** (**This week**, **This month**, **Last month**, **This quarter**, **This year**) or the **From** and **To** dates. The default is the year to date.
 3. Optionally, choose **Compare with**: **Previous period** or **Last year**.
 4. Choose the **Lots**.
-5. Click **Apply**.
+
+The report updates as soon as you change a filter.
 
 ## Understand the periods
 

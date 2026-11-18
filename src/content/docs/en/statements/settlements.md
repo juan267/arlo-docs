@@ -5,6 +5,8 @@ description: Upload the settlement your client sends, review its lines and desca
 
 A client settlement is the client's own document of how it graded and paid for one statement (remisión). When you confirm it, Arlo completes the statement with its price and records the descarte.
 
+![Client settlement on a statement, with its lines and kg by destination](../../../../assets/images/statements/settlement-en.webp)
+
 You can load one only on **Pending** statements. You need **Write** on Statements and **Manage Prices**.
 
 ## Load and confirm a settlement

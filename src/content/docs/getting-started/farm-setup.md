@@ -23,6 +23,8 @@ Quedas como dueño. La moneda, el idioma y la zona horaria salen del país, y la
 
 ## Ajustar la finca
 
+![Configuración de la finca con nombre, país, región, moneda, idioma y unidad de tarifa de cargue](../../../assets/images/getting-started/farm-settings-es.webp)
+
 Solo dueños y administradores.
 
 1. Ve a **Ajustes → Finca**.

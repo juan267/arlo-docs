@@ -5,6 +5,8 @@ description: Create a custom form, add fields with conditions and calculations, 
 
 Create a form with one question per field. You need write permission on Custom Forms.
 
+![A custom form's fields](../../../../assets/images/custom-forms/custom-form-fields-en.webp)
+
 ## Create the form
 
 1. Go to **Modules → Forms → Custom Forms**.

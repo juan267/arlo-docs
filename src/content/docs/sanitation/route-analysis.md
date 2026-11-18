@@ -5,6 +5,8 @@ description: Revisa el mapa, los resultados, las fotos, las alertas y el resumen
 
 La página de una ruta muestra todo lo que registró el monitor: mapa, resultados, fotos, alertas y el resumen de IA. Ábrela desde una tarjeta del calendario, desde **Rutas de sanidad** en un lote, desde **Rutas recientes** en los reportes o desde el reporte de mapa.
 
+![Página de una ruta completada con el mapa de árboles y las alertas activadas](../../../assets/images/sanitation/route-page-es.webp)
+
 ## Leer los datos de la ruta
 
 El encabezado muestra lote, formulario, monitor, estado, **Programado para**, **Completado en** y **Arboles inspeccionados**. Compara la meta de árboles con el **porcentaje analizado** y avisa si no se alcanzó.

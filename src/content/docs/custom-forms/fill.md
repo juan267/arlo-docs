@@ -5,6 +5,8 @@ description: Llena un formulario personalizado, guarda borradores y edita o elim
 
 Llena un formulario personalizado desde el navegador y envíalo, o guárdalo como borrador para terminarlo después. Necesitas permiso de lectura en Formularios Personalizados.
 
+![Formularios disponibles para llenar](../../../assets/images/custom-forms/custom-forms-launcher-es.webp)
+
 ## Llenar un formulario
 
 1. Ve a **Captura de datos → Llenar formularios**.

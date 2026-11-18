@@ -5,6 +5,8 @@ description: Crea un formulario de sanidad desde una plantilla, a mano o con IA,
 
 Un formulario de sanidad define cómo los monitores recorren el lote y qué responden. Necesitas permiso de escritura en Sanidad.
 
+![Lista de formularios de sanidad con sus alertas](../../../../assets/images/sanitation/sanitation-forms-es.webp)
+
 ## Usar una plantilla
 
 1. Ve a **Módulos → Sanidad → Formularios**.

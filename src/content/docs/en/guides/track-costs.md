@@ -5,6 +5,8 @@ description: What to record in each module so the Lot P&L shows complete income,
 
 By the end of this guide, the **Lot P&L** will show the result of every lot. You don't enter costs twice: Arlo takes them from what you already record in each module.
 
+![Lot P&L with total cards and profitability map](../../../../assets/images/costs/lot-pnl-en.webp)
+
 ## Where each number comes from
 
 | Line | Comes from | Date that counts |

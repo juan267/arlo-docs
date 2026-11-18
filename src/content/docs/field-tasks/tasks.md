@@ -5,6 +5,8 @@ description: Crea las labores de tu finca con su unidad, método de costo y prec
 
 El catálogo guarda cada tipo de trabajo que hacen tus contratistas, con su unidad y cómo se paga. Lo usas al planear y al registrar labores.
 
+![Catálogo de labores de campo con código, precio y unidad](../../../assets/images/field-tasks/field-tasks-es.webp)
+
 Necesitas al menos un [contratista](/field-tasks/contractors/) antes de crear la primera labor desde esta página, y permiso de escritura en Labores.
 
 ## Crear una labor

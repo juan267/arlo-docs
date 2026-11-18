@@ -9,6 +9,8 @@ You need write permission on Sanitation. Text, photo and descriptive questions c
 
 ## Create an alert
 
+![Sanitation alert form with its conditions and recipients](../../../../assets/images/alerts/alert-form-en.webp)
+
 1. Go to **Modules → Sanitation → Forms** and open the form.
 2. On the **Alerts** card, click **Create Alert**.
 3. Enter the **Alert Name**.

@@ -5,6 +5,8 @@ description: Create a sanitation form from a template, by hand or with AI, and e
 
 A sanitation form sets how monitors walk the lot and what they answer. You need write permission in Sanitation.
 
+![List of sanitation forms with their alerts](../../../../../assets/images/sanitation/sanitation-forms-en.webp)
+
 ## Use a template
 
 1. Go to **Modules → Sanitation → Forms**.

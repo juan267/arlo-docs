@@ -5,6 +5,8 @@ description: Analiza la cosecha por lote, equipo y período, compara el plan con
 
 Los reportes de cosecha muestran cuánto se cosechó, contra qué plan, qué equipo lo cosechó y cuánto costó. Ve a **Reportes → Cosecha**. Necesitas el permiso de reportes de Cosecha.
 
+![Reportes de cosecha, pestaña Resumen, con tarjetas de cosecha total, plan vs real y gráficas por semana](../../../assets/images/harvest/harvest-reports-es.webp)
+
 ## Filtrar el reporte
 
 - **Filtros Rápidos**: **Esta Semana**, **Este Mes**, **Mes Pasado**, **Este Trimestre**, **Este Año**, o un rango de fechas.

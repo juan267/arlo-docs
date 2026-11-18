@@ -5,6 +5,8 @@ description: Build your own forms for audits, inspections and records the other 
 
 Custom forms record what the other modules don't cover: audits, safety checks, maintenance or quality inspections. Your team fills them in from the browser, and you review or export the responses.
 
+![Custom forms list](../../../../assets/images/custom-forms/custom-forms-en.webp)
+
 ## How it works
 
 - You build the form and its fields in **Modules → Forms → Custom Forms**.

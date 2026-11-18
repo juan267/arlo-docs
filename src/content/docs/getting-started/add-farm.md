@@ -5,6 +5,8 @@ description: Crea más fincas u organizaciones y cambia entre ellas.
 
 Una organización puede tener varias fincas. Los datos de cada finca son independientes: lotes, registros y reportes nunca se mezclan.
 
+![Página de la organización con su finca y los botones para crear finca y administrar usuarios](../../../assets/images/getting-started/organization-es.webp)
+
 ## Agregar una finca
 
 Solo dueños y administradores.

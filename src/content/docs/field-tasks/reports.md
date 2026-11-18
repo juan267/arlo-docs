@@ -5,7 +5,11 @@ description: Compara presupuesto y costo ejecutado por ciclo, lote, contratista 
 
 Arlo muestra el costo de las labores en el reporte de cada ciclo, en **Reportes → Labores** para cualquier periodo y en la cobertura de cada labor.
 
+![Reporte de labores con filtros y gráficas de costo presupuestado y real](../../../assets/images/field-tasks/field-tasks-reports-es.webp)
+
 ## Ver el reporte de costos de un ciclo
+
+![Reporte de costos de un ciclo con totales, mapa de costos y costo por lote](../../../assets/images/field-tasks/cycle-report-es.webp)
 
 1. Abre el ciclo en **Planificación → Ciclos de campo**.
 2. Haz clic en **Ver reporte** o en una cifra de costo.

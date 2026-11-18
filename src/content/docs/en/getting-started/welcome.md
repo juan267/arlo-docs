@@ -5,6 +5,8 @@ description: What Arlo is, its modules, how the menu is organized and where to s
 
 Arlo records your farm's work (sanitation, field tasks, supplies, harvest and sales) and turns it into costs and reports per lot. It works on a computer and on a phone.
 
+![Arlo dashboard with the sidebar menu and the farm map](../../../../assets/images/getting-started/dashboard-en.webp)
+
 ## Modules
 
 - [Sanitation](/en/sanitation/introduction/): monitoring forms, field routes and pest and disease reports.

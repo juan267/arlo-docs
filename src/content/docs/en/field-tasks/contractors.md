@@ -5,6 +5,8 @@ description: Add contractors with their work-day rate, import them from Excel an
 
 A contractor is a person or crew that does field work. Contractor groups bring several together so you can assign them to a task at once.
 
+![List of active contractors with their document ID](../../../../assets/images/field-tasks/contractors-en.webp)
+
 You need Field Tasks write permission to create and edit, and delete permission to archive.
 
 ## Add a contractor

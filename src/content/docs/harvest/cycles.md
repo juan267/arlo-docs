@@ -5,6 +5,8 @@ description: Crea un ciclo de cosecha con su inventario inicial y precios, lee s
 
 Un ciclo de cosecha agrupa de 1 a 4 semanas seguidas, de lunes a domingo: programaciones, cosecha real, despachos, inventario inicial y precios. Los ciclos no se cruzan.
 
+![Página de un ciclo de cosecha en progreso, pestaña Resumen, con costos, pesos, rendimiento y balance de inventario](../../../assets/images/harvest/harvest-cycle-es.webp)
+
 ## Crear un ciclo
 
 1. Ve a **Planificación → Ciclos de cosecha**.

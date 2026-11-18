@@ -5,6 +5,8 @@ description: Create, import and archive clients, and manage crop qualities, vari
 
 Clients, qualities and varieties are the catalogs every statement line uses. Descarte reasons group the descarte from client settlements.
 
+![Active clients list](../../../../assets/images/statements/clients-en.webp)
+
 ## Add a client
 
 You need **Write** on Statements.

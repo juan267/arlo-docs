@@ -5,6 +5,8 @@ description: Planea la cosecha por ciclos, registra lo que entra del campo y com
 
 Cosecha te deja planear cuánto cosecha cada cuadrilla por lote y día, registrar lo que entra del campo y comparar plan contra real.
 
+![Página de un ciclo de cosecha en progreso, pestaña Resumen, con costos, pesos, rendimiento y balance de inventario](../../../assets/images/harvest/harvest-cycle-es.webp)
+
 ## Cómo funciona
 
 - Configura unidades, grupos de cosecha y, si pesas en báscula, vehículos.

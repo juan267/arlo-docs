@@ -5,13 +5,16 @@ description: Revisa el flujo de racimos, el peso, el destino de lo embolsado y l
 
 Los reportes de embolse muestran cuántos racimos se embolsaron y cosecharon, cuánto pesaron y qué pasó con cada cohorte. Ve a **Reportes → Embolse**, o usa el botón **Reportes** en la página de Embolse. Necesitas el permiso de reportes de Cosecha.
 
+![Reportes de embolse con filtros, flujo de racimos, peso y destino de lo embolsado](../../../assets/images/bagging/bagging-reports-es.webp)
+
 ## Filtrar el reporte
 
 1. Elige el **Cultivo**. El reporte muestra un cultivo a la vez.
 2. Elige un **Rango rápido** (**Esta semana**, **Este mes**, **Mes pasado**, **Este trimestre**, **Este año**) o las fechas **Desde** y **Hasta**. Por defecto, el año hasta hoy.
 3. Si quieres, elige **Comparar con**: **Período anterior** o **Año anterior**.
 4. Elige los **Lotes**.
-5. Haz clic en **Aplicar**.
+
+El reporte se actualiza al cambiar cualquier filtro.
 
 ## Entender los períodos
 

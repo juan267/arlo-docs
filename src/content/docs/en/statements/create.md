@@ -5,6 +5,8 @@ description: Create a statement with or without prices, leave it pending or comp
 
 Create one statement (remisión) for each load you send to a client. You need **Write** permission on Statements.
 
+![Completed statement with its lines, prices and totals](../../../../assets/images/statements/statement-en.webp)
+
 ## Create a statement
 
 1. Go to **Data entry → Statements** and click **Create statement**.

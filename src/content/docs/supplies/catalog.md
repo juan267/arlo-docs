@@ -5,6 +5,8 @@ description: Crea proveedores e insumos, configura muchos insumos desde Excel y 
 
 Antes de registrar compras necesitas al menos un proveedor y un insumo. Necesitas permiso de escritura en Insumos.
 
+![Lista de insumos con su inventario y precio promedio](../../../assets/images/supplies/supplies-es.webp)
+
 ## Agregar un proveedor
 
 1. Ve a **Módulos → Insumos → Proveedores**.

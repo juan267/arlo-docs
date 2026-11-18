@@ -5,6 +5,8 @@ description: Ask about your farm's data in plain language and record work from t
 
 The Assistant answers questions about your farm from your own records, and can record work for you. Nothing is saved until you confirm.
 
+![Assistant chat with suggested questions and a question typed in the box](../../../../assets/images/assistant/assistant-en.webp)
+
 ## Open the Assistant
 
 - Click **Ask Arlo about your farm…** at the top of any page. A side panel opens.

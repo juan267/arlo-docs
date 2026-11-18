@@ -5,6 +5,8 @@ description: Where each Arlo import lives, which file it takes and how you get t
 
 Bulk uploads create or update many records from a file. Use them when you start on Arlo or to bring in historical data.
 
+![Configure supplies from Excel window with the button to download the template and upload the file](../../../../assets/images/advanced/bulk-uploads-en.webp)
+
 ## Upload from a template
 
 1. Open the record's page (see the table) and click its import button.

@@ -5,6 +5,8 @@ description: Qué registrar en cada módulo para que el PyG de lotes muestre ing
 
 Al terminar esta guía, el **PyG de lotes** mostrará el resultado de cada lote. No digitas los costos dos veces: Arlo los toma de lo que ya registras en cada módulo.
 
+![PyG de lotes con tarjetas de totales y mapa de rentabilidad](../../../assets/images/costs/lot-pnl-es.webp)
+
 ## De dónde sale cada número
 
 | Línea | Sale de | Fecha que cuenta |

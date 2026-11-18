@@ -5,6 +5,8 @@ description: Create a harvest cycle with its initial inventory and prices, read 
 
 A harvest cycle groups 1 to 4 consecutive weeks, Monday to Sunday: schedules, actual harvest, shipments, initial inventory and prices. Cycles never overlap.
 
+![An in-progress harvest cycle page, Overview tab, with costs, weights, performance and inventory balance](../../../../assets/images/harvest/harvest-cycle-en.webp)
+
 ## Create a cycle
 
 1. Go to **Planning → Harvest Cycles**.

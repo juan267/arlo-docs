@@ -7,6 +7,8 @@ Una salida es un insumo aplicado en un lote, para una labor, por un contratista.
 
 ## Registrar salidas
 
+![Formulario de nueva salida con contratista, labor, dos lotes y dos insumos](../../../assets/images/supplies/supply-exit-es.webp)
+
 Cada lote que elijas recibe cada insumo que agregues.
 
 1. Ve a **Captura de datos → Salida de insumos**.

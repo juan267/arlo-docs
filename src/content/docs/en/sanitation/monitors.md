@@ -5,6 +5,8 @@ description: Register the people who do sanitation routes and review their perfo
 
 A sanitation monitor is the person who walks the lots and inspects. Each route is assigned to a monitor when you schedule it or start it in the field.
 
+![List of sanitation monitors](../../../../assets/images/sanitation/sanitation-monitors-en.webp)
+
 ## Add a monitor
 
 1. Go to **Modules → Sanitation → Monitors**.

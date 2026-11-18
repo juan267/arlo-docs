@@ -5,6 +5,8 @@ description: Revisa compras, consumo y valor del inventario por periodo, insumo,
 
 Los Reportes de Insumos muestran cuánto compraste, cuánto consumiste y cuánto vale tu inventario. Necesitas el permiso **Ver Reportes** de Insumos; los montos requieren **Ver Precios**.
 
+![Reportes de Insumos con filtros y gráficas de compras y consumos](../../../assets/images/supplies/supply-reports-es.webp)
+
 ## Abrir el reporte
 
 1. Ve a **Reportes → Insumos**.

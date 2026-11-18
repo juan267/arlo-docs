@@ -5,6 +5,8 @@ description: Qué es Arlo, qué módulos tiene, cómo está organizado el menú 
 
 Arlo registra el trabajo de tu finca (sanidad, labores, insumos, cosecha y ventas) y lo convierte en costos y reportes por lote. Funciona en el computador y en el celular.
 
+![Panel de Control de Arlo con el menú lateral y el mapa de la finca](../../../assets/images/getting-started/dashboard-es.webp)
+
 ## Módulos
 
 - [Sanidad](/sanitation/introduction/): formularios de monitoreo, rutas en campo y reportes de plagas y enfermedades.

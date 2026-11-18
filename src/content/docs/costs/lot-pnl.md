@@ -5,6 +5,8 @@ description: Revisa ingresos, costos y resultado neto por lote, para tu finca o 
 
 La PyG de lotes muestra cuánto ganó cada lote en un periodo: sus ingresos menos sus costos directos y su cuota de [costos indirectos](/costs/indirect-costs/). Los totales de la finca son la suma de los lotes. Para saber qué registrar en cada módulo, lee [Controla los costos de tu finca](/guides/track-costs/).
 
+![PyG de lotes con tarjetas de totales y mapa de rentabilidad](../../../assets/images/costs/lot-pnl-es.webp)
+
 ## Quién puede verla
 
 El propietario y los administradores. Otro usuario necesita **Ver Reportes** en Cosecha, Labores, Insumos y Remisiones, más **Ver Precios**. Si la finca no tiene activo alguno de esos cuatro módulos, solo el propietario y los administradores la ven. Revisa [Usuarios y permisos](/getting-started/users-roles/).

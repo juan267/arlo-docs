@@ -5,6 +5,8 @@ description: Conecta Claude, ChatGPT o Grok a Arlo para consultar y registrar da
 
 Conecta Claude, ChatGPT, Grok o Claude Code a Arlo para preguntar por tus fincas y registrar datos desde esa app. La app actúa como tú en todas las fincas a las que tienes acceso.
 
+![Página Apps de IA conectadas con la URL del conector y los pasos para Claude, ChatGPT, Grok y Claude Code](../../../assets/images/assistant/connected-ai-apps-es.webp)
+
 ## Conectar una app
 
 1. Abre el menú de usuario (tu nombre) → **Integraciones** y haz clic en **Administrar apps de IA conectadas**.

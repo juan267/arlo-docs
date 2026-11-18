@@ -9,6 +9,8 @@ Questions are what the monitor answers during a route, at three levels:
 - **Tree Questions**: for each tree, or for each finding if the form logs findings.
 - **Sample Questions**: for each sample in each section.
 
+![Route and tree questions on a sanitation form](../../../../../assets/images/sanitation/sanitation-form-questions-en.webp)
+
 ## Add a question
 
 1. Open the form from **Modules → Sanitation → Forms**.

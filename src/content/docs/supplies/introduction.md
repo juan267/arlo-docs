@@ -5,6 +5,8 @@ description: Lleva el inventario y el costo promedio de fertilizantes, agroquím
 
 Insumos lleva el inventario y el costo promedio de cada insumo. Cada salida se costea sola, y ese costo llega a ciclos de campo, PyG de lotes y reportes.
 
+![Lista de insumos con su inventario y precio promedio](../../../assets/images/supplies/supplies-es.webp)
+
 ## Cómo funciona
 
 - Una **entrada** (compra) sube el inventario y recalcula el precio WAVCO.

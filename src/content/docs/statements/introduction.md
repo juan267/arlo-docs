@@ -5,6 +5,8 @@ description: Emite la remisión de cada carga que envías a un cliente, envíala
 
 Una remisión es el documento con serial de cada carga que sale de la finca hacia un cliente. Arlo la envía en PDF y calcula precio y descarte con la liquidación del cliente.
 
+![Lista de remisiones con su estado y valor total](../../../assets/images/statements/statements-es.webp)
+
 ## Cómo funciona
 
 - Configuras clientes, calidades y ajustes en **Módulos → Ventas**.

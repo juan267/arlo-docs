@@ -9,6 +9,8 @@ Necesitas permiso de escritura en Labores.
 
 ## Registrar trabajo hecho
 
+![Formulario Registrar labor con labor, lote, contratista y cantidad llenos](../../../assets/images/field-tasks/quick-log-es.webp)
+
 1. Ve a **Captura de datos → Registros de campo** y haz clic en **Registrar labor**. También está en **Buscar…**.
 2. Elige la **Fecha**.
 3. Elige la **Labor de campo**. Si es nueva, define su **Unidad** y cómo **Se paga**.
@@ -37,6 +39,8 @@ La fecha debe estar entre el inicio del ciclo y 5 días después de su fin. En u
 :::
 
 ## Ver y exportar registros
+
+![Página Registros de campo con filtros y la lista de registros](../../../assets/images/field-tasks/field-logs-es.webp)
 
 **Captura de datos → Registros de campo** lista los registros de la finca. Filtra por **Desde**, **Hasta**, **Labor**, **Lote**, **Contratista** y **Ciclo de campo**. **Actualizado por** muestra quién lo guardó por última vez y desde dónde (Web, WhatsApp, Asistente…).
 

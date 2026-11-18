@@ -5,6 +5,8 @@ description: Invita a tu equipo, elige su rol, ajusta permisos por módulo, prec
 
 Cada usuario tiene un rol en la organización. El rol da permisos iniciales, que luego ajustas por persona. Invitar y editar usuarios es solo para dueños y administradores.
 
+![Usuarios de la organización con su correo, rol y acceso a fincas](../../../assets/images/getting-started/users-es.webp)
+
 ## Invitar a un usuario
 
 1. Ve a **Ajustes → Usuarios** y haz clic en **Agregar Usuario**.
@@ -31,6 +33,8 @@ La invitación vence a los 7 días. En **Invitaciones Pendientes** usa **Reenvia
 Algunas pantallas muestran «Propietario» en lugar de «Dueño»: es el mismo rol.
 
 ## Ajustar permisos
+
+![Edición de un usuario con su rol y las casillas de permisos por módulo](../../../assets/images/getting-started/user-permissions-es.webp)
 
 Dueños y administradores tienen acceso completo y no usan las casillas. Para los demás roles:
 

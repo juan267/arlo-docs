@@ -5,6 +5,8 @@ description: Sube la liquidación que te envía el cliente, revisa sus líneas y
 
 La liquidación del cliente es el documento con el que el cliente dice cómo calificó y cuánto pagó por una remisión. Al confirmarla, Arlo completa la remisión con su precio y registra el descarte.
 
+![Liquidación del cliente en una remisión, con sus líneas y kg por destino](../../../assets/images/statements/settlement-es.webp)
+
 Solo se carga en remisiones **Pendiente**. Necesitas **Escritura** en Remisiones y **Administrar Precios**.
 
 ## Cargar y confirmar una liquidación

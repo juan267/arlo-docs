@@ -5,6 +5,8 @@ description: Review the map, results, photos, alerts and AI debrief of a sanitat
 
 A route's page shows everything the monitor recorded: map, results, photos, alerts and the AI debrief. Open it from a calendar card, from **Sanitation Routes** on a lot, from **Recent routes** in the reports or from the map report.
 
+![Completed route page with the tree map and triggered alerts](../../../../assets/images/sanitation/route-page-en.webp)
+
 ## Read the route details
 
 The header shows lot, form, monitor, status, **Due at**, **Completed at** and **Trees inspected**. It compares the tree target with the **percentage sampled** and flags when the target wasn't met.

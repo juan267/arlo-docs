@@ -5,6 +5,8 @@ description: Elige quién recibe las alertas de la finca, activa o apaga sus cor
 
 Estos ajustes deciden quién recibe los correos de la finca: alertas, reportes periódicos y avisos de vencimiento de insumos. Solo propietarios y administradores los cambian.
 
+![Configuración de alertas con los canales de notificación, el límite de tasa y las horas silenciosas](../../../assets/images/alerts/alert-settings-es.webp)
+
 ## Elegir los destinatarios globales
 
 Los destinatarios globales reciben todas las alertas de clima y las de sanidad que tengan **Notificar destinatarios globales** activo.

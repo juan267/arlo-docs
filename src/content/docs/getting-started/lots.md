@@ -5,6 +5,8 @@ description: Dibuja o importa los lotes de tu finca, registra cambios de poblaci
 
 Un lote es un campo de la finca con su mapa, variedad, árboles y área. Casi todos los módulos lo necesitan. Crear, editar e importar lotes es solo para dueños y administradores.
 
+![Página de Lotes con la lista agrupada por cultivo y el mapa de lotes](../../../assets/images/getting-started/lots-es.webp)
+
 ## Crear un lote
 
 1. Ve a **Finca → Lotes** y haz clic en **Agregar lote**.

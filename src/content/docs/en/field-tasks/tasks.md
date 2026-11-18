@@ -5,6 +5,8 @@ description: Create your farm's field tasks with their unit, cost method and pri
 
 The catalog holds each kind of work your contractors do, with its unit and how it's paid. You use it when planning and logging work.
 
+![Field task catalog with code, price and unit](../../../../assets/images/field-tasks/field-tasks-en.webp)
+
 You need at least one [contractor](/en/field-tasks/contractors/) before you create the first field task on this page, and Field Tasks write permission.
 
 ## Create a field task

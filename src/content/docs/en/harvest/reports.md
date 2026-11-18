@@ -5,6 +5,8 @@ description: Analyze harvest by lot, team and period, compare plan against actua
 
 Harvest reports show how much was harvested, against what plan, which team harvested it and what it cost. Go to **Reports → Harvest**. You need the Harvest reports permission.
 
+![Harvest reports, Overview tab, with total harvest, plan vs actual cards and weekly charts](../../../../assets/images/harvest/harvest-reports-en.webp)
+
 ## Filter the report
 
 - **Quick Filters**: **This Week**, **This Month**, **Last Month**, **This Quarter**, **This Year**, or a date range.

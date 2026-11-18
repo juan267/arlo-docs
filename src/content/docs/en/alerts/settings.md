@@ -5,6 +5,8 @@ description: Choose who gets the farm's alerts, turn alert emails on or off, and
 
 These settings decide who gets the farm's emails: alerts, periodic reports and supply expiration notices. Only owners and admins can change them.
 
+![Alert settings with notification channels, rate limiting and quiet hours](../../../../assets/images/alerts/alert-settings-en.webp)
+
 ## Choose the global recipients
 
 Global recipients get every weather alert, and every sanitation alert that has **Notify global recipients** on.

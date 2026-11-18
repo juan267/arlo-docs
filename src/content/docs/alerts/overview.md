@@ -5,6 +5,8 @@ description: Conoce las alertas de sanidad y de clima que Arlo envía por correo
 
 Las alertas te avisan por correo cuando una ruta de sanidad cruza un umbral que definiste, o cuando el pronóstico trae helada o lluvia. Las configuras una vez y Arlo las revisa solo.
 
+![Página de Alertas con las alertas de clima y las alertas de sanidad de un formulario](../../../assets/images/alerts/alerts-es.webp)
+
 ## Cómo funciona
 
 - **Alertas de sanidad**: vigilan una pregunta de un formulario de sanidad, por ejemplo incidencia de ácaro mayor a 15 %. Se revisan después de cada ruta, cada día o cada semana.

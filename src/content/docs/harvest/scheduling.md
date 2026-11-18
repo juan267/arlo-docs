@@ -5,6 +5,8 @@ description: Programa la cosecha y los despachos de un ciclo, sigue el balance d
 
 Dentro de un [ciclo de cosecha](/harvest/cycles/) planeas qué cosecha cada grupo por día y qué kg salen a cada cliente.
 
+![Calendario del plan de cosecha de un ciclo con las programaciones por día, lote y grupo](../../../assets/images/harvest/harvest-plan-es.webp)
+
 ## Programar una cosecha
 
 1. Abre el ciclo en **Planificación → Ciclos de cosecha**.

@@ -5,6 +5,8 @@ description: Fill in a custom form, save drafts, and edit or delete submitted re
 
 Fill in a custom form from the browser and submit it, or save it as a draft to finish later. You need read permission on Custom Forms.
 
+![Forms available to fill in](../../../../assets/images/custom-forms/custom-forms-launcher-en.webp)
+
 ## Fill in a form
 
 1. Go to **Data entry → Fill Forms**.

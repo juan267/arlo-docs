@@ -7,6 +7,8 @@ Record the bunches you bag, harvest or lose in **Data entry → Bagging**, or on
 
 ## Record bagging
 
+![Record Bagging form with the lot, week, ribbon color and bunches bagged](../../../../assets/images/bagging/bagging-entry-en.webp)
+
 1. Click **Record Bagging**.
 2. If there are several bagging lots, choose one in **Which Lot?**.
 3. Choose the **Bagging week**.

@@ -5,6 +5,8 @@ description: Create the harvest units, harvest groups and vehicles that harvest 
 
 Every harvest entry needs a harvest unit and a harvest group. Vehicles are only needed if you record by scale (**With vehicle**). You need write permission on Harvest.
 
+![Harvest units list with each unit's capacity in kg](../../../../assets/images/harvest/harvest-units-en.webp)
+
 ## Add a harvest unit
 
 A harvest unit is the container filled in the field: a basket, crate or bin.

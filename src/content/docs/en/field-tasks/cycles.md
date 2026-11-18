@@ -5,6 +5,8 @@ description: Create a field cycle, schedule tasks by lot and contractor, plan th
 
 A field cycle is a work plan of 1 to 4 weeks, Monday to Sunday. You schedule tasks and log progress against the plan.
 
+![Week tab of a field cycle with planned and logged tasks by lot](../../../../assets/images/field-tasks/field-cycle-en.webp)
+
 You need a lot, a contractor, a field task and Field Tasks write permission.
 
 ## Create a cycle

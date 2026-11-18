@@ -5,6 +5,8 @@ description: Check each supply's stock today or on a past date, get expiration e
 
 The **Farm → Supplies** list shows each supply's stock and average price in both units. A warning icon flags supplies with products that are expired or expire within 30 days.
 
+![Supply page with current stock and transaction history](../../../../assets/images/supplies/supply-detail-en.webp)
+
 ## Check a supply
 
 1. Go to **Farm → Supplies**.

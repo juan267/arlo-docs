@@ -5,6 +5,8 @@ description: Crea un formulario personalizado, agrega sus campos con condiciones
 
 Crea un formulario con una pregunta por campo. Necesitas permiso de escritura en Formularios Personalizados.
 
+![Campos de un formulario personalizado](../../../assets/images/custom-forms/custom-form-fields-es.webp)
+
 ## Crear el formulario
 
 1. Ve a **Módulos → Formularios → Formularios Personalizados**.

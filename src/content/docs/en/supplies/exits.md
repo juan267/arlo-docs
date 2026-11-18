@@ -7,12 +7,14 @@ An exit is one supply applied on one lot, for one field task, by one contractor.
 
 ## Record exits
 
+![New supply exit form with contractor, field task, two lots and two supplies](../../../../assets/images/supplies/supply-exit-en.webp)
+
 Every lot you pick receives every supply you add.
 
 1. Go to **Data entry → Supply Exits**.
 2. Click **New Supply Exit**.
 3. Pick the **Contractor** and the **Field task**.
-4. Check the **Exit date** (defaults to now).
+4. Check **Exited at** (defaults to now).
 5. Tick the **Lots**, or add a block from **Lot blocks**.
 6. Add supplies with **Add a supply**, or bring in the field task's defaults with **Load defaults**.
 7. Enter the quantity of each supply for each lot, in its consumption unit. **Apply to all lots** copies one value.

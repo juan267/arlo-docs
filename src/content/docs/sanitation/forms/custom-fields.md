@@ -9,6 +9,8 @@ Las preguntas son lo que el monitor responde en la ruta, en tres niveles:
 - **Preguntas del Árbol**: por cada árbol, o por cada hallazgo si el formulario registra hallazgos.
 - **Preguntas de muestra**: por cada muestra de cada sección.
 
+![Preguntas de recorrido y del árbol de un formulario de sanidad](../../../../assets/images/sanitation/sanitation-form-questions-es.webp)
+
 ## Agregar una pregunta
 
 1. Abre el formulario en **Módulos → Sanidad → Formularios**.

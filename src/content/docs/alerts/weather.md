@@ -5,6 +5,8 @@ description: Conoce las cuatro alertas de clima de tu finca, cuándo se revisan 
 
 Cada finca trae cuatro alertas de clima que revisan el pronóstico y te avisan por correo. No se crean ni se eliminan: solo se ajustan o se apagan.
 
+![Edición de la alerta de helada con el umbral y los destinatarios adicionales](../../../assets/images/alerts/weather-alerts-es.webp)
+
 ## Las cuatro alertas
 
 | Alerta | Se activa cuando | Se revisa |

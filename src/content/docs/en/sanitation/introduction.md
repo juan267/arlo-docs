@@ -5,6 +5,8 @@ description: Inspect your lots for pests and diseases with forms, scheduled rout
 
 Sanitation helps you inspect your lots for pests, diseases and other conditions, the same way every time. Monitors do the routes on their phones.
 
+![List of sanitation forms with their alerts](../../../../assets/images/sanitation/sanitation-forms-en.webp)
+
 ## How it works
 
 - You create a sanitation form: how the lot is walked and what is asked.

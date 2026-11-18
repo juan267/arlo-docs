@@ -29,6 +29,8 @@ No borres los datos del navegador ni desinstales la app antes de subir tus rutas
 
 ## Buscar en la finca
 
+![Búsqueda abierta con «sal» escrito, mostrando acciones rápidas y páginas](../../../assets/images/getting-started/command-palette-es.webp)
+
 1. Haz clic en **Buscar…** arriba en el menú lateral, o presiona ⌘K (Mac) o Ctrl K.
 2. Escribe lo que buscas. La búsqueda ignora mayúsculas y tildes, y desde 3 letras tolera errores de escritura.
 3. Elige un resultado.

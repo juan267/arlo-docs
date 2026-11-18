@@ -5,6 +5,8 @@ description: Schedule a cycle's harvests and shipments, follow the inventory bal
 
 Inside a [harvest cycle](/en/harvest/cycles/) you plan what each group harvests per day and how many kg go to each client.
 
+![A cycle's harvest plan calendar with schedules by day, lot and group](../../../../assets/images/harvest/harvest-plan-en.webp)
+
 ## Schedule a harvest
 
 1. Open the cycle in **Planning → Harvest Cycles**.

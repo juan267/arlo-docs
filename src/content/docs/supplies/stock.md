@@ -5,6 +5,8 @@ description: Revisa la existencia de cada insumo hoy o en una fecha pasada, reci
 
 La lista de **Finca → Insumos** muestra la existencia y el precio promedio de cada insumo en ambas unidades. Un ícono de advertencia marca los insumos con productos vencidos o que vencen en 30 días.
 
+![Página de un insumo con su inventario actual e historial de transacciones](../../../assets/images/supplies/supply-detail-es.webp)
+
 ## Revisar un insumo
 
 1. Ve a **Finca → Insumos**.

@@ -5,6 +5,8 @@ description: Record your contractors' field work, what it cost and on which lot,
 
 Field Tasks records your contractors' work (pruning, weeding, spraying), its cost and the lot. You can log it as it happens or plan it first in field cycles.
 
+![Field task catalog with code, price and unit](../../../../assets/images/field-tasks/field-tasks-en.webp)
+
 ## How it works
 
 - **Log without planning.** Use [Log field work](/en/field-tasks/log-work/) when the work is done. Arlo creates that week's cycle if none exists.

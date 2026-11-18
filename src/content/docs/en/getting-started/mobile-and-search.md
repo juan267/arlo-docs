@@ -29,6 +29,8 @@ Don't clear browser data or uninstall the app before uploading your routes: you 
 
 ## Search the farm
 
+![Search open with “exi” typed, showing quick actions and pages](../../../../assets/images/getting-started/command-palette-en.webp)
+
 1. Click **Search…** at the top of the sidebar, or press ⌘K (Mac) or Ctrl K.
 2. Type what you're looking for. Search ignores case and accents, and from 3 letters it tolerates typos.
 3. Pick a result.

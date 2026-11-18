@@ -14,6 +14,8 @@ Each card shows this week's data, and **Recent routes** links to the latest rout
 
 ## See routes on the map
 
+![Map report with eight weeks of routes over the lots](../../../../assets/images/sanitation/route-map-report-en.webp)
+
 1. Pick the **Sanitation Form**.
 2. Optional: filter by **Lots and Blocks**, **Date Range** (365 days at most) and **Group By**.
 3. In **Fields to Display**, click the questions you want to see.
@@ -21,6 +23,8 @@ Each card shows this week's data, and **Recent routes** links to the latest rout
 Each route appears as a path; click one to see its trees and **Open route** to go to it. **Color lots by route field** colors lots by the average of a numeric route question. Below are **Routes Summary**, **Aggregated Statistics** and the **View Routes** list. The download icon downloads an Excel file.
 
 ## Analyze trends by lot
+
+![Mite analytics report with health score and weekly chart](../../../../assets/images/sanitation/route-reports-en.webp)
 
 You need the Sanitation reports permission.
 

@@ -5,6 +5,8 @@ description: Inspecciona tus lotes en busca de plagas y enfermedades con formula
 
 Sanidad te ayuda a inspeccionar los lotes en busca de plagas, enfermedades y otras condiciones, siempre de la misma forma. Los monitores hacen las rutas con el celular.
 
+![Lista de formularios de sanidad con sus alertas](../../../assets/images/sanitation/sanitation-forms-es.webp)
+
 ## Cómo funciona
 
 - Creas un formulario de sanidad: cómo se recorre el lote y qué se pregunta.

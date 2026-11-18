@@ -5,6 +5,8 @@ description: Upload the field work you keep in Excel, review it and save it as l
 
 If you keep your field work in Excel, a log backfill turns it into logs with their cost. Nothing is saved until you review and confirm it.
 
+![First step of a log backfill: download the template and upload the file](../../../../assets/images/field-tasks/log-backfill-en.webp)
+
 You need Field Tasks write permission and price visibility.
 
 ## Upload the file

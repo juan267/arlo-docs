@@ -5,6 +5,8 @@ description: Learn about the sanitation and weather alerts Arlo sends by email, 
 
 Alerts email you when a sanitation route crosses a threshold you set, or when the forecast brings frost or rain. You set them up once and Arlo checks them for you.
 
+![Alerts page with the weather alerts and the sanitation alerts of a form](../../../../assets/images/alerts/alerts-en.webp)
+
 ## How it works
 
 - **Sanitation alerts** watch one question on a sanitation form, for example mite incidence above 15%. They are checked after each route, daily or weekly.

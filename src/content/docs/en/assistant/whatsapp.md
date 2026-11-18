@@ -9,6 +9,8 @@ You need the **AI Chat** permission on at least one farm. To record, you need th
 
 ## Connect your number
 
+![WhatsApp AI card in Integrations, with the country, phone number and consent checkbox](../../../../assets/images/assistant/whatsapp-en.webp)
+
 1. Open the user menu (your name) → **Integrations** and find the **WhatsApp AI** card.
 2. Choose the **Country** and enter your **WhatsApp phone number** without the country code.
 3. Tick the consent box and click **Connect**.

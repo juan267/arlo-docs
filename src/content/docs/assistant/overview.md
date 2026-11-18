@@ -5,6 +5,8 @@ description: Pregunta por los datos de tu finca en lenguaje natural y registra t
 
 El Asistente responde preguntas sobre tu finca con tus propios registros, y puede registrar trabajo por ti. Nada se guarda hasta que confirmas.
 
+![Chat del Asistente con preguntas sugeridas y una pregunta escrita en el cuadro](../../../assets/images/assistant/assistant-es.webp)
+
 ## Abrir el Asistente
 
 - Haz clic en **Pregúntale a Arlo sobre tu finca…**, arriba en cualquier página. Se abre un panel lateral.

@@ -5,6 +5,8 @@ description: Analiza ventas, lotes y descarte de tus remisiones completadas, y d
 
 Los reportes de remisiones muestran cuánto vendiste, a quién, de qué lotes y cuánto descarte te liquidó el cliente. Necesitas **Ver Reportes** en Remisiones; los montos requieren **Ver Precios**.
 
+![Reporte de remisiones con filtros, totales y ventas en el tiempo](../../../assets/images/statements/statement-reports-es.webp)
+
 ## Abrir los reportes
 
 1. Ve a **Reportes → Remisiones**.

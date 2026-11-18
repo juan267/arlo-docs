@@ -7,6 +7,8 @@ Una entrada es un documento de compra (factura o remisión) con un producto por 
 
 ## Registrar una compra
 
+![Formulario Agregar Producto en una entrada de insumos](../../../assets/images/supplies/supply-entry-es.webp)
+
 1. Ve a **Captura de datos → Entrada de insumos**.
 2. Haz clic en **Agregar entrada de insumos**.
 3. Elige el **Proveedor de insumos**.

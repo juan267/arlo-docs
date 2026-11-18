@@ -5,6 +5,8 @@ description: Crea una remisión con o sin precios, déjala pendiente o compléta
 
 Crea una remisión por cada carga que envías a un cliente. Necesitas permiso de **Escritura** en Remisiones.
 
+![Remisión completada con sus líneas, precios y totales](../../../assets/images/statements/statement-es.webp)
+
 ## Crear una remisión
 
 1. Ve a **Captura de datos → Remisiones** y haz clic en **Crear remisión**.

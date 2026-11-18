@@ -5,6 +5,8 @@ description: Crea un ciclo de campo, programa labores por lote y contratista, pl
 
 Un ciclo de campo es el plan de trabajo de 1 a 4 semanas, de lunes a domingo. Programas labores y registras su avance contra el plan.
 
+![Pestaña Semana de un ciclo de campo con labores planeadas y registradas por lote](../../../assets/images/field-tasks/field-cycle-es.webp)
+
 Necesitas un lote, un contratista, una labor y permiso de escritura en Labores.
 
 ## Crear un ciclo

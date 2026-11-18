@@ -5,6 +5,8 @@ description: Create more farms or organizations and switch between them.
 
 An organization can have several farms. Each farm's data is separate: lots, records and reports never mix.
 
+![Organization page with its farm and the buttons to create a farm and manage users](../../../../assets/images/getting-started/organization-en.webp)
+
 ## Add a farm
 
 Owners and admins only.

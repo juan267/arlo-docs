@@ -5,6 +5,8 @@ description: Crea tus propios formularios para auditorías, inspecciones y regis
 
 Los formularios personalizados sirven para registrar lo que los demás módulos no cubren: auditorías, revisiones de seguridad, mantenimiento o inspecciones de calidad. Tu equipo los llena desde el navegador y tú revisas o exportas las respuestas.
 
+![Lista de formularios personalizados](../../../assets/images/custom-forms/custom-forms-es.webp)
+
 ## Cómo funciona
 
 - Creas el formulario y sus campos en **Módulos → Formularios → Formularios Personalizados**.

@@ -5,6 +5,8 @@ description: Lee el panel de control de tu finca por fecha, cambia las capas del
 
 El **Panel de Control** resume un día de la finca: mapa, clima, una tarjeta por módulo y los números del periodo. Ábrelo en **Finca → Panel de Control**. Necesitas el permiso **Panel de Control**.
 
+![Panel de Control con el mapa de lotes, las capas y el clima de la finca](../../../assets/images/getting-started/dashboard-es.webp)
+
 ## Elegir la fecha
 
 La barra **Según fecha** controla todo el panel. Usa las flechas para moverte por semana o por día, y **Hoy** para volver. No puedes elegir un día después de hoy.

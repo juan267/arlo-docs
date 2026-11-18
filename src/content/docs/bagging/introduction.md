@@ -5,6 +5,8 @@ description: Cuenta los racimos que embolsas cada semana por cinta y sabe cuánt
 
 Embolse es para fincas de plátano y banano: cuentas los racimos embolsados por semana y cinta, y restas los cosechados o perdidos.
 
+![Planilla de Embolse con los racimos embolsados, cosechados, perdidos y en campo por lote, semana y cinta](../../../assets/images/bagging/bagging-es.webp)
+
 ## Cómo funciona
 
 - En **Captura de datos → Embolse**, pestaña **Planilla**, registras el embolse por lote, semana y cinta.

@@ -5,6 +5,8 @@ description: Registra a las personas que hacen las rutas de sanidad y revisa su 
 
 Un monitor de sanidad es la persona que recorre los lotes e inspecciona. Cada ruta se asigna a un monitor al programarla o al iniciarla en campo.
 
+![Lista de monitores de sanidad](../../../assets/images/sanitation/sanitation-monitors-es.webp)
+
 ## Agregar un monitor
 
 1. Ve a **Módulos → Sanidad → Monitores**.

@@ -5,6 +5,8 @@ description: Agrega contratistas con su valor del jornal, impórtalos desde Exce
 
 Un contratista es una persona o cuadrilla que hace trabajo de campo. Los grupos de contratistas reúnen a varios para asignarlos juntos a una labor.
 
+![Lista de contratistas activos con su documento de identidad](../../../assets/images/field-tasks/contractors-es.webp)
+
 Necesitas permiso de escritura en Labores para crear y editar, y de eliminación para archivar.
 
 ## Agregar un contratista

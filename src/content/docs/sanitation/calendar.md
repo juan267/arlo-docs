@@ -5,6 +5,8 @@ description: Programa rutas de sanidad, revisa las atrasadas y edita, cancela o 
 
 El calendario muestra por mes las rutas de sanidad de la finca. Desde aquí programas rutas y las inicias en campo.
 
+![Calendario de rutas del mes con rutas completadas](../../../assets/images/sanitation/route-calendar-es.webp)
+
 ## Programar una ruta
 
 1. Ve a **Planificación → Calendario de rutas**.

@@ -5,6 +5,8 @@ description: Track the stock and average cost of fertilizers, agrochemicals and 
 
 Supplies tracks the stock and average cost of every supply. Each exit is costed automatically, and that cost reaches field cycles, Lot P&L and reports.
 
+![Supply list with stock and average price](../../../../assets/images/supplies/supplies-en.webp)
+
 ## How it works
 
 - An **entry** (purchase) adds stock and recalculates the WAVCO price.

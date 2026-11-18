@@ -5,6 +5,8 @@ description: Read your farm's dashboard by date, switch map layers, and check th
 
 The **Dashboard** sums up one day on the farm: map, weather, one card per module and the period's numbers. Open it from **Farm → Dashboard**. You need the **Dashboard** permission.
 
+![Dashboard with the lot map, map layers and the farm's weather](../../../../assets/images/getting-started/dashboard-en.webp)
+
 ## Pick the date
 
 The **As of this date** bar controls the whole dashboard. Use the arrows to move by week or by day, and **Today** to come back. You can't pick a day after today.

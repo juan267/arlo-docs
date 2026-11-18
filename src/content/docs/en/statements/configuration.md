@@ -5,6 +5,8 @@ description: Set up the serial, client settlements, harvest from statements, the
 
 These settings decide how statements are numbered, filled in and sent. Go to **Modules → Sales → Settings** (page **Statement Configuration**). You need **Write** on Statements.
 
+![Statement Configuration page with company information and prefix](../../../../assets/images/statements/statement-settings-en.webp)
+
 ## Company Information
 
 The farm name and address for the PDF. **Upload logo** adds the logo.

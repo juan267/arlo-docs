@@ -5,6 +5,8 @@ description: Sube el trabajo de campo que llevas en Excel, revísalo y guárdalo
 
 Si llevas el trabajo de campo en Excel, la carga histórica lo convierte en registros con su costo. Nada se guarda hasta que revisas y confirmas.
 
+![Primer paso de la carga histórica de registros: descargar la plantilla y subir el archivo](../../../assets/images/field-tasks/log-backfill-es.webp)
+
 Necesitas permiso de escritura en Labores y permiso para ver precios.
 
 ## Subir el archivo

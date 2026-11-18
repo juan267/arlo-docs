@@ -5,7 +5,11 @@ description: Compare budgeted and actual cost by cycle, lot, contractor and fiel
 
 Arlo shows field work costs in each cycle's report, in **Reports → Field Tasks** for any period, and in each field task's coverage.
 
+![Field tasks report with filters and budgeted vs actual cost charts](../../../../assets/images/field-tasks/field-tasks-reports-en.webp)
+
 ## View a cycle's cost report
+
+![Cycle cost report with totals, cost map and cost by lot](../../../../assets/images/field-tasks/cycle-report-en.webp)
 
 1. Open the cycle in **Planning → Field Cycles**.
 2. Click **View report** or a cost figure.

@@ -5,6 +5,8 @@ description: Revisa las respuestas enviadas de tus formularios personalizados y 
 
 Revisa las respuestas enviadas de todos tus formularios y descárgalas en Excel, por rango de fechas o una por una. Necesitas permiso de lectura en Formularios Personalizados.
 
+![Actividad de respuestas de los formularios](../../../assets/images/custom-forms/custom-form-responses-es.webp)
+
 ## Revisar la actividad de respuestas
 
 1. Ve a **Módulos → Formularios → Formularios Personalizados**.

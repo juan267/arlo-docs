@@ -14,6 +14,8 @@ Cada tarjeta muestra datos de la semana, y **Rutas recientes** lleva a las últi
 
 ## Ver las rutas en el mapa
 
+![Reporte de mapa con las rutas de ocho semanas sobre los lotes](../../../assets/images/sanitation/route-map-report-es.webp)
+
 1. Elige el **Formulario de Sanidad**.
 2. Opcional: filtra por **Lotes y Bloques**, **Rango de Fechas** (máximo 365 días) y **Agrupar Por**.
 3. En **Campos a Mostrar**, haz clic en las preguntas que quieras ver.
@@ -21,6 +23,8 @@ Cada tarjeta muestra datos de la semana, y **Rutas recientes** lleva a las últi
 Cada ruta aparece como un recorrido; haz clic en una para ver sus árboles y en **Abrir ruta** para ir a ella. **Colorear lotes por campo de ruta** pinta los lotes según el promedio de una pregunta numérica de recorrido. Debajo están **Resumen de Rutas**, **Estadísticas Agregadas** y la lista **Ver Rutas**. El ícono de descarga baja un Excel.
 
 ## Analizar tendencias por lote
+
+![Reporte analítico de ácaros con puntaje de salud y gráfico semanal](../../../assets/images/sanitation/route-reports-es.webp)
 
 Necesitas el permiso de reportes de Sanidad.
 

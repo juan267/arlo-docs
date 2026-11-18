@@ -5,6 +5,8 @@ description: Plan harvest by cycle, record what comes in from the field, and com
 
 Harvest lets you plan how much each crew harvests per lot and day, record what comes in from the field, and compare plan against actual.
 
+![An in-progress harvest cycle page, Overview tab, with costs, weights, performance and inventory balance](../../../../assets/images/harvest/harvest-cycle-en.webp)
+
 ## How it works
 
 - Set up harvest units, harvest groups and, if you weigh on a scale, vehicles.

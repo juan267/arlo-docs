@@ -5,6 +5,8 @@ description: Crea las unidades de cosecha, los grupos de cosecha y los vehículo
 
 Todo ingreso de cosecha pide una unidad de cosecha y un grupo de cosecha. Los vehículos solo hacen falta si registras con báscula (**Con vehículo**). Necesitas permiso de escritura en Cosecha.
 
+![Lista de unidades de cosecha con su capacidad en kg](../../../assets/images/harvest/harvest-units-es.webp)
+
 ## Agregar una unidad de cosecha
 
 Una unidad de cosecha es el recipiente que se llena en el campo: canastilla, caja o bin.

@@ -5,6 +5,8 @@ description: Review purchases, consumption and stock value by period, supply, lo
 
 Supply Reports show how much you bought, how much you used and what your stock is worth. You need the Supplies **View Reports** permission; amounts need **See Prices**.
 
+![Supply Reports with filters and purchase and consumption charts](../../../../assets/images/supplies/supply-reports-en.webp)
+
 ## Open the report
 
 1. Go to **Reports → Supplies**.

@@ -5,6 +5,8 @@ description: Download the forms, do a sanitation route offline on a phone and up
 
 Monitors do routes on a phone from **Data entry → Start field route**. It works offline: the data stays on the phone until you upload the route.
 
+![Page to start sanitation routes with forms ready offline](../../../../assets/images/sanitation/route-launcher-en.webp)
+
 :::tip
 Add Arlo to the phone's Home Screen before going to the field. See [Mobile app and search](/en/getting-started/mobile-and-search/).
 :::

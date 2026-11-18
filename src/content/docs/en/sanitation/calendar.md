@@ -5,6 +5,8 @@ description: Schedule sanitation routes, track overdue ones, and edit, cancel or
 
 The calendar shows the farm's sanitation routes by month. From here you schedule routes and start them in the field.
 
+![Monthly route calendar with completed routes](../../../../assets/images/sanitation/route-calendar-en.webp)
+
 ## Schedule a route
 
 1. Go to **Planning → Calendar**.

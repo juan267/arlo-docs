@@ -5,6 +5,8 @@ description: Configura el serial, la liquidación del cliente, la cosecha desde 
 
 Estos ajustes definen cómo se numeran, se llenan y se envían las remisiones. Ve a **Módulos → Ventas → Ajustes** (página **Configuración de remisiones**). Necesitas **Escritura** en Remisiones.
 
+![Página de configuración de remisiones con información de la empresa y prefijo](../../../assets/images/statements/statement-settings-es.webp)
+
 ## Información de la empresa
 
 Nombre y dirección de la finca para el PDF. **Subir logo** agrega el logo.

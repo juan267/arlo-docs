@@ -7,6 +7,8 @@ Registra en **Captura de datos → Embolse**, o en la pestaña **Embolse** del l
 
 ## Registrar el embolse
 
+![Formulario Registrar embolse con el lote, la semana, el color de cinta y los racimos embolsados](../../../assets/images/bagging/bagging-entry-es.webp)
+
 1. Haz clic en **Registrar embolse**.
 2. Si hay varios lotes de embolse, elige uno en **¿En qué lote?**.
 3. Elige la **Semana de embolse**.

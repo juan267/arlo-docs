@@ -5,6 +5,8 @@ description: Invite your team, pick their role, adjust permissions per module, p
 
 Each user has one role in the organization. The role sets starting permissions, which you then adjust per person. Only owners and admins can invite and edit users.
 
+![Organization users with their email, role and farm access](../../../../assets/images/getting-started/users-en.webp)
+
 ## Invite a user
 
 1. Go to **Settings → Users** and click **Add User**.
@@ -31,6 +33,8 @@ The invitation expires after 7 days. Under **Pending Invitations**, use **Resend
 Some Spanish screens say «Propietario» instead of «Dueño»: it's the same Owner role.
 
 ## Adjust permissions
+
+![Editing a user with their role and the permission checkboxes per module](../../../../assets/images/getting-started/user-permissions-en.webp)
 
 Owners and admins have full access and don't use the checkboxes. For other roles:
 

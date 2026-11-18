@@ -5,6 +5,8 @@ description: Record what comes in from the field by scale or by counting units, 
 
 A harvest entry is what actually came in from the field: lot, group, unit, count and net weight. Arlo adds up each day's entries by lot and group and compares them with the [schedule](/en/harvest/scheduling/).
 
+![Harvest entries list with filters, scale weights and net weight](../../../../assets/images/harvest/harvest-entries-en.webp)
+
 ## Record an entry
 
 1. Go to **Data entry → Harvest Entries**.

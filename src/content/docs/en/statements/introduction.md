@@ -5,6 +5,8 @@ description: Issue a remisión for each load you send to a client, email it as a
 
 A statement (remisión) is the serialed document for each load that leaves the farm for a client. Arlo emails it as a PDF and works out price and descarte from the client settlement.
 
+![Statement list with status and total value](../../../../assets/images/statements/statements-en.webp)
+
 ## How it works
 
 - Set up clients, qualities and settings under **Modules → Sales**.

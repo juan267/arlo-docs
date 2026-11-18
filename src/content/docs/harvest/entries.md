@@ -5,6 +5,8 @@ description: Registra lo que entra del campo con báscula o contando unidades, d
 
 Un ingreso de cosecha es lo que realmente entró del campo: lote, grupo, unidad, cantidad y peso neto. Arlo suma los ingresos del día por lote y grupo y los compara con la [programación](/harvest/scheduling/).
 
+![Lista de ingresos de cosecha con filtros, pesos de báscula y peso neto](../../../assets/images/harvest/harvest-entries-es.webp)
+
 ## Registrar un ingreso
 
 1. Ve a **Captura de datos → Ingresos de cosecha**.

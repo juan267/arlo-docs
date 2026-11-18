@@ -5,6 +5,8 @@ description: Dónde está cada importación de Arlo, qué archivo acepta y cómo
 
 Las cargas masivas crean o actualizan muchos registros desde un archivo. Úsalas al empezar en Arlo o para traer datos históricos.
 
+![Ventana Configurar insumos desde Excel con el botón para descargar la plantilla y subir el archivo](../../../assets/images/advanced/bulk-uploads-es.webp)
+
 ## Hacer una carga desde plantilla
 
 1. Abre la página del registro (ver la tabla) y haz clic en el botón de importar.

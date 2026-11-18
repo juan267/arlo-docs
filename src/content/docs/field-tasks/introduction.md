@@ -5,6 +5,8 @@ description: Registra el trabajo de campo de tus contratistas, su costo y el lot
 
 Labores registra el trabajo de tus contratistas (poda, deshierbe, fumigación), su costo y el lote. Puedes registrarlo al hacerlo o planearlo antes en ciclos de campo.
 
+![Catálogo de labores de campo con código, precio y unidad](../../../assets/images/field-tasks/field-tasks-es.webp)
+
 ## Cómo funciona
 
 - **Registrar sin planear.** Usa [Registrar labor](/field-tasks/log-work/) cuando el trabajo ya se hizo. Arlo crea el ciclo de esa semana si no existe.

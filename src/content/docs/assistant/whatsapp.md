@@ -9,6 +9,8 @@ Necesitas el permiso **Chat IA** en al menos una finca. Para registrar, necesita
 
 ## Conectar tu número
 
+![Tarjeta IA por WhatsApp en Integraciones, con el país, el número y la casilla de autorización](../../../assets/images/assistant/whatsapp-es.webp)
+
 1. Abre el menú de usuario (tu nombre) → **Integraciones** y busca la tarjeta **IA por WhatsApp**.
 2. Elige el **País** y escribe tu **Número de WhatsApp** sin el indicativo.
 3. Marca la casilla de autorización y haz clic en **Conectar**.

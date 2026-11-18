@@ -5,6 +5,8 @@ description: Review the submitted responses to your custom forms and download th
 
 Review the submitted responses to all your forms and download them to Excel, by date range or one at a time. You need read permission on Custom Forms.
 
+![Response activity across forms](../../../../assets/images/custom-forms/custom-form-responses-en.webp)
+
 ## Review response activity
 
 1. Go to **Modules → Forms → Custom Forms**.

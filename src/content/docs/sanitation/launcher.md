@@ -5,6 +5,8 @@ description: Descarga los formularios, haz una ruta de sanidad sin internet en e
 
 Los monitores hacen las rutas en el celular desde **Captura de datos → Iniciar ruta de campo**. Funciona sin internet: los datos quedan en el teléfono hasta que subes la ruta.
 
+![Página para iniciar rutas de sanidad con los formularios listos offline](../../../assets/images/sanitation/route-launcher-es.webp)
+
 :::tip
 Agrega Arlo a la pantalla de inicio del celular antes de salir al campo. Ver [App móvil y búsqueda](/getting-started/mobile-and-search/).
 :::

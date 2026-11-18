@@ -5,6 +5,8 @@ description: Count the bunches you bag each week by ribbon, and know how many ar
 
 Bagging is for plantain and banana farms: you count the bunches bagged per week and ribbon, and subtract the ones harvested or lost.
 
+![Bagging grid with bunches bagged, harvested, lost and in field by lot, week and ribbon](../../../../assets/images/bagging/bagging-en.webp)
+
 ## How it works
 
 - In **Data entry → Bagging**, tab **Grid**, you record bagging by lot, week and ribbon.
