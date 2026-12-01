@@ -25,7 +25,7 @@ La app aparece en **Apps de IA conectadas**. La **Guía paso a paso**, en arloag
 Usa las mismas herramientas que el [Asistente de IA](/assistant/overview/), salvo la búsqueda web. Nombra la finca en la conversación para que la app sepa cuál usar.
 
 - **Consultar**: registros y métricas de lotes, cosecha, labores, insumos, sanidad, remisiones y demás módulos, y esta documentación.
-- **Registrar**: ingresos de cosecha, salidas de insumos, trabajo hecho, labores planeadas, el catálogo de labores, la copia de precios de un ciclo de cosecha, alertas de sanidad, formularios de sanidad y sus preguntas, remisiones y la confirmación de liquidaciones del cliente.
+- **Registrar**: ingresos de cosecha, salidas de insumos, órdenes de aplicación y su despacho, trabajo hecho, labores planeadas, el catálogo de labores, la copia de precios de un ciclo de cosecha, alertas de sanidad, formularios de sanidad y sus preguntas, remisiones y la confirmación de liquidaciones del cliente.
 
 Las herramientas tienen nombres en inglés, por ejemplo `create_supply_exit` o `log_field_task`.
 

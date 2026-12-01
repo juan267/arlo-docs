@@ -36,9 +36,13 @@ Arlo pregunta paso a paso con menús numerados y guarda cuando respondes **sí**
 
 Los comandos solo eligen registros que ya existen: crea antes en Arlo el lote, grupo, insumo o contratista que falte.
 
+En **cosecha** y **labor**, un lote en [carencia o reentrada](/applications/intervals/) aparece marcado con ⚠ y la fecha en que queda libre. Si respondes **sí**, se guarda igual y queda registrado que lo confirmaste.
+
 ## Preguntar o registrar con tus palabras
 
 Cualquier otro mensaje va al Asistente, por ejemplo «registra una remisión para Celifrut, 1.200 kg del lote 3». Cuando propone guardar algo, responde **sí** o **no**.
+
+También planea y despacha fumigaciones: «planea la fumigación de ácaros en los lotes 3 y 4 para el viernes» crea una [orden de aplicación](/applications/orders/) con la mezcla que les toca, y «despacha la OA-12» registra su salida.
 
 En lugar de escribir, puedes enviar notas de voz de hasta unos 2 minutos.
 

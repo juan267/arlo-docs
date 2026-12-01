@@ -33,7 +33,16 @@ For work with no contractor yet, choose **Other → Open assignment**: it has a 
 
 ## Plan supplies
 
-In the cycle's **Supplies** card, click **Plan supply**. Choose the **Field task**, **Lot** and **Supply**, and enter the **Expected quantity**. Exits that don't match the plan show "Not planned" in [Supply exits](/en/supplies/exits/).
+On the cycle's **Supplies** tab, click **Plan → Plan supply**. Choose the **Field task**, **Lot** and **Supply**, and enter the **Expected quantity**. Exits that don't match the plan show "Not planned" in [Supply exits](/en/supplies/exits/).
+
+## Plan a spray
+
+A spray is planned as an [application order](/en/applications/orders/), which the warehouse dispatches later:
+
+- **With the field task**: in **Schedule labor**, choose the spray field task and the lots. Under **How the supplies are planned**, choose **Tank mix**. Arlo loads the mix the lots are due and creates one order for each day you ticked.
+- **The order alone**: on the **Supplies** tab, click **Plan → Plan application**. **Add the field task to the cycle** schedules the work too.
+
+The cycle's orders show on the **Supplies** tab and add to the "Supply plan" and the planned cost. Nothing leaves stock until dispatch.
 
 ## Edit, duplicate or delete a task
 

@@ -26,6 +26,8 @@ You can edit a provider with the pencil icon, but not delete it. The **Inventari
 
 Optional: a photo, the **Data sheet** (PDF up to 10 MB), **Tags** to group supplies in reports, and the **Set initial inventory** section. Arlo saves names and codes in lowercase.
 
+On an agrochemical, also fill in **Registration, pre-harvest and re-entry intervals**: active ingredient, registration number and the label's intervals. See [Pre-harvest and re-entry intervals](/en/applications/intervals/).
+
 | Buying unit | Consumption unit |
 |---|---|
 | Bag, Small Bag, Kilogram, Sack, Roll, Canister, Liter, Gallon, Bottle, Container, Jar, Flask, Unit | cc, Kg, Gr, Meter, Lts, Unit, Same as buying unit |

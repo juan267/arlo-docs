@@ -26,6 +26,8 @@ Con internet, los formularios que cambiaron se actualizan solos. La tarjeta **Re
 4. Responde las preguntas de recorrido.
 5. En cada árbol, responde las preguntas del árbol y luego cada muestra. En cada muestra elige el **Tipo de muestra**.
 
+Si el lote está en [periodo de reentrada](/applications/intervals/), Arlo avisa al elegirlo, también sin conexión: **Elegir otro lote** o **Entrar de todos modos**.
+
 Cada respuesta guarda la ubicación. Si el GPS está débil, no hay señal o el punto salta más de 30 m, Arlo pide confirmar; puedes guardar sin ubicación.
 
 Si el formulario muestrea parte o todo el lote, la ruta termina sola tras la última muestra del último árbol. Si registra hallazgos, después de cada uno eliges **Agregar dato** o **Finalizar ruta**. Con muestras abiertas también ves **Siguiente muestra**, **Finalizar Sección** y **Finalizar Árbol**.

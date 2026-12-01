@@ -25,6 +25,8 @@ Some exports download right away and others reach your email when ready. Without
 | Supplies | **Supplies** | **Export current inventory** | Email |
 | Supplies | **Supply Entries** / **Supply Exits** | **Download Excel** (by date range) | Email |
 | Supplies | **Reports → Supplies**, **Detail** tab | **Download Excel** | Download |
+| Supplies | **Reports → Supplies**, **Application log** tab | **Download Excel** / **PDF** (up to 1,000 rows) | Download |
+| Supplies | Application order | **Print PDF** | PDF |
 | Harvest | **Reports → Harvest**, **Coverage**, **Scale Ticket Detail** and **Loading Cost Report** tabs | Excel | Download |
 | Harvest | **Harvest Entries** | **Download current entries** | Download |
 | Harvest | Harvest cycle, inventory balance | **Download Excel** | Download |

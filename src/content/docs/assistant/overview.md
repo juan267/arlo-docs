@@ -23,13 +23,17 @@ Si no nombras un periodo, mira los últimos 90 días. Sus cifras son las mismas 
 
 Puede leer lotes, clima, cosecha, embolse, poscosecha, labores, insumos, sanidad, alertas, remisiones, clientes y formularios personalizados. También busca en esta documentación y en la web.
 
+Sobre [aplicaciones](/applications/introduction/), pregúntale qué lotes están en carencia o reentrada, qué órdenes faltan por despachar, qué mezcla le toca a un lote, qué alertas de sanidad siguen sin aplicación o cómo va la eficacia de control por fumigadora, contratista o mezcla.
+
 ## Registrar desde el chat
 
 1. Cuenta lo que pasó, por ejemplo «3 jornales de plateo en el lote 10D ayer con Pedro».
 2. Aparece una tarjeta con cada dato que se guardaría.
 3. Haz clic en **Confirmar** para guardar, o en **Cancelar**.
 
-Puede registrar ingresos de cosecha, salidas de insumos, trabajo hecho, labores planeadas, el catálogo de labores, la copia de precios de un ciclo de cosecha, alertas de sanidad, formularios de sanidad y sus preguntas, remisiones y liquidaciones del cliente. Al registrar labores, puede crear en el mismo paso los contratistas, cuadrillas, labores o unidades que falten.
+Si el lote está en carencia o reentrada, la tarjeta de una cosecha o una labor lo advierte antes de que confirmes.
+
+Puede registrar ingresos de cosecha, salidas de insumos, órdenes de aplicación y su despacho, aplicaciones con mezcla de tanque, trabajo hecho, labores planeadas, el catálogo de labores, la copia de precios de un ciclo de cosecha, alertas de sanidad, formularios de sanidad y sus preguntas, remisiones y liquidaciones del cliente. Al registrar labores, puede crear en el mismo paso los contratistas, cuadrillas, labores o unidades que falten.
 
 :::note
 Una propuesta vence a los 15 minutos, y una nueva reemplaza a la anterior.

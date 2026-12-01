@@ -22,6 +22,8 @@ You need Field Tasks write permission.
 
 Optional: **Notes** and **Supply exits**, which are recorded as unplanned exits.
 
+If the lot is inside its [re-entry interval](/en/applications/intervals/), Arlo warns you; **Save anyway** logs it all the same.
+
 When you save, the log goes to that date's cycle, which Arlo creates if none exists. It adds to the matching planned task that day, or to an open assignment. If there's none, Arlo creates an **Unplanned** task.
 
 ## Log progress on a planned task

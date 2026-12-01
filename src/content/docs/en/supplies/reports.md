@@ -35,6 +35,10 @@ Three grouped tables:
 
 **Group by** changes the order of the levels, and the expand and collapse buttons open or close groups.
 
+## Application log tab
+
+The audit report of your sprays, with no prices: supply, active ingredient, dose, target, pre-harvest interval and the first harvest afterwards. See [Application log](/en/applications/log/).
+
 ## Download to Excel
 
 On the **Detail** tab, **Download Excel** downloads one table or all three. The file downloads right away; it isn't emailed.
@@ -50,5 +54,6 @@ In **Consumption by Lot** on this report, and in [Lot P&L](/en/costs/lot-pnl/), 
 ## Related
 
 - [Supply exits](/en/supplies/exits/)
+- [Application log](/en/applications/log/)
 - [Stock and rebalancing](/en/supplies/stock/)
 - [Lot P&L](/en/costs/lot-pnl/)

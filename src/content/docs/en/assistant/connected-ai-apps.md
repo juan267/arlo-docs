@@ -25,7 +25,7 @@ The app shows up in **Connected AI apps**. The **Step-by-step guide**, at arloag
 It uses the same tools as the [AI assistant](/en/assistant/overview/), except web search. Name the farm in the conversation so the app knows which one to use.
 
 - **Query**: records and metrics for lots, harvest, field tasks, supplies, sanitation, remisiones and the other modules, plus these docs.
-- **Record**: harvest entries, supply exits, work done, planned field tasks, the field task catalog, a harvest cycle price copy, sanitation alerts, sanitation forms and their questions, remisiones, and confirming client settlements.
+- **Record**: harvest entries, supply exits, application orders and their dispatch, work done, planned field tasks, the field task catalog, a harvest cycle price copy, sanitation alerts, sanitation forms and their questions, remisiones, and confirming client settlements.
 
 The tools have names such as `create_supply_exit` or `log_field_task`.
 

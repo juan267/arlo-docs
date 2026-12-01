@@ -31,7 +31,11 @@ The price is copied onto each cycle field task and log when it's created. If you
 
 ## Add default supplies
 
-On the field task's page, in the **Default Supplies** card, click **Add Supply** and enter the **Default Quantity**. These supplies fill the "Supply plan" when you schedule the task in a cycle. Requires the [Supplies](/en/supplies/introduction/) module.
+On the field task's page, under **How it is done**, find the **Default supplies** card. Click **Add Supply** and enter the **Quantity**. These supplies fill the "Supply plan" when you schedule the task in a cycle, and the field task's supply exit. Requires the [Supplies](/en/supplies/introduction/) module.
+
+## Set up a spray field task
+
+A spray's supplies don't go in as default supplies: they go in a tank mix. Under **How it is done**, the **Mix rotation** card holds the tank mixes the field task alternates, in order. When editing the field task, **Default targets** says what it is sprayed against. See [Tank mixes and rotation](/en/applications/tank-mixes/).
 
 ## Manage units
 
@@ -57,4 +61,5 @@ Use **Archive** in the row. The task no longer appears in new plans, but its log
 
 - [Contractors and crews](/en/field-tasks/contractors/)
 - [Plan a field cycle](/en/field-tasks/cycles/)
+- [Tank mixes and rotation](/en/applications/tank-mixes/)
 - [Bulk uploads](/en/advanced/bulk-uploads/)

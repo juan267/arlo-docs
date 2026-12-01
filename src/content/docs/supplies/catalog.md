@@ -26,6 +26,8 @@ Puedes editar un proveedor con el lápiz, pero no eliminarlo. Los proveedores **
 
 Opcionales: una foto, la **Ficha técnica** (PDF de hasta 10 MB), **Etiquetas** para agrupar en reportes y la sección **Inventario inicial**. Arlo guarda nombres y códigos en minúsculas.
 
+En un agroquímico, llena también **Registro sanitario, carencia y reentrada**: ingrediente activo, registro ICA e intervalos de la etiqueta. Ver [Carencia y reentrada](/applications/intervals/).
+
 | Unidad de compra | Unidad de consumo |
 |---|---|
 | Bolsa, Bolsita, Kilogramo, Bulto, Rollo, Caneca, Litro, Galón, Botella, Contenedor, Tarro, Frasco, Unidad | cc, Kg, Gr, metro, Lts, Unidad, Igual a unidad de compra |

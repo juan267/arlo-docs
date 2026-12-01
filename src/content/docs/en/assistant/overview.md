@@ -23,13 +23,17 @@ If you don't name a period, it looks back 90 days. Its figures match the reports
 
 It can read lots, weather, harvest, bagging, post-harvest, field tasks, supplies, sanitation, alerts, remisiones, clients and custom forms. It also searches these docs and the web.
 
+About [applications](/en/applications/introduction/), ask it which lots are inside a pre-harvest or re-entry interval, which orders are still to dispatch, which tank mix a lot is due, which sanitation alerts still have no application, or how control effectiveness compares by sprayer, contractor or tank mix.
+
 ## Record from the chat
 
 1. Describe what happened, for example "3 jornales of weeding on lot 10D yesterday with Pedro".
 2. A card appears with every value it would save.
 3. Click **Confirm** to save, or **Cancel**.
 
-It can record harvest entries, supply exits, work done, planned field tasks, the field task catalog, a harvest cycle price copy, sanitation alerts, sanitation forms and their questions, remisiones and client settlements. When logging field work, it can create missing contractors, crews, field tasks or units in the same step.
+If the lot is inside a pre-harvest or re-entry interval, the card for a harvest or a field log warns you before you confirm.
+
+It can record harvest entries, supply exits, application orders and their dispatch, tank-mix applications, work done, planned field tasks, the field task catalog, a harvest cycle price copy, sanitation alerts, sanitation forms and their questions, remisiones and client settlements. When logging field work, it can create missing contractors, crews, field tasks or units in the same step.
 
 :::note
 A proposal expires after 15 minutes, and a new one replaces the previous one.

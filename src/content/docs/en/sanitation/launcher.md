@@ -26,6 +26,8 @@ While online, forms that changed update on their own. The **Requirements** card 
 4. Answer the route questions.
 5. On each tree, answer the tree questions and then each sample. On each sample, pick the **Sample type**.
 
+If the lot is inside its [re-entry interval](/en/applications/intervals/), Arlo warns you when you pick it, offline too: **Pick another lot** or **Enter anyway**.
+
 Each answer saves the location. If the GPS is weak, there is no signal or the point jumps more than 30 m, Arlo asks you to confirm; you can save without a location.
 
 If the form samples part or all of the lot, the route ends on its own after the last sample of the last tree. If it logs findings, after each one you choose **Add Data** or **Finish Route**. With open-ended samples you also see **Next Sample**, **Finish Section** and **Finish Tree**.

@@ -35,6 +35,10 @@ Tres tablas agrupadas:
 
 **Agrupar por** cambia el orden de los niveles, y los botones de expandir y colapsar abren o cierran grupos.
 
+## Pestaña Registro de aplicaciones
+
+El reporte de auditoría de las fumigaciones, sin precios: insumo, ingrediente activo, dosis, objetivo, carencia y primera cosecha posterior. Ver [Registro de aplicaciones](/applications/log/).
+
 ## Descargar en Excel
 
 En la pestaña **Detalle**, **Descargar Excel** descarga una tabla o las tres. El archivo se descarga de inmediato, no llega por correo.
@@ -50,5 +54,6 @@ En **Consumo por Lote** de este reporte, y en el [PyG de lotes](/costs/lot-pnl/)
 ## Relacionado
 
 - [Salidas de insumos](/supplies/exits/)
+- [Registro de aplicaciones](/applications/log/)
 - [Inventario y rebalanceo](/supplies/stock/)
 - [PyG de lotes](/costs/lot-pnl/)

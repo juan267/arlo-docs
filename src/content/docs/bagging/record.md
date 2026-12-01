@@ -29,6 +29,8 @@ Si una [labor](/field-tasks/tasks/) tiene la etiqueta «Embolse», al registrarl
 3. Escribe cuántos racimos se cosecharon de cada cohorte. Si una cinta está en varios cohortes, uno dice **el más antiguo**.
 4. Haz clic en **Guardar racimos**.
 
+Si el lote está en [carencia o reentrada](/applications/intervals/), Arlo pide confirmar antes de guardar.
+
 Contar más de lo que hay en campo deja el cohorte en **Sobreconteo**. Esto no crea ingresos de cosecha en kg ni cambia el ciclo o el inventario; registra los kg en [Ingresos de cosecha](/harvest/entries/).
 
 ## Registrar pérdidas

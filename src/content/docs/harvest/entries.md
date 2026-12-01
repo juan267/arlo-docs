@@ -21,6 +21,8 @@ La cosecha real del día se actualiza. Si ningún ciclo cubre ese día, Arlo [cr
 
 **Ticket bascula** y **Remisión de campo** son opcionales.
 
+Si el lote está en [carencia o reentrada](/applications/intervals/), Arlo muestra un aviso con el insumo y la fecha desde la que se puede cosechar. **Guardar de todos modos** guarda el ingreso con la marca **Con advertencia**.
+
 ## Entender el peso neto
 
 - **Con vehículo**: peso báscula − peso vacío. El primer ingreso del día de un vehículo pide el peso vacío; los siguientes de ese día lo copian.

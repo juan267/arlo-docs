@@ -24,7 +24,8 @@ Supplies tracks the stock and average cost of every supply. Each exit is costed 
 
 - [Providers and catalog](/en/supplies/catalog/): create providers and supplies.
 - [Supply entries](/en/supplies/entries/): record a purchase.
-- [Supply exits](/en/supplies/exits/): record applications and returns.
+- [Supply exits](/en/supplies/exits/): record exits and returns.
+- [Applications](/en/applications/introduction/): tank mixes, application orders, pre-harvest and re-entry intervals.
 - [Stock and rebalancing](/en/supplies/stock/): check and correct stock.
 - [Supply reports](/en/supplies/reports/): purchases, consumption and value.
 

@@ -40,6 +40,7 @@ Cada ruta completada tiene su reporte: mapa de árboles, resultados por pregunta
 - En el calendario, filtra por **Estado** las rutas **Atrasado**. Hazlas, reprográmalas o cancélalas.
 - Busca en las tarjetas la marca **Objetivo de muestreo no alcanzado**.
 - En las analíticas, mira la tendencia de **Hallazgos** y, en **Operaciones**, los lotes que **Requiere Atención**.
+- En **Para revisar primero**, planea la fumigación de los lotes con una alerta sin aplicación. Ver [Planea y controla tus aplicaciones](/guides/spray-program/).
 
 ## Relacionado
 

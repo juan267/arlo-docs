@@ -21,6 +21,8 @@ The day's actual harvest updates. If no cycle covers that day, Arlo [creates one
 
 **Scale ticket code** and **Field statement code** are optional.
 
+If the lot is inside a [pre-harvest or re-entry interval](/en/applications/intervals/), Arlo shows a warning with the supply and the date the lot can be harvested from. **Save anyway** saves the entry marked **With warning**.
+
 ## Understand net weight
 
 - **With vehicle**: scale weight − empty weight. A vehicle's first entry of the day asks for the empty weight; later entries that day copy it.

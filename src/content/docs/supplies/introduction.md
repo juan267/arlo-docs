@@ -24,7 +24,8 @@ Insumos lleva el inventario y el costo promedio de cada insumo. Cada salida se c
 
 - [Proveedores y catálogo](/supplies/catalog/): crea proveedores e insumos.
 - [Entradas de insumos](/supplies/entries/): registra una compra.
-- [Salidas de insumos](/supplies/exits/): registra aplicaciones y devoluciones.
+- [Salidas de insumos](/supplies/exits/): registra salidas y devoluciones.
+- [Aplicaciones](/applications/introduction/): mezclas de tanque, órdenes de aplicación, carencia y reentrada.
 - [Inventario y rebalanceo](/supplies/stock/): revisa y corrige el inventario.
 - [Reportes de insumos](/supplies/reports/): compras, consumo y valor.
 

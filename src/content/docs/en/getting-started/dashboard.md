@@ -15,7 +15,8 @@ The **As of this date** bar controls the whole dashboard. Use the arrows to move
 
 From top to bottom:
 
-- **Farm map.** Under **Map Layers**, pick **Field Tasks Status**, **Sanitation** (with a form picker), **Harvest Performance** or **Sales Revenue**. You only see layers for modules you can open.
+- **Restricted lots.** If any lot is inside a [pre-harvest or re-entry interval](/en/applications/intervals/), a notice lists them with the date they are clear. **Show on map** opens the layer.
+- **Farm map.** Under **Map Layers**, pick **Field Tasks Status**, **Sanitation** (with a form picker), **Harvest Performance**, **Sales Revenue** or **Pre-harvest and re-entry**. You only see layers for modules you can open.
 - **Weather** for the chosen day.
 - **Module cards.** They show the day's and week's figures, with buttons such as **View Reports**. A card marked **Setup required** leads to [setting up the module](/en/getting-started/farm-setup/).
 - **Farm Overview**: **Total Area** and, per period (**This week**, **This month**, **This quarter**, **This year**), **Total Harvest**, **Yield per Hectare**, **Avg Price**, **Revenue per Hectare**, **Total Costs** (supplies + field tasks) and **Task Completion**.

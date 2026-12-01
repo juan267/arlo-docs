@@ -31,7 +31,11 @@ El precio se copia a cada labor de ciclo y registro al crearlos. Si lo cambias d
 
 ## Agregar insumos por defecto
 
-En la página de la labor, en la tarjeta **Insumos por Defecto**, haz clic en **Agregar Insumo** y escribe la **Cantidad por Defecto**. Estos insumos llenan el «Plan de insumos» cuando programas la labor en un ciclo. Requiere el módulo [Insumos](/supplies/introduction/).
+En la página de la labor, en **Cómo se hace**, busca la tarjeta **Insumos por defecto**. Haz clic en **Agregar Insumo** y escribe la **Cantidad**. Estos insumos llenan el «Plan de insumos» cuando programas la labor en un ciclo, y la salida de insumos de la labor. Requiere el módulo [Insumos](/supplies/introduction/).
+
+## Preparar una labor de fumigación
+
+Los insumos de una fumigación no van como insumos por defecto: van en una mezcla. En **Cómo se hace**, la tarjeta **Rotación de mezclas** guarda las mezclas que la labor alterna, en orden. Al editar la labor, **Objetivos por defecto** indica contra qué se aplica. Ver [Mezclas y rotación](/applications/tank-mixes/).
 
 ## Administrar unidades
 
@@ -57,4 +61,5 @@ Usa **Archivar** en la fila. La labor deja de aparecer en planes nuevos, pero su
 
 - [Contratistas y cuadrillas](/field-tasks/contractors/)
 - [Planear un ciclo de campo](/field-tasks/cycles/)
+- [Mezclas y rotación](/applications/tank-mixes/)
 - [Cargas masivas](/advanced/bulk-uploads/)

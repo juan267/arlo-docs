@@ -1,6 +1,6 @@
 ---
 title: Sanitation reports
-description: Review routes on a map, track the Health Score and incidence by lot, and export sanitation data.
+description: Review routes on a map, track each pest's pressure by lot, and export sanitation data.
 ---
 
 Sanitation reports bring together all completed routes of a form. Use them to see where a pest is, whether it is getting better or worse, and whether monitors cover every lot.
@@ -33,9 +33,15 @@ You need the Sanitation reports permission.
 3. Pick the date range and **Group By**.
 4. Optional: **Filter by Fields**.
 
-At the top you see the **Health Score** with its trend, trees, routes, **Coverage** and alerts. The score runs from 0 to 100 and comes from Yes/No questions according to their result direction.
+The **Findings** tab follows the order of a decision:
 
-The **Findings** tab charts **Presence / Absence**, **Numeric Measurements** and **Category Distribution**, with alert threshold lines. Click a period to see it by lot; **See all periods** goes back. The **Operations** tab shows **Monitor Efficiency** and **Route Coverage by Lot**.
+- **Review first**: lots with an alert and no application, or at their threshold, with **Schedule** to plan the spray.
+- **Pressure by lot**: each pest's latest reading on each lot, against its alert threshold.
+- **Detail by pest**: each question in the **Trend** view, with the applications marked, or **By lot**.
+- **Monitoring confidence**: how well the routes were walked.
+- **Control effectiveness**: whether the applications brought the pest down, by sprayer, contractor or tank mix.
+
+See [Targets and control effectiveness](/en/applications/monitoring/). The **Operations** tab shows **Monitor Efficiency** and **Route Coverage by Lot**.
 
 The maximum range depends on the grouping:
 
@@ -56,4 +62,5 @@ In the analytics report, open **Export Data**:
 
 - [Review a route](/en/sanitation/route-analysis/)
 - [Sanitation alerts](/en/alerts/configure/)
+- [Targets and control effectiveness](/en/applications/monitoring/)
 - [Exports](/en/advanced/exports/)

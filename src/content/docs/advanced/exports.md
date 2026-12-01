@@ -25,6 +25,8 @@ Algunas exportaciones se descargan de inmediato y otras llegan a tu correo cuand
 | Insumos | **Insumos** | **Exportar inventario actual** | Correo |
 | Insumos | **Entrada de insumos** / **Salida de insumos** | **Descargar Excel** (por rango de fechas) | Correo |
 | Insumos | **Reportes → Insumos**, pestaña **Detalle** | **Descargar Excel** | Descarga |
+| Insumos | **Reportes → Insumos**, pestaña **Registro de aplicaciones** | **Descargar Excel** / **PDF** (hasta 1.000 filas) | Descarga |
+| Insumos | Orden de aplicación | **Imprimir PDF** | PDF |
 | Cosecha | **Reportes → Cosecha**, pestañas **Cobertura**, **Detalle** y **Cargue** | Excel | Descarga |
 | Cosecha | **Ingresos de cosecha** | **Descargar ingresos actuales** | Descarga |
 | Cosecha | Ciclo de cosecha, balance de inventario | **Descargar Excel** | Descarga |

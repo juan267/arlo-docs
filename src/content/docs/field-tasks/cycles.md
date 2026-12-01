@@ -33,7 +33,16 @@ Para trabajo sin contratista aún, elige **Otro → Asignación abierta**: tiene
 
 ## Planear insumos
 
-En la tarjeta **Insumos** del ciclo, haz clic en **Programar insumo**. Elige **Labor de campo**, **Lote** e **Insumo**, y escribe la **Cantidad esperada**. Las salidas que no coinciden con el plan aparecen como «No planeado» en [Salidas de insumos](/supplies/exits/).
+En la pestaña **Insumos** del ciclo, haz clic en **Programar → Programar insumo**. Elige **Labor de campo**, **Lote** e **Insumo**, y escribe la **Cantidad esperada**. Las salidas que no coinciden con el plan aparecen como «No planeado» en [Salidas de insumos](/supplies/exits/).
+
+## Planear una fumigación
+
+Una fumigación se planea como [orden de aplicación](/applications/orders/), que bodega despacha después:
+
+- **Con la labor**: en **Programar labor**, elige la labor de fumigación y los lotes. En **Cómo se planean los insumos**, elige **Mezcla de tanque**. Arlo carga la mezcla que les toca a los lotes y crea una orden por cada día marcado.
+- **Solo la orden**: en la pestaña **Insumos**, haz clic en **Programar → Planificar aplicación**. **Agregar la labor al ciclo** programa también el trabajo.
+
+Las órdenes del ciclo aparecen en la pestaña **Insumos** y suman al «Plan de insumos» y al costo planeado. Nada baja del inventario hasta el despacho.
 
 ## Editar, duplicar o eliminar una labor
 

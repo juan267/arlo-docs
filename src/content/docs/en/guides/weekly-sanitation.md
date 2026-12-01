@@ -40,6 +40,7 @@ Each completed route has its report: the tree map, results per question, trigger
 - In the calendar, filter **Status** for **Overdue** routes. Do them, reschedule them or cancel them.
 - Look for the **Sampling target not met** mark on route cards.
 - In analytics, check the **Findings** trend and, under **Operations**, the lots marked **Needs Attention**.
+- Under **Review first**, plan the spray for the lots with an alert and no application. See [Plan and track your applications](/en/guides/spray-program/).
 
 ## Related
 

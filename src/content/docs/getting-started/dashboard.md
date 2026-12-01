@@ -15,7 +15,8 @@ La barra **Según fecha** controla todo el panel. Usa las flechas para moverte p
 
 De arriba abajo:
 
-- **Mapa de la finca.** En **Capas del Mapa** elige **Estado Tareas**, **Sanidad** (con selector de formulario), **Rendimiento Cosecha** o **Ingresos por Ventas**. Solo ves capas de módulos que puedes abrir.
+- **Lotes restringidos.** Si algún lote está en [carencia o reentrada](/applications/intervals/), un aviso los lista con la fecha en que quedan libres. **Ver en el mapa** abre la capa.
+- **Mapa de la finca.** En **Capas del Mapa** elige **Estado Tareas**, **Sanidad** (con selector de formulario), **Rendimiento Cosecha**, **Ingresos por Ventas** o **Carencia y reentrada**. Solo ves capas de módulos que puedes abrir.
 - **Clima** del día elegido.
 - **Tarjetas de módulo.** Muestran las cifras del día y de la semana, con botones como **Ver Reportes**. Una tarjeta con **Configuración requerida** lleva a [configurar el módulo](/getting-started/farm-setup/).
 - **Resumen de la Finca**: **Área Total** y, por periodo (**Esta semana**, **Este mes**, **Este trimestre**, **Este año**), **Cosecha Total**, **Rendimiento por Hectárea**, **Precio Promedio**, **Ingreso por Hectárea**, **Costos Totales** (insumos + labores) y **Avance de Labores**.

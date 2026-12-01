@@ -29,6 +29,8 @@ If a [field task](/en/field-tasks/tasks/) has the «Embolse» / "Bagging" tag, l
 3. Enter how many bunches were harvested from each cohort. If a ribbon is on several cohorts, one says **oldest**.
 4. Click **Save Bunches**.
 
+If the lot is inside a [pre-harvest or re-entry interval](/en/applications/intervals/), Arlo asks you to confirm before saving.
+
 Counting more than what's in the field leaves the cohort **Over-counted**. This doesn't create kg harvest entries or change the cycle or inventory; record the kg in [Harvest entries](/en/harvest/entries/).
 
 ## Record losses

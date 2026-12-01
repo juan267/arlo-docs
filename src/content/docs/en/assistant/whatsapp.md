@@ -36,9 +36,13 @@ Arlo asks step by step with numbered menus and saves when you reply **yes** to t
 
 Commands only pick records that already exist: first create the missing lot, group, supply or contractor in Arlo.
 
+In **harvest** and **log labor**, a lot inside a [pre-harvest or re-entry interval](/en/applications/intervals/) is marked with ⚠ and the date it is clear. If you reply **yes**, it is saved all the same, and Arlo records that you confirmed it.
+
 ## Ask or record in your own words
 
 Any other message goes to the Assistant, for example "record a remisión for Celifrut, 1,200 kg from lot 3". When it proposes saving something, reply **yes** or **no**.
+
+It also plans and dispatches sprays: "plan the mite spray on lots 3 and 4 for Friday" creates an [application order](/en/applications/orders/) with the mix they are due, and "dispatch OA-12" records its exit.
 
 Instead of typing, you can send voice notes of up to about 2 minutes.
 

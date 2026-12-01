@@ -127,6 +127,7 @@ export default defineConfig({
           { label: "Labores de la semana", slug: "guides/weekly-field-work", translations: { en: "Weekly field work" } },
           { label: "De la cosecha a la venta", slug: "guides/harvest-to-sale", translations: { en: "From harvest to sale" } },
           { label: "Inventario de insumos", slug: "guides/supply-inventory", translations: { en: "Supply inventory" } },
+          { label: "Programa de aplicaciones", slug: "guides/spray-program", translations: { en: "Spray program" } },
         ],
       },
       {
@@ -166,6 +167,19 @@ export default defineConfig({
           { label: "Salidas", slug: "supplies/exits", translations: { en: "Exits" } },
           { label: "Inventario y rebalanceo", slug: "supplies/stock", translations: { en: "Stock and rebalancing" } },
           { label: "Reportes", slug: "supplies/reports", translations: { en: "Reports" } },
+        ],
+      },
+      {
+        label: "Aplicaciones",
+        translations: { en: "Applications" },
+        items: [
+          { label: "Introducción", slug: "applications/introduction", translations: { en: "Introduction" } },
+          { label: "Mezclas y rotación", slug: "applications/tank-mixes", translations: { en: "Tank mixes and rotation" } },
+          { label: "Órdenes de aplicación", slug: "applications/orders", translations: { en: "Application orders" } },
+          { label: "Registrar una aplicación", slug: "applications/record", translations: { en: "Record an application" } },
+          { label: "Carencia y reentrada", slug: "applications/intervals", translations: { en: "Pre-harvest and re-entry" } },
+          { label: "Objetivos y eficacia", slug: "applications/monitoring", translations: { en: "Targets and effectiveness" } },
+          { label: "Registro de aplicaciones", slug: "applications/log", translations: { en: "Application log" } },
         ],
       },
       {

@@ -1,6 +1,6 @@
 ---
 title: Reportes de sanidad
-description: Revisa rutas en el mapa, sigue el puntaje de salud y la incidencia por lote y exporta los datos de sanidad.
+description: Revisa rutas en el mapa, sigue la presión de cada plaga por lote y exporta los datos de sanidad.
 ---
 
 Los reportes de sanidad juntan todas las rutas completadas de un formulario. Úsalos para ver dónde está una plaga, si mejora o empeora y si los monitores cubren todos los lotes.
@@ -33,9 +33,15 @@ Necesitas el permiso de reportes de Sanidad.
 3. Elige el rango de fechas y **Agrupar Por**.
 4. Opcional: **Filtrar por Campos**.
 
-Arriba ves el **Puntaje de Salud** con su tendencia, árboles, rutas, **Cobertura** y alertas. El puntaje va de 0 a 100 y sale de las preguntas Si/No según su dirección del resultado.
+La pestaña **Hallazgos** va en el orden de una decisión:
 
-La pestaña **Hallazgos** grafica **Presencia / Ausencia**, **Mediciones Numéricas** y **Distribución por Categoría**, con líneas de umbral de las alertas. Haz clic en un período para verlo por lote; **Ver todos los períodos** vuelve. La pestaña **Operaciones** muestra **Eficiencia del Monitor** y **Cobertura de Rutas por Lote**.
+- **Para revisar primero**: lotes con una alerta sin aplicación o sobre su umbral, con **Programar** para planear la fumigación.
+- **Presión por lote**: la última lectura de cada plaga en cada lote, contra el umbral de su alerta.
+- **Detalle por plaga**: cada pregunta en la vista **Tendencia**, con las aplicaciones marcadas, o **Por lote**.
+- **Confianza del monitoreo**: qué tan bien se hicieron las rutas.
+- **Eficacia de control**: si las aplicaciones bajaron la plaga, por fumigadora, contratista o mezcla.
+
+Ver [Objetivos y eficacia de control](/applications/monitoring/). La pestaña **Operaciones** muestra **Eficiencia del Monitor** y **Cobertura de Rutas por Lote**.
 
 El rango máximo depende de la agrupación:
 
@@ -56,4 +62,5 @@ En el reporte analítico, abre **Exportar Datos**:
 
 - [Revisar una ruta](/sanitation/route-analysis/)
 - [Alertas de sanidad](/alerts/configure/)
+- [Objetivos y eficacia de control](/applications/monitoring/)
 - [Exportaciones](/advanced/exports/)
