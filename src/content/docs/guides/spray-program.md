@@ -17,6 +17,8 @@ Ve a **Finca → Mezclas → Nueva mezcla**. Cada mezcla lleva sus insumos, la d
 
 ## 3. Arma la rotación en la labor
 
+![Rotación de mezclas de la labor Control de ácaros, con tres mezclas en orden](../../../assets/images/applications/mix-rotation-es.webp)
+
 Abre tu labor de fumigación en **Finca → Labores**. En **Cómo se hace**, agrega las mezclas a la **Rotación de mezclas** en el orden en que las alternas. Desde ahí Arlo recomienda a cada lote la mezcla que le toca. Usa una sola labor por plaga, no una labor por producto.
 
 ## 4. Planea la aplicación

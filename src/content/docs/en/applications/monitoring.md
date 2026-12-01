@@ -18,6 +18,8 @@ You can choose several. The field comes filled with the tank mix's **Application
 
 ## Act on an alert with no application
 
+![Findings tab with Review first, three lots with an alert and no application, and Pressure by lot](../../../../assets/images/applications/findings-review-en.webp)
+
 1. Go to **Reports → Sanitation** and click **Open analytics**.
 2. On the **Findings** tab, check the **Review first** card. It lists the lots whose latest route, in the last 30 days, triggered an alert and that have had no application against that question since.
 3. On the lot, click **Schedule** and choose:
@@ -36,6 +38,8 @@ A route's **AI Debrief Summary** also takes the lot's recent applications into a
 
 ## Compare control effectiveness
 
+![Control effectiveness by tank mix: episodes, average before and after, and each mix's change](../../../../assets/images/applications/control-effectiveness-en.webp)
+
 At the bottom of **Findings**, the **Control effectiveness** card groups the results **By sprayer**, **By contractor** or **By tank mix**. Use it to tell whether poor control comes from the equipment, the person applying or the product.
 
 | Column | What it says |
@@ -43,7 +47,7 @@ At the bottom of **Findings**, the **Control effectiveness** card groups the res
 | **Episodes (n)** | Applications evaluated. **n < 3** marks a small sample |
 | **Avg. before** / **Avg. after** | Average reading before and after |
 | **Avg. change** | Average change in the reading |
-| **% improved** | Episodes where the reading went down |
+| **% improved** or **% below threshold** | Episodes where the reading went down or, when the field has an alert, ended below its threshold |
 
 Several applications in a row on the same lot and against the same target, with no route in between, count as one episode. An episode with more than one sprayer, contractor or tank mix isn't credited to any of them; a note says how many were left out.
 

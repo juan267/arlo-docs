@@ -9,6 +9,8 @@ Necesitas **Ver Reportes** en Insumos. También lo abre quien tiene **Ver Report
 
 ## Abrir el registro
 
+![Registro de aplicaciones con sus filtros, las cuatro tarjetas de cumplimiento y una fila de incumplimiento confirmado](../../../assets/images/applications/application-log-es.webp)
+
 1. Ve a **Reportes → Insumos**.
 2. Abre la pestaña **Registro de aplicaciones**.
 3. Elige las fechas.

@@ -9,6 +9,8 @@ You need **View Reports** in Supplies. Someone with **View Reports** in Sanitati
 
 ## Open the log
 
+![Application log with its filters, the four compliance cards and a confirmed breach row](../../../../assets/images/applications/application-log-en.webp)
+
 1. Go to **Reports → Supplies**.
 2. Open the **Application log** tab.
 3. Choose the dates.

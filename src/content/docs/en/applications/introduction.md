@@ -7,6 +7,8 @@ An application is a supply exit recorded as a tank mix: a spray, a foliar feed, 
 
 ## How it works
 
+![Supply Exits with the To dispatch tab and the Application log, Plan application and New exit buttons](../../../../assets/images/applications/dispatch-queue-en.webp)
+
 1. You define your **tank mixes** once, and the order each field task rotates them in.
 2. You plan the spray as an **application order** (`OA-`). It moves no stock.
 3. The warehouse **dispatches** it: the exit (`SI-`) is created, stock goes down and the pre-harvest and re-entry intervals start.

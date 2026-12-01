@@ -7,6 +7,8 @@ Una aplicación es una salida de insumos registrada como mezcla de tanque: una f
 
 ## Cómo funciona
 
+![Salidas de insumos con la pestaña Por despachar y los botones Registro de aplicaciones, Planificar aplicación y Nueva salida](../../../assets/images/applications/dispatch-queue-es.webp)
+
 1. Defines tus **mezclas** una vez, y el orden en que cada labor las rota.
 2. Planeas la fumigación como **orden de aplicación** (`OA-`). No mueve inventario.
 3. Bodega la **despacha**: se crea la salida (`SI-`), baja el inventario y empiezan la carencia y la reentrada.

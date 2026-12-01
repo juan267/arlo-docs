@@ -9,6 +9,8 @@ Necesitas **Lectura** en Insumos y **Escritura** en Insumos, Labores o Sanidad.
 
 ## Crear una mezcla
 
+![Página Mezclas con tres mezclas de ácaros y la rotación por lote de las últimas 26 semanas](../../../assets/images/applications/tank-mixes-es.webp)
+
 1. Ve a **Finca → Mezclas**.
 2. Haz clic en **Nueva mezcla**.
 3. Escribe el **Nombre**, por ejemplo «Ácaros A».
@@ -20,6 +22,8 @@ Necesitas **Lectura** en Insumos y **Escritura** en Insumos, Labores o Sanidad.
 Una mezcla no puede dosificar por árbol y por hectárea a la vez.
 
 ## Definir la rotación de una labor
+
+![Página de la labor Control de ácaros con su maquinaria, su rotación de tres mezclas y sus insumos por defecto](../../../assets/images/applications/mix-rotation-es.webp)
 
 1. Ve a **Finca → Labores** y abre la labor de fumigación.
 2. En **Cómo se hace**, busca la tarjeta **Rotación de mezclas**.

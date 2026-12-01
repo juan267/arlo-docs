@@ -7,6 +7,8 @@ The pre-harvest interval is the number of days between applying a supply and bei
 
 ## Set a supply's intervals
 
+![A supply's Registration, pre-harvest and re-entry intervals card, with its active ingredient, registration number and intervals](../../../../assets/images/applications/supply-intervals-en.webp)
+
 You need **Write** in Supplies.
 
 1. Go to **Farm → Supplies**, open the supply and edit it.
@@ -40,6 +42,8 @@ If the supply has its **Data Sheet** attached, **Read data sheet with AI** propo
 | [WhatsApp and the Assistant](/en/assistant/whatsapp/) | They warn before you confirm the harvest or the field work |
 
 ## See the restricted lots
+
+![Dashboard with the notice of lots inside pre-harvest and re-entry intervals and the Pre-harvest and re-entry map layer](../../../../assets/images/applications/restrictions-en.webp)
 
 - **Dashboard**: a notice with the restricted lots and **Show on map**. The **Pre-harvest and re-entry** layer colors each lot: **Re-entry**, **Pre-harvest** or **No restriction**.
 - **The lot's page**: the **Re-entry interval** or **Pre-harvest interval** signal.

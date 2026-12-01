@@ -17,6 +17,8 @@ Go to **Farm → Tank mixes → New tank mix**. Each tank mix holds its supplies
 
 ## 3. Build the rotation on the field task
 
+![Mix rotation of the Control de ácaros field task, with three tank mixes in order](../../../../assets/images/applications/mix-rotation-en.webp)
+
 Open your spray field task in **Farm → Field Tasks**. Under **How it is done**, add the tank mixes to the **Mix rotation** in the order you alternate them. From then on Arlo recommends each lot the mix it is due. Use one field task per pest, not one per product.
 
 ## 4. Plan the application

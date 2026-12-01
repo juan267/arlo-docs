@@ -7,6 +7,8 @@ El periodo de carencia son los días entre aplicar un insumo y poder cosechar el
 
 ## Definir los intervalos de un insumo
 
+![Tarjeta Registro sanitario, carencia y reentrada de un insumo, con su ingrediente activo, registro e intervalos](../../../assets/images/applications/supply-intervals-es.webp)
+
 Necesitas **Escritura** en Insumos.
 
 1. Ve a **Finca → Insumos**, abre el insumo y edítalo.
@@ -40,6 +42,8 @@ Si el insumo tiene su **Ficha técnica** adjunta, **Leer ficha técnica con IA**
 | [WhatsApp y Asistente](/assistant/whatsapp/) | Avisan antes de confirmar la cosecha o la labor |
 
 ## Ver los lotes restringidos
+
+![Panel de control con el aviso de lotes en carencia y reentrada y la capa Carencia y reentrada del mapa](../../../assets/images/applications/restrictions-es.webp)
 
 - **Panel de Control**: un aviso con los lotes restringidos y **Ver en el mapa**. La capa **Carencia y reentrada** pinta cada lote: **En reentrada**, **En carencia** o **Sin restricción**.
 - **Página del lote**: la señal **En reentrada** o **En carencia**.

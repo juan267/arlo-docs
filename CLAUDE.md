@@ -43,6 +43,8 @@ The Arlo app (`artemis` repo) links to doc slugs from `app/helpers/docs_url_help
 - Frontmatter requires `title` and `description`
 - Starlight components available: `Card`, `CardGrid`, `LinkCard` (import from `@astrojs/starlight/components`)
 - Images go in `src/assets/`, reference with relative paths. Only add a screenshot of the current UI.
+- Every new page, and every new section that walks through a screen, ships with a screenshot of that screen in the same commit: the Spanish UI for the Spanish page and the English UI for the English page. Don't leave screenshots for later; on 2026-12-01 eight Applications pages were pushed without any and the user asked for them with "Always remember to add screenshots to the docs".
+- Take screenshots only from fictional data (the Demo Farm «Finca El Mirador», or a throwaway farm with invented names), never from customer farms: the local `artemis_development` database is a copy of production. Capture at 1440 px wide with `agent-browser`, convert to WebP (`cwebp -q 80`) and save as `src/assets/images/<section>/<name>-{es,en}.webp`, the same size and naming as the existing images.
 - Static assets (favicon) go in `public/`
 
 ## Writing style

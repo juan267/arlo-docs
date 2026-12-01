@@ -9,6 +9,8 @@ Planear requiere **Lectura** en Insumos y **Escritura** en Insumos, Labores o Sa
 
 ## Planear una orden
 
+![Formulario Planificar aplicación con la mezcla que sigue en la rotación, los tanques de dos lotes y la vista previa](../../../assets/images/applications/plan-order-es.webp)
+
 1. Ve a **Captura de datos → Salida de insumos** y haz clic en **Planificar aplicación**.
 2. Elige la **Fecha planeada**, la **Labor** y los **Lotes**. El **Contratista sugerido** y la **Fumigadora** son opcionales.
 3. Revisa el **Objetivo (plaga / enfermedad)**.
@@ -27,6 +29,8 @@ Las órdenes de un ciclo cuentan en su **Plan de insumos** y en su costo planead
 
 ## Imprimir o cambiar una orden
 
+![Orden de aplicación parcial con su lista de alistamiento, la receta por lote y la salida ya despachada](../../../assets/images/applications/order-es.webp)
+
 Abre la orden desde la pestaña **Por despachar**:
 
 - **Imprimir PDF**: la orden sin precios, con la lista de alistamiento, la receta por lote y tres firmas.
@@ -34,6 +38,8 @@ Abre la orden desde la pestaña **Por despachar**:
 - **Cancelar orden**, en el menú de más acciones: solo mientras está **Pendiente**. El número no se reutiliza.
 
 ## Despachar desde bodega
+
+![Pantalla Despachar con el alistamiento, la receta fijada, los datos del despacho y los lotes a despachar](../../../assets/images/applications/dispatch-es.webp)
 
 1. Ve a **Captura de datos → Salida de insumos**, pestaña **Por despachar**.
 2. Haz clic en **Despachar** en la orden.

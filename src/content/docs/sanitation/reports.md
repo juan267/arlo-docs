@@ -24,7 +24,7 @@ Cada ruta aparece como un recorrido; haz clic en una para ver sus árboles y en 
 
 ## Analizar tendencias por lote
 
-![Reporte analítico de ácaros con puntaje de salud y gráfico semanal](../../../assets/images/sanitation/route-reports-es.webp)
+![Pestaña Hallazgos con Para revisar primero y Presión por lote del formulario de ácaros](../../../assets/images/sanitation/route-reports-es.webp)
 
 Necesitas el permiso de reportes de Sanidad.
 

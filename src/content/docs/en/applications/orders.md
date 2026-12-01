@@ -9,6 +9,8 @@ Planning needs **Read** in Supplies and **Write** in Supplies, Field Tasks or Sa
 
 ## Plan an order
 
+![Plan application form with the mix next in the rotation, two lots' tanks and the preview](../../../../assets/images/applications/plan-order-en.webp)
+
 1. Go to **Data entry → Supply Exits** and click **Plan application**.
 2. Choose the **Planned date**, the **Field task** and the **Lots**. The **Suggested contractor** and the **Sprayer** are optional.
 3. Check the **Target (pest / disease)**.
@@ -27,6 +29,8 @@ A cycle's orders count in its **Supply plan** and in its planned cost.
 
 ## Print or change an order
 
+![A partial application order with its picking list, recipe per lot and the exit already dispatched](../../../../assets/images/applications/order-en.webp)
+
 Open the order from the **To dispatch** tab:
 
 - **Print PDF**: the order with no prices, with the picking list, the recipe per lot and three signatures.
@@ -34,6 +38,8 @@ Open the order from the **To dispatch** tab:
 - **Cancel order**, in the more-actions menu: only while it is **Pending**. The number is not reused.
 
 ## Dispatch from the warehouse
+
+![Dispatch screen with the picking quantities, the locked recipe, the dispatch details and the lots to dispatch](../../../../assets/images/applications/dispatch-en.webp)
 
 1. Go to **Data entry → Supply Exits**, **To dispatch** tab.
 2. Click **Dispatch** on the order.

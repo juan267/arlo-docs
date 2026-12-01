@@ -24,7 +24,7 @@ Each route appears as a path; click one to see its trees and **Open route** to g
 
 ## Analyze trends by lot
 
-![Mite analytics report with health score and weekly chart](../../../../assets/images/sanitation/route-reports-en.webp)
+![Findings tab with Review first and Pressure by lot for the mites form](../../../../assets/images/sanitation/route-reports-en.webp)
 
 You need the Sanitation reports permission.
 

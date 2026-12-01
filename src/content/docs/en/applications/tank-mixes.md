@@ -9,6 +9,8 @@ You need **Read** in Supplies and **Write** in Supplies, Field Tasks or Sanitati
 
 ## Create a tank mix
 
+![Tank mixes page with three mite mixes and the rotation by lot over the last 26 weeks](../../../../assets/images/applications/tank-mixes-en.webp)
+
 1. Go to **Farm → Tank mixes**.
 2. Click **New tank mix**.
 3. Enter the **Name**, for example "Mites A".
@@ -20,6 +22,8 @@ You need **Read** in Supplies and **Write** in Supplies, Field Tasks or Sanitati
 A tank mix can't dose per tree and per hectare at the same time.
 
 ## Set a field task's rotation
+
+![The Control de ácaros field task page with its machines, its rotation of three tank mixes and its default supplies](../../../../assets/images/applications/mix-rotation-en.webp)
 
 1. Go to **Farm → Field Tasks** and open the spray field task.
 2. Under **How it is done**, find the **Mix rotation** card.

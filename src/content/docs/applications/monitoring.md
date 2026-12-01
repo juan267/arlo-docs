@@ -18,6 +18,8 @@ Puedes elegir varios. El campo llega lleno con los **Objetivos de aplicación** 
 
 ## Atender una alerta sin aplicación
 
+![Pestaña Hallazgos con Para revisar primero, tres lotes con una alerta sin aplicación, y Presión por lote](../../../assets/images/applications/findings-review-es.webp)
+
 1. Ve a **Reportes → Sanidad** y haz clic en **Abrir análisis**.
 2. En la pestaña **Hallazgos**, revisa la tarjeta **Para revisar primero**. Lista los lotes cuya última ruta, en los últimos 30 días, activó una alerta y que no tienen una aplicación contra esa pregunta desde entonces.
 3. En el lote, haz clic en **Programar** y elige:
@@ -36,6 +38,8 @@ El **Resumen de IA** de una ruta también tiene en cuenta las aplicaciones recie
 
 ## Comparar la eficacia de control
 
+![Eficacia de control por mezcla: episodios, promedio antes y después y cambio de cada mezcla](../../../assets/images/applications/control-effectiveness-es.webp)
+
 Al final de **Hallazgos**, la tarjeta **Eficacia de control** agrupa los resultados **Por fumigadora**, **Por contratista** o **Por mezcla**. Sirve para saber si un mal control viene del equipo, de quien aplica o del producto.
 
 | Columna | Qué dice |
@@ -43,7 +47,7 @@ Al final de **Hallazgos**, la tarjeta **Eficacia de control** agrupa los resulta
 | **Episodios (n)** | Aplicaciones evaluadas. **n < 3** marca una muestra pequeña |
 | **Prom. antes** / **Prom. después** | Lectura promedio antes y después |
 | **Cambio prom.** | Cambio promedio de la lectura |
-| **% mejoró** | Episodios en que la lectura bajó |
+| **% mejoró** o **% bajo umbral** | Episodios en que la lectura bajó o, si el campo tiene alerta, quedó bajo su umbral |
 
 Varias aplicaciones seguidas en el mismo lote y contra el mismo objetivo, sin ruta entre ellas, cuentan como un solo episodio. Un episodio con más de una fumigadora, contratista o mezcla no se atribuye a ninguno; una nota dice cuántos quedaron fuera.
 

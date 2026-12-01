@@ -7,6 +7,8 @@ Record here an application that was already done and had no order: Arlo works ou
 
 ## Record the application
 
+![New exit in Tank mix / Application mode with the mix loaded, the lot's tanks, the doses and the preview](../../../../assets/images/applications/record-application-en.webp)
+
 1. Go to **Data entry → Supply Exits** and click **New exit**.
 2. Choose the **Contractor**, the **Field task**, the **Exited at** date and the **Lots**.
 3. Under **Entry mode**, choose **Tank mix / Application**. A field task with a mix rotation or a default sprayer selects it for you.
@@ -32,6 +34,8 @@ If a dose is far higher or lower than the supply's usual dose on your farm, Arlo
 If you change the doses, the application still counts as that tank mix. If you add, remove or swap a supply, it becomes a **Custom mix** and doesn't move the lot's turn in the rotation.
 
 ## Review the application's page
+
+![An application's page with its mix parameters, doses, per-lot breakdown and monitoring before and after](../../../../assets/images/applications/application-en.webp)
 
 On the **Registered exits** tab, applications carry the **App.** mark and their targets. The **Applications only** filter hides every other exit. Click the exit's number to see:
 

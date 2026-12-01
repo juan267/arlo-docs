@@ -7,6 +7,8 @@ Registra aquí una aplicación que ya se hizo y no tenía orden: Arlo calcula la
 
 ## Registrar la aplicación
 
+![Nueva salida en modo Mezcla / Aplicación con la mezcla cargada, los tanques del lote, las dosis y la vista previa](../../../assets/images/applications/record-application-es.webp)
+
 1. Ve a **Captura de datos → Salida de insumos** y haz clic en **Nueva salida**.
 2. Elige el **Contratista**, la **Tarea de campo**, la **Fecha de salida** y los **Lotes**.
 3. En **Modo de registro**, elige **Mezcla / Aplicación**. Una labor con rotación de mezclas o fumigadora por defecto lo elige sola.
@@ -32,6 +34,8 @@ Si una dosis es mucho más alta o más baja que la habitual del insumo en tu fin
 Si cambias las dosis, la aplicación sigue contando como esa mezcla. Si agregas, quitas o cambias un insumo, queda como **Mezcla personalizada** y no mueve el turno del lote en la rotación.
 
 ## Revisar la página de la aplicación
+
+![Página de una aplicación con sus parámetros de mezcla, dosis, desglose por lote y monitoreo antes y después](../../../assets/images/applications/application-es.webp)
 
 En la pestaña **Salidas registradas**, las aplicaciones llevan la marca **Aplic.** y sus objetivos. El filtro **Solo aplicaciones** oculta las demás salidas. Haz clic en el número de la salida para ver:
 
