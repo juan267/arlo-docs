@@ -27,7 +27,7 @@ Documentation lives in `src/content/docs/` organized by locale:
 - `src/content/docs/` - Spanish content (root locale, default)
 - `src/content/docs/en/` - English content
 
-Each locale mirrors the same structure with matching slugs. The sidebar is configured in `astro.config.mjs`: Getting Started, Guides (cross-module walkthroughs), one section per module (Sanitation, Field Tasks, Supplies, Applications, Harvest, Bagging, Statements, Costs, Custom Forms, Alerts, AI Assistant) and Tools (bulk uploads, exports).
+Each locale mirrors the same structure with matching slugs. The sidebar is configured in `astro.config.mjs`: Getting Started, Guides (cross-module walkthroughs), one section per module (Sanitation, Field Tasks, Supplies, Applications, Machinery, Harvest, Bagging, Statements, Costs, Custom Forms, Alerts, AI Assistant) and Tools (bulk uploads, exports).
 
 The Arlo app (`artemis` repo) links to doc slugs from `app/helpers/docs_url_helper.rb` and vendors these pages for the Assistant's docs search (`bin/rails product_docs:sync`). When you remove or rename a page, add a redirect in `astro.config.mjs` `redirects` and update that mapping.
 

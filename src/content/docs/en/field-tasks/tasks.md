@@ -37,6 +37,10 @@ On the field task's page, under **How it is done**, find the **Default supplies*
 
 A spray's supplies don't go in as default supplies: they go in a tank mix. Under **How it is done**, the **Mix rotation** card holds the tank mixes the field task alternates, in order. When editing the field task, **Default targets** says what it is sprayed against. See [Tank mixes and rotation](/en/applications/tank-mixes/).
 
+## Assign machines
+
+When editing the field task, the **Machines** field keeps the machines that do it, with one sprayer at most. They are filled in on each new log or exit of the field task. See [Machines on field tasks and exits](/en/machinery/field-work/).
+
 ## Manage units
 
 Go to **Modules → Field Tasks → Units**. **Arlo's units** (tree, hectare, jornal, hour…) can't be edited.

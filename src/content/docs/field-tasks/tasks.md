@@ -37,6 +37,10 @@ En la página de la labor, en **Cómo se hace**, busca la tarjeta **Insumos por 
 
 Los insumos de una fumigación no van como insumos por defecto: van en una mezcla. En **Cómo se hace**, la tarjeta **Rotación de mezclas** guarda las mezclas que la labor alterna, en orden. Al editar la labor, **Objetivos por defecto** indica contra qué se aplica. Ver [Mezclas y rotación](/applications/tank-mixes/).
 
+## Asignar máquinas
+
+Al editar la labor, el campo **Máquinas** guarda las máquinas que la hacen, con máximo una fumigadora. Se ponen en cada registro o salida nueva de la labor. Ver [Máquinas en labores y salidas](/machinery/field-work/).
+
 ## Administrar unidades
 
 Ve a **Módulos → Labores de campo → Unidades**. Las **Unidades de Arlo** (árbol, hectárea, jornal, hora…) no se editan.

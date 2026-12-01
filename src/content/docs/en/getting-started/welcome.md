@@ -11,6 +11,7 @@ Arlo records your farm's work (sanitation, field tasks, supplies, harvest and sa
 
 - [Sanitation](/en/sanitation/introduction/): monitoring forms, field routes and pest and disease reports.
 - [Field tasks](/en/field-tasks/introduction/): contractors, field cycles and logs of the work done.
+- [Machinery](/en/machinery/introduction/): tractors, sprayers and implements, their hours and their maintenance.
 - [Supplies](/en/supplies/introduction/): purchases, exits to lots and stock.
 - [Harvest](/en/harvest/introduction/): cycles, harvest plan and harvest entries.
 - [Bagging](/en/bagging/introduction/): bunch cohorts for plantain and banana.
@@ -24,7 +25,7 @@ Your organization's plan decides which modules you see. Bagging appears only whe
 
 ## How the menu is organized
 
-- **Farm**: **Dashboard**, **Lots**, **Lot P&L**, **Alerts**, **Supplies** and **Field Tasks**.
+- **Farm**: **Dashboard**, **Lots**, **Lot P&L**, **Alerts**, **Supplies**, **Field Tasks** and **Machinery**.
 - **Reports**: each module's reports.
 - **Planning**: field cycles and harvest cycles.
 - **Data entry**: day-to-day records, such as supply exits, harvest entries and statements.

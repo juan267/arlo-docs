@@ -22,6 +22,8 @@ Necesitas permiso de escritura en Labores.
 
 Opcional: **Notas** y **Salidas de insumos**, que quedan como salidas no planeadas.
 
+Si la labor tiene máquinas, revisa **Máquinas** y escribe las **Horas de máquina**: se suman al horómetro de cada máquina. Ver [Máquinas en labores y salidas](/machinery/field-work/).
+
 Si el lote está en [periodo de reentrada](/applications/intervals/), Arlo avisa; **Guardar de todos modos** registra igual.
 
 Al guardar, el registro va al ciclo de esa fecha, que Arlo crea si no existe. Se suma a la labor planeada que coincida ese día, o a una asignación abierta. Si no hay ninguna, Arlo crea una labor **No planificada**.

@@ -128,6 +128,7 @@ export default defineConfig({
           { label: "De la cosecha a la venta", slug: "guides/harvest-to-sale", translations: { en: "From harvest to sale" } },
           { label: "Inventario de insumos", slug: "guides/supply-inventory", translations: { en: "Supply inventory" } },
           { label: "Programa de aplicaciones", slug: "guides/spray-program", translations: { en: "Spray program" } },
+          { label: "Mantén tu maquinaria al día", slug: "guides/machinery-upkeep", translations: { en: "Keep your machinery up to date" } },
         ],
       },
       {
@@ -180,6 +181,18 @@ export default defineConfig({
           { label: "Carencia y reentrada", slug: "applications/intervals", translations: { en: "Pre-harvest and re-entry" } },
           { label: "Objetivos y eficacia", slug: "applications/monitoring", translations: { en: "Targets and effectiveness" } },
           { label: "Registro de aplicaciones", slug: "applications/log", translations: { en: "Application log" } },
+        ],
+      },
+      {
+        label: "Maquinaria",
+        translations: { en: "Machinery" },
+        items: [
+          { label: "Introducción", slug: "machinery/introduction", translations: { en: "Introduction" } },
+          { label: "Máquinas", slug: "machinery/machines", translations: { en: "Machines" } },
+          { label: "Horas de máquina", slug: "machinery/hours", translations: { en: "Machine hours" } },
+          { label: "Planes de mantenimiento", slug: "machinery/plans", translations: { en: "Maintenance plans" } },
+          { label: "Registrar mantenimiento", slug: "machinery/records", translations: { en: "Record maintenance" } },
+          { label: "Máquinas en labores y salidas", slug: "machinery/field-work", translations: { en: "Machines on field tasks and exits" } },
         ],
       },
       {

@@ -26,7 +26,7 @@ La invitación vence a los 7 días. En **Invitaciones Pendientes** usa **Reenvia
 |---|---|
 | Dueño | Todo, en todas las fincas. Único que asigna dueños, archiva usuarios y cierra sesiones. |
 | Administrador | Todo, en todas las fincas. Invita y edita usuarios, salvo los permisos de dueños y administradores. |
-| Empleado | Lectura, escritura y reportes en Labores, Insumos, Cosecha y Poscosecha; lectura en Sanidad. Sin Panel de Control, Chat IA ni precios. |
+| Empleado | Lectura, escritura y reportes en Labores, Insumos, Cosecha y Poscosecha; lectura y escritura en Maquinaria; lectura en Sanidad. Sin Panel de Control, Chat IA ni precios. |
 | Monitor | Lectura, escritura y reportes en Sanidad. |
 | Operador de ventas | Todo en Remisiones; lectura en Formularios personalizados. |
 

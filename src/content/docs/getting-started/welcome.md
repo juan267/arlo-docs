@@ -11,6 +11,7 @@ Arlo registra el trabajo de tu finca (sanidad, labores, insumos, cosecha y venta
 
 - [Sanidad](/sanitation/introduction/): formularios de monitoreo, rutas en campo y reportes de plagas y enfermedades.
 - [Labores](/field-tasks/introduction/): contratistas, ciclos de campo y registros del trabajo hecho.
+- [Maquinaria](/machinery/introduction/): tractores, fumigadoras e implementos, sus horas y sus mantenimientos.
 - [Insumos](/supplies/introduction/): compras, salidas a los lotes e inventario.
 - [Cosecha](/harvest/introduction/): ciclos, plan de cosecha e ingresos de cosecha.
 - [Embolse](/bagging/introduction/): cohortes de racimos en plátano y banano.
@@ -24,7 +25,7 @@ El plan de tu organización decide qué módulos ves. Embolse aparece solo cuand
 
 ## Cómo está organizado el menú
 
-- **Finca**: **Panel de Control**, **Lotes**, **PyG de lotes**, **Alertas**, **Insumos** y **Labores**.
+- **Finca**: **Panel de Control**, **Lotes**, **PyG de lotes**, **Alertas**, **Insumos**, **Labores** y **Maquinaria**.
 - **Reportes**: los reportes de cada módulo.
 - **Planificación**: ciclos de campo y de cosecha.
 - **Captura de datos**: registros del día a día, como salidas de insumos, ingresos de cosecha y remisiones.

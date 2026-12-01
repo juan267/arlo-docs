@@ -26,7 +26,7 @@ The invitation expires after 7 days. Under **Pending Invitations**, use **Resend
 |---|---|
 | Owner | Everything, on every farm. The only role that assigns owners, archives users and closes sessions. |
 | Administrator | Everything, on every farm. Invites and edits users, except the permissions of owners and admins. |
-| Employee | Read, write and reports on Field Tasks, Supplies, Harvest and Post-Harvest; read on Sanitation. No Dashboard, AI Chat or prices. |
+| Employee | Read, write and reports on Field Tasks, Supplies, Harvest and Post-Harvest; read and write on Machinery; read on Sanitation. No Dashboard, AI Chat or prices. |
 | Monitor | Read, write and reports on Sanitation. |
 | Sales Operator | Everything on Statements; read on Custom Forms. |
 
