@@ -7,10 +7,6 @@ El objetivo de aplicación dice contra qué se aplicó: una plaga, una enfermeda
 
 Para ver el monitoreo necesitas **Ver Reportes** en Sanidad y **Lectura** en Insumos.
 
-<iframe class="video" src="https://www.youtube-nocookie.com/embed/1o7bKixNYKs?rel=0" title="Curso de Sanidad 6 de 7: ¿Bajó la plaga después de fumigar?" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
-*Video, parte 6 de 7 del [Curso de Sanidad en Arlo](https://www.youtube.com/playlist?list=PLMRWqJWwWRpA) (3:51).*
-
 ## Indicar el objetivo
 
 En una [orden](/applications/orders/) o una [salida](/applications/record/), usa el campo **Objetivo (plaga / enfermedad)**:

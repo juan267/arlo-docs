@@ -5,10 +5,6 @@ description: Revisa rutas en el mapa, sigue la presión de cada plaga por lote y
 
 Los reportes de sanidad juntan todas las rutas completadas de un formulario. Úsalos para ver dónde está una plaga, si mejora o empeora y si los monitores cubren todos los lotes.
 
-<iframe class="video" src="https://www.youtube-nocookie.com/embed/pknQPiI0O4w?rel=0&amp;start=154" title="Curso de Sanidad 5 de 7: Analiza los resultados: ruta, mapa y analíticas" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
-*Video, parte 5 de 7 del [Curso de Sanidad en Arlo](https://www.youtube.com/playlist?list=PLMRWqJWwWRpA) (5:38). Empieza en «Reportes de sanidad».*
-
 ## Abrir los reportes
 
 1. Ve a **Reportes → Sanidad**.

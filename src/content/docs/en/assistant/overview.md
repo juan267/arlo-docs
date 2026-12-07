@@ -7,10 +7,6 @@ The Assistant answers questions about your farm from your own records, and can r
 
 ![Assistant chat with suggested questions and a question typed in the box](../../../../assets/images/assistant/assistant-en.webp)
 
-<iframe class="video" src="https://www.youtube-nocookie.com/embed/OKR5hso1nWM?rel=0&amp;start=19&amp;hl=en&amp;cc_lang_pref=en&amp;cc_load_policy=1" title="Arlo Sanitation Course 7 of 7: AI sanitation reports" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
-*Video in Spanish with English subtitles, part 7 of 7 of the [Arlo Sanitation Course](https://www.youtube.com/playlist?list=PLMRWqJWwWRpA) (4:00). Starts at "Ask the Assistant".*
-
 ## Open the Assistant
 
 - Click **Ask Arlo about your farm…** at the top of any page. A side panel opens.

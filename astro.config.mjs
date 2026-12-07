@@ -137,6 +137,7 @@ export default defineConfig({
         translations: { en: "Sanitation" },
         items: [
           { label: "Introducción", slug: "sanitation/introduction", translations: { en: "Introduction" } },
+          { label: "Curso en video", slug: "sanitation/course", translations: { en: "Video course" } },
           { label: "Formularios", slug: "sanitation/forms/guide", translations: { en: "Forms" } },
           { label: "Preguntas del formulario", slug: "sanitation/forms/custom-fields", translations: { en: "Form questions" } },
           { label: "Monitores", slug: "sanitation/monitors", translations: { en: "Monitors" } },

@@ -3,7 +3,7 @@ title: Monitorea la sanidad cada semana
 description: "Arma la rutina semanal de sanidad: formulario, monitores, rutas programadas, trabajo en campo, alertas y reportes."
 ---
 
-Esta guía arma una rutina semanal de monitoreo de plagas y enfermedades. Al final tendrás rutas programadas por lote, monitores que las hacen desde el teléfono sin internet, alertas por correo cuando algo pasa un umbral y reportes para seguir la tendencia.
+Esta guía arma una rutina semanal de monitoreo de plagas y enfermedades. Al final tendrás rutas programadas por lote, monitores que las hacen desde el teléfono sin internet, alertas por correo cuando algo pasa un umbral y reportes para seguir la tendencia. Si prefieres verlo, el [Curso de Sanidad en video](/sanitation/course/) recorre lo mismo en siete videos.
 
 ## 1. Crea el formulario de inspección
 

@@ -7,10 +7,6 @@ Sanidad te ayuda a inspeccionar los lotes en busca de plagas, enfermedades y otr
 
 ![Lista de formularios de sanidad con sus alertas](../../../assets/images/sanitation/sanitation-forms-es.webp)
 
-<iframe class="video" src="https://www.youtube-nocookie.com/embed/videoseries?list=PLMRWqJWwWRpA&amp;rel=0" title="Curso de Sanidad en Arlo" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
-*Las 7 partes del [Curso de Sanidad en Arlo](https://www.youtube.com/playlist?list=PLMRWqJWwWRpA), en orden (32 minutos).*
-
 ## Cómo funciona
 
 - Creas un formulario de sanidad: cómo se recorre el lote y qué se pregunta.
@@ -29,6 +25,7 @@ No hay página de ajustes del módulo: todo se configura en cada formulario. Las
 
 ## Tareas comunes
 
+- [Mira el curso en video](/sanitation/course/): siete videos, en orden, del formulario al informe.
 - [Crear un formulario](/sanitation/forms/guide/) desde una plantilla, a mano o con IA.
 - [Agregar preguntas](/sanitation/forms/custom-fields/) al formulario.
 - [Programar rutas](/sanitation/calendar/) en el calendario.

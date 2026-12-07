@@ -7,10 +7,6 @@ A sanitation form sets how monitors walk the lot and what they answer. You need 
 
 ![List of sanitation forms with their alerts](../../../../../assets/images/sanitation/sanitation-forms-en.webp)
 
-<iframe class="video" src="https://www.youtube-nocookie.com/embed/AKmQuBy3aHU?rel=0&amp;hl=en&amp;cc_lang_pref=en&amp;cc_load_policy=1" title="Arlo Sanitation Course 1 of 7: Build your sanitation form" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
-*Video in Spanish with English subtitles, part 1 of 7 of the [Arlo Sanitation Course](https://www.youtube.com/playlist?list=PLMRWqJWwWRpA) (4:39).*
-
 ## Use a template
 
 1. Go to **Modules → Sanitation → Forms**.

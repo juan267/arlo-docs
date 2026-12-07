@@ -7,10 +7,6 @@ El Asistente responde preguntas sobre tu finca con tus propios registros, y pued
 
 ![Chat del Asistente con preguntas sugeridas y una pregunta escrita en el cuadro](../../../assets/images/assistant/assistant-es.webp)
 
-<iframe class="video" src="https://www.youtube-nocookie.com/embed/OKR5hso1nWM?rel=0&amp;start=19" title="Curso de Sanidad 7 de 7: Informes de sanidad con IA" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
-*Video, parte 7 de 7 del [Curso de Sanidad en Arlo](https://www.youtube.com/playlist?list=PLMRWqJWwWRpA) (4:00). Empieza en «Pregúntale al Asistente».*
-
 ## Abrir el Asistente
 
 - Haz clic en **Pregúntale a Arlo sobre tu finca…**, arriba en cualquier página. Se abre un panel lateral.

@@ -3,7 +3,7 @@ title: Run weekly sanitation monitoring
 description: "Set up a weekly sanitation routine: form, monitors, scheduled routes, field work, alerts and reports."
 ---
 
-This guide sets up a weekly routine for monitoring pests and diseases. By the end you'll have routes scheduled per lot, monitors doing them on a phone without internet, email alerts when something crosses a threshold, and reports to follow the trend.
+This guide sets up a weekly routine for monitoring pests and diseases. By the end you'll have routes scheduled per lot, monitors doing them on a phone without internet, email alerts when something crosses a threshold, and reports to follow the trend. If you'd rather watch it, the [Sanitation video course](/en/sanitation/course/) covers the same ground in seven videos.
 
 ## 1. Create the inspection form
 

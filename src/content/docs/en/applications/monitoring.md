@@ -7,10 +7,6 @@ An application target says what the spray was against: a pest, a disease, weeds 
 
 To see the monitoring you need **View Reports** in Sanitation and **Read** in Supplies.
 
-<iframe class="video" src="https://www.youtube-nocookie.com/embed/1o7bKixNYKs?rel=0&amp;hl=en&amp;cc_lang_pref=en&amp;cc_load_policy=1" title="Arlo Sanitation Course 6 of 7: Did the pest go down after spraying?" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
-*Video in Spanish with English subtitles, part 6 of 7 of the [Arlo Sanitation Course](https://www.youtube.com/playlist?list=PLMRWqJWwWRpA) (3:51).*
-
 ## Set the target
 
 On an [order](/en/applications/orders/) or an [exit](/en/applications/record/), use the **Target (pest / disease)** field:

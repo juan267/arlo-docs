@@ -7,10 +7,6 @@ El calendario muestra por mes las rutas de sanidad de la finca. Desde aquí prog
 
 ![Calendario de rutas del mes con rutas completadas](../../../assets/images/sanitation/route-calendar-es.webp)
 
-<iframe class="video" src="https://www.youtube-nocookie.com/embed/G4HPcoeOggY?rel=0&amp;start=174" title="Curso de Sanidad 3 de 7: Alertas, monitores y calendario de rutas" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
-*Video, parte 3 de 7 del [Curso de Sanidad en Arlo](https://www.youtube.com/playlist?list=PLMRWqJWwWRpA) (4:10). Empieza en «Programar rutas».*
-
 ## Programar una ruta
 
 1. Ve a **Planificación → Calendario de rutas**.

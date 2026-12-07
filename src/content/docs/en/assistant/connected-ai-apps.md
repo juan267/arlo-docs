@@ -7,10 +7,6 @@ Connect Claude, ChatGPT, Grok or Claude Code to Arlo to ask about your farms and
 
 ![Connected AI apps page with the connector URL and the steps for Claude, ChatGPT, Grok and Claude Code](../../../../assets/images/assistant/connected-ai-apps-en.webp)
 
-<iframe class="video" src="https://www.youtube-nocookie.com/embed/OKR5hso1nWM?rel=0&amp;start=67&amp;hl=en&amp;cc_lang_pref=en&amp;cc_load_policy=1" title="Arlo Sanitation Course 7 of 7: AI sanitation reports" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
-*Video in Spanish with English subtitles, part 7 of 7 of the [Arlo Sanitation Course](https://www.youtube.com/playlist?list=PLMRWqJWwWRpA) (4:00). Starts at "Connect your AI app".*
-
 ## Connect an app
 
 1. Open the user menu (your name) → **Integrations** and click **Manage connected AI apps**.

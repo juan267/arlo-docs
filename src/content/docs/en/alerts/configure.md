@@ -7,10 +7,6 @@ A sanitation alert watches one question on a form and sends an email when the va
 
 You need write permission on Sanitation. Text, photo and descriptive questions can't be watched.
 
-<iframe class="video" src="https://www.youtube-nocookie.com/embed/G4HPcoeOggY?rel=0&amp;start=19&amp;hl=en&amp;cc_lang_pref=en&amp;cc_load_policy=1" title="Arlo Sanitation Course 3 of 7: Alerts, monitors and the route calendar" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
-*Video in Spanish with English subtitles, part 3 of 7 of the [Arlo Sanitation Course](https://www.youtube.com/playlist?list=PLMRWqJWwWRpA) (4:10). Starts at "Create an alert".*
-
 ## Create an alert
 
 ![Sanitation alert form with its conditions and recipients](../../../../assets/images/alerts/alert-form-en.webp)

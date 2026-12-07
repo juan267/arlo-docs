@@ -7,10 +7,6 @@ The calendar shows the farm's sanitation routes by month. From here you schedule
 
 ![Monthly route calendar with completed routes](../../../../assets/images/sanitation/route-calendar-en.webp)
 
-<iframe class="video" src="https://www.youtube-nocookie.com/embed/G4HPcoeOggY?rel=0&amp;start=174&amp;hl=en&amp;cc_lang_pref=en&amp;cc_load_policy=1" title="Arlo Sanitation Course 3 of 7: Alerts, monitors and the route calendar" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
-*Video in Spanish with English subtitles, part 3 of 7 of the [Arlo Sanitation Course](https://www.youtube.com/playlist?list=PLMRWqJWwWRpA) (4:10). Starts at "Schedule routes".*
-
 ## Schedule a route
 
 1. Go to **Planning → Calendar**.

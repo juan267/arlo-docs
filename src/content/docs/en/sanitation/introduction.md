@@ -7,10 +7,6 @@ Sanitation helps you inspect your lots for pests, diseases and other conditions,
 
 ![List of sanitation forms with their alerts](../../../../assets/images/sanitation/sanitation-forms-en.webp)
 
-<iframe class="video" src="https://www.youtube-nocookie.com/embed/videoseries?list=PLMRWqJWwWRpA&amp;rel=0&amp;hl=en&amp;cc_lang_pref=en&amp;cc_load_policy=1" title="Arlo Sanitation Course" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-
-*All 7 parts of the [Arlo Sanitation Course](https://www.youtube.com/playlist?list=PLMRWqJWwWRpA), in order (32 minutes), in Spanish with English subtitles.*
-
 ## How it works
 
 - You create a sanitation form: how the lot is walked and what is asked.
@@ -29,6 +25,7 @@ There is no module settings page: everything is set up on each form. Calculated 
 
 ## Common tasks
 
+- [Watch the video course](/en/sanitation/course/): seven videos, in order, from the form to the report.
 - [Create a form](/en/sanitation/forms/guide/) from a template, by hand or with AI.
 - [Add questions](/en/sanitation/forms/custom-fields/) to the form.
 - [Schedule routes](/en/sanitation/calendar/) on the calendar.
