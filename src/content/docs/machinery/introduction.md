@@ -5,6 +5,10 @@ description: Lleva tus tractores, fumigadoras e implementos con sus horas de uso
 
 Maquinaria guarda las máquinas de la finca: tractores, fumigadoras, implementos y otras con motor. Arlo suma sus horas de trabajo, avisa antes de que venza un mantenimiento y arma la hoja de vida de cada máquina para las auditorías.
 
+<iframe class="video" src="https://www.youtube-nocookie.com/embed/R6e2QpflA50?rel=0" title="Maquinaria, horas y mantenimiento" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+*Video: Maquinaria, horas y mantenimiento (2:34).*
+
 ## Cómo funciona
 
 ![Lista de máquinas por tipo con sus horas, el avance de cada plan y las pestañas Vencido y Próximo](../../../assets/images/machinery/list-es.webp)

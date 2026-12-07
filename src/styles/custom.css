@@ -1,0 +1,9 @@
+/* YouTube embeds on the docs pages: full content width, 16:9. */
+.sl-markdown-content iframe.video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border: 0;
+  border-radius: 0.5rem;
+}

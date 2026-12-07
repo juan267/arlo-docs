@@ -7,6 +7,10 @@ Un monitor de sanidad es la persona que recorre los lotes e inspecciona. Cada ru
 
 ![Lista de monitores de sanidad](../../../assets/images/sanitation/sanitation-monitors-es.webp)
 
+<iframe class="video" src="https://www.youtube-nocookie.com/embed/G4HPcoeOggY?rel=0&amp;start=145" title="Curso de Sanidad 3 de 7: Alertas, monitores y calendario de rutas" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+*Video, parte 3 de 7 del [Curso de Sanidad en Arlo](https://www.youtube.com/playlist?list=PLMRWqJWwWRpA) (4:10). Empieza en «Agregar monitores».*
+
 ## Agregar un monitor
 
 1. Ve a **Módulos → Sanidad → Monitores**.

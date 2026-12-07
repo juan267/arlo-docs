@@ -76,6 +76,7 @@ export default defineConfig({
   integrations: [starlight({
     favicon: "favicon.ico",
     plugins: [starlightThemeRapide()],
+    customCss: ["./src/styles/custom.css"],
     title: "Docs",
     defaultLocale: "root",
     locales: {

@@ -11,6 +11,10 @@ Las preguntas son lo que el monitor responde en la ruta, en tres niveles:
 
 ![Preguntas de recorrido y del árbol de un formulario de sanidad](../../../../assets/images/sanitation/sanitation-form-questions-es.webp)
 
+<iframe class="video" src="https://www.youtube-nocookie.com/embed/kD6a_ZDLCv4?rel=0" title="Curso de Sanidad 2 de 7: Preguntas y tipos de campo" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+*Video, parte 2 de 7 del [Curso de Sanidad en Arlo](https://www.youtube.com/playlist?list=PLMRWqJWwWRpA) (5:43).*
+
 ## Agregar una pregunta
 
 1. Abre el formulario en **Módulos → Sanidad → Formularios**.

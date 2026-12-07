@@ -5,6 +5,10 @@ description: Instala Arlo en el celular, entiende qué funciona sin conexión, u
 
 Arlo funciona en el navegador del computador y del celular. En el celular puedes agregarlo a la pantalla de inicio como una app, y en cualquier pantalla puedes buscar con **Buscar…**.
 
+<iframe class="video" src="https://www.youtube-nocookie.com/embed/UzqAbCnxIwk?rel=0" title="Instalar Arlo en el celular" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+*Video: Instalar Arlo en el celular (1:26).*
+
 ## Instalar Arlo en el celular
 
 Arlo no está en las tiendas de apps. Abre Arlo en el navegador del celular e inicia sesión. Luego:

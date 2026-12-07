@@ -5,6 +5,10 @@ description: Keep your tractors, sprayers and implements with their hours of use
 
 Machinery keeps the farm's machines: tractors, sprayers, implements and other powered equipment. Arlo adds up their working hours, warns you before maintenance comes due and builds each machine's service record for audits.
 
+<iframe class="video" src="https://www.youtube-nocookie.com/embed/R6e2QpflA50?rel=0&amp;hl=en&amp;cc_lang_pref=en&amp;cc_load_policy=1" title="Machinery, hours and maintenance" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+*Video in Spanish with English subtitles: Machinery, hours and maintenance (2:34).*
+
 ## How it works
 
 ![Machines list by kind with their hours, each plan's progress and the Overdue and Due soon tabs](../../../../assets/images/machinery/list-en.webp)

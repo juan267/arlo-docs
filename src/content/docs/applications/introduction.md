@@ -5,6 +5,10 @@ description: Planea, despacha y registra fumigaciones con mezcla de tanque, cont
 
 Una aplicación es una salida de insumos registrada como mezcla de tanque: una fumigación, un foliar, un herbicida o un drench sobre uno o varios lotes. Arlo calcula cada insumo con los tanques y las dosis, avisa antes de cosechar o entrar a un lote recién aplicado y arma el registro que piden ICA y GlobalG.A.P.
 
+<iframe class="video" src="https://www.youtube-nocookie.com/embed/6Br0FhcOFZw?rel=0" title="Mezclas, carencia y registro de aplicaciones" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+*Video: Mezclas, carencia y registro de aplicaciones (4:31).*
+
 ## Cómo funciona
 
 ![Salidas de insumos con la pestaña Por despachar y los botones Registro de aplicaciones, Planificar aplicación y Nueva salida](../../../assets/images/applications/dispatch-queue-es.webp)

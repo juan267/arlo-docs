@@ -7,6 +7,10 @@ Sanitation helps you inspect your lots for pests, diseases and other conditions,
 
 ![List of sanitation forms with their alerts](../../../../assets/images/sanitation/sanitation-forms-en.webp)
 
+<iframe class="video" src="https://www.youtube-nocookie.com/embed/videoseries?list=PLMRWqJWwWRpA&amp;rel=0&amp;hl=en&amp;cc_lang_pref=en&amp;cc_load_policy=1" title="Arlo Sanitation Course" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+*All 7 parts of the [Arlo Sanitation Course](https://www.youtube.com/playlist?list=PLMRWqJWwWRpA), in order (32 minutes), in Spanish with English subtitles.*
+
 ## How it works
 
 - You create a sanitation form: how the lot is walked and what is asked.

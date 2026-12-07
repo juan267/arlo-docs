@@ -7,6 +7,10 @@ A sanitation monitor is the person who walks the lots and inspects. Each route i
 
 ![List of sanitation monitors](../../../../assets/images/sanitation/sanitation-monitors-en.webp)
 
+<iframe class="video" src="https://www.youtube-nocookie.com/embed/G4HPcoeOggY?rel=0&amp;start=145&amp;hl=en&amp;cc_lang_pref=en&amp;cc_load_policy=1" title="Arlo Sanitation Course 3 of 7: Alerts, monitors and the route calendar" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+*Video in Spanish with English subtitles, part 3 of 7 of the [Arlo Sanitation Course](https://www.youtube.com/playlist?list=PLMRWqJWwWRpA) (4:10). Starts at "Add monitors".*
+
 ## Add a monitor
 
 1. Go to **Modules → Sanitation → Monitors**.

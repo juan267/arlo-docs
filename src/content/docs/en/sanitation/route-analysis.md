@@ -7,6 +7,10 @@ A route's page shows everything the monitor recorded: map, results, photos, aler
 
 ![Completed route page with the tree map and triggered alerts](../../../../assets/images/sanitation/route-page-en.webp)
 
+<iframe class="video" src="https://www.youtube-nocookie.com/embed/pknQPiI0O4w?rel=0&amp;start=43&amp;hl=en&amp;cc_lang_pref=en&amp;cc_load_policy=1" title="Arlo Sanitation Course 5 of 7: Read the results: route, map and analytics" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+*Video in Spanish with English subtitles, part 5 of 7 of the [Arlo Sanitation Course](https://www.youtube.com/playlist?list=PLMRWqJWwWRpA) (5:38). Starts at "Level 1: the route".*
+
 ## Read the route details
 
 The header shows lot, form, monitor, status, **Due at**, **Completed at** and **Trees inspected**. It compares the tree target with the **percentage sampled** and flags when the target wasn't met.

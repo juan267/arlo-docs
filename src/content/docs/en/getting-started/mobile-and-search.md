@@ -5,6 +5,10 @@ description: Install Arlo on your phone, see what works offline, use search and 
 
 Arlo runs in the browser on a computer or a phone. On a phone you can add it to the home screen like an app, and on any screen you can search with **Search…**.
 
+<iframe class="video" src="https://www.youtube-nocookie.com/embed/UzqAbCnxIwk?rel=0&amp;hl=en&amp;cc_lang_pref=en&amp;cc_load_policy=1" title="Install Arlo on your phone" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+*Video in Spanish with English subtitles: Install Arlo on your phone (1:26).*
+
 ## Install Arlo on your phone
 
 Arlo isn't in the app stores. Open Arlo in your phone's browser and sign in. Then:

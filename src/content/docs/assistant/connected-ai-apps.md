@@ -7,6 +7,10 @@ Conecta Claude, ChatGPT, Grok o Claude Code a Arlo para preguntar por tus fincas
 
 ![Página Apps de IA conectadas con la URL del conector y los pasos para Claude, ChatGPT, Grok y Claude Code](../../../assets/images/assistant/connected-ai-apps-es.webp)
 
+<iframe class="video" src="https://www.youtube-nocookie.com/embed/OKR5hso1nWM?rel=0&amp;start=67" title="Curso de Sanidad 7 de 7: Informes de sanidad con IA" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+*Video, parte 7 de 7 del [Curso de Sanidad en Arlo](https://www.youtube.com/playlist?list=PLMRWqJWwWRpA) (4:00). Empieza en «Conecta tu app de IA».*
+
 ## Conectar una app
 
 1. Abre el menú de usuario (tu nombre) → **Integraciones** y haz clic en **Administrar apps de IA conectadas**.

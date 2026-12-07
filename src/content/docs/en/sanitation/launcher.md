@@ -11,6 +11,10 @@ Monitors do routes on a phone from **Data entry → Start field route**. It work
 Add Arlo to the phone's Home Screen before going to the field. See [Mobile app and search](/en/getting-started/mobile-and-search/).
 :::
 
+<iframe class="video" src="https://www.youtube-nocookie.com/embed/O3VhUlEMLV8?rel=0&amp;hl=en&amp;cc_lang_pref=en&amp;cc_load_policy=1" title="Arlo Sanitation Course 4 of 7: The route on the phone" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+*Video in Spanish with English subtitles, part 4 of 7 of the [Arlo Sanitation Course](https://www.youtube.com/playlist?list=PLMRWqJWwWRpA) (4:03).*
+
 ## Prepare the phone
 
 1. While online, go to **Data entry → Start field route**.

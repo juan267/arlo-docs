@@ -7,6 +7,10 @@ Un formulario de sanidad define cómo los monitores recorren el lote y qué resp
 
 ![Lista de formularios de sanidad con sus alertas](../../../../assets/images/sanitation/sanitation-forms-es.webp)
 
+<iframe class="video" src="https://www.youtube-nocookie.com/embed/AKmQuBy3aHU?rel=0" title="Curso de Sanidad 1 de 7: Crea tu formulario de sanidad" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+*Video, parte 1 de 7 del [Curso de Sanidad en Arlo](https://www.youtube.com/playlist?list=PLMRWqJWwWRpA) (4:39).*
+
 ## Usar una plantilla
 
 1. Ve a **Módulos → Sanidad → Formularios**.

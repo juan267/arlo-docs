@@ -11,6 +11,10 @@ Questions are what the monitor answers during a route, at three levels:
 
 ![Route and tree questions on a sanitation form](../../../../../assets/images/sanitation/sanitation-form-questions-en.webp)
 
+<iframe class="video" src="https://www.youtube-nocookie.com/embed/kD6a_ZDLCv4?rel=0&amp;hl=en&amp;cc_lang_pref=en&amp;cc_load_policy=1" title="Arlo Sanitation Course 2 of 7: Questions and field types" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+*Video in Spanish with English subtitles, part 2 of 7 of the [Arlo Sanitation Course](https://www.youtube.com/playlist?list=PLMRWqJWwWRpA) (5:43).*
+
 ## Add a question
 
 1. Open the form from **Modules → Sanitation → Forms**.

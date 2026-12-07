@@ -5,6 +5,10 @@ description: Plan, dispatch and record tank-mix sprays, track pre-harvest and re
 
 An application is a supply exit recorded as a tank mix: a spray, a foliar feed, a herbicide or a drench on one or more lots. Arlo works out each supply from the tanks and the doses, warns before anyone harvests or enters a freshly sprayed lot, and builds the log that ICA and GlobalG.A.P. ask for.
 
+<iframe class="video" src="https://www.youtube-nocookie.com/embed/6Br0FhcOFZw?rel=0&amp;hl=en&amp;cc_lang_pref=en&amp;cc_load_policy=1" title="Tank mixes, intervals and the application log" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+*Video in Spanish with English subtitles: Tank mixes, intervals and the application log (4:31).*
+
 ## How it works
 
 ![Supply Exits with the To dispatch tab and the Application log, Plan application and New exit buttons](../../../../assets/images/applications/dispatch-queue-en.webp)

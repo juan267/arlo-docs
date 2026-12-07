@@ -7,6 +7,10 @@ La página de una ruta muestra todo lo que registró el monitor: mapa, resultado
 
 ![Página de una ruta completada con el mapa de árboles y las alertas activadas](../../../assets/images/sanitation/route-page-es.webp)
 
+<iframe class="video" src="https://www.youtube-nocookie.com/embed/pknQPiI0O4w?rel=0&amp;start=43" title="Curso de Sanidad 5 de 7: Analiza los resultados: ruta, mapa y analíticas" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+*Video, parte 5 de 7 del [Curso de Sanidad en Arlo](https://www.youtube.com/playlist?list=PLMRWqJWwWRpA) (5:38). Empieza en «Nivel 1: la ruta».*
+
 ## Leer los datos de la ruta
 
 El encabezado muestra lote, formulario, monitor, estado, **Programado para**, **Completado en** y **Arboles inspeccionados**. Compara la meta de árboles con el **porcentaje analizado** y avisa si no se alcanzó.

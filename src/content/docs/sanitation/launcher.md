@@ -11,6 +11,10 @@ Los monitores hacen las rutas en el celular desde **Captura de datos → Iniciar
 Agrega Arlo a la pantalla de inicio del celular antes de salir al campo. Ver [App móvil y búsqueda](/getting-started/mobile-and-search/).
 :::
 
+<iframe class="video" src="https://www.youtube-nocookie.com/embed/O3VhUlEMLV8?rel=0" title="Curso de Sanidad 4 de 7: La ruta en el celular" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+
+*Video, parte 4 de 7 del [Curso de Sanidad en Arlo](https://www.youtube.com/playlist?list=PLMRWqJWwWRpA) (4:03).*
+
 ## Preparar el celular
 
 1. Con internet, ve a **Captura de datos → Iniciar ruta de campo**.
