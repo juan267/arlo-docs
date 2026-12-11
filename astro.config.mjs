@@ -234,6 +234,7 @@ export default defineConfig({
         label: "Costos",
         translations: { en: "Costs" },
         items: [
+          { label: "Cómo se calculan", slug: "costs/how-costs-work", translations: { en: "How costs are calculated" } },
           { label: "Costos indirectos", slug: "costs/indirect-costs", translations: { en: "Indirect costs" } },
           { label: "PyG de lotes", slug: "costs/lot-pnl", translations: { en: "Lot P&L" } },
         ],
